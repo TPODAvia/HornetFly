@@ -3881,7 +3881,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do"
 			(at 50.8 262.89 0)
 			(effects
 				(font
@@ -3903,6 +3903,26 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 50.8 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "CL10B105KP8NNNC"
+			(at 50.8 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C95843"
+			(at 50.8 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C95843.html"
+			(at 50.8 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | bias-screened input bypass, assembly qualification pending"
+			(at 50.8 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(no_connect
@@ -4571,7 +4591,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do"
 			(at 337.82 262.89 0)
 			(effects
 				(font
@@ -4593,6 +4613,26 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 337.82 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "CL10B105KP8NNNC"
+			(at 337.82 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C95843"
+			(at 337.82 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C95843.html"
+			(at 337.82 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | bias-screened input bypass, assembly qualification pending"
+			(at 337.82 262.89 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(no_connect

@@ -7,7 +7,7 @@ Open [HornetFly_Adapter.kicad_pro](../../../hardware/HornetFly_Adapter.kicad_pro
 - [Native validation](../../../validation/current/canonical/drc.txt) and [mechanical repair notes](../DRC_REPAIR.md)
 - [Gerber and drill ZIP](../../../manufacturing/rfq/HornetFly_Gerbers_RFQ.zip)
 - [Manufacturer quote package](../../../manufacturing/rfq/HornetFly_Manufacturer_RFQ.zip) with BOM, positions, stackup and pricing notes
-- [Latest STEP assembly](../../../mechanical/assembly/DRC_Repair.step)
+- [Current STEP assembly](../../../mechanical/assembly/HornetFly_Sourcing_Grouped.step)
 - [Adapter BOM](../../../bom/Adapter_BOM.csv)
 
 Three courtyard errors remain. The export is for quotation and design-for-manufacturing review. The board remains on engineering hold.

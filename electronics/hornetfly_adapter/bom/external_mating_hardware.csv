@@ -9,7 +9,7 @@ XM125,1,SMD LGA,Factory solder; circuit pending
 SIM7600E-H Waveshare 24012,1,Two 13-pin male headers soldered to module,Plug-in on outward F.Cu face; verify supplied male header length and current rating
 Finder 2,1,J16 JST SH 3 pin,Verify cable mapping
 Two matched 1S battery cells,2,J17/J28 solder pads,Series midpoint and propulsion path remain unqualified; see current schematic and power engineering gates.
-Female socket strips (SMT candidate Samtec SSW-113-22-G-S-VS),2,1x13 2.54 mm,Verify actual land pattern and mated height before routing
+Female socket strips (SMT candidate Samtec SSW-113-22-G-S-VS),2,1x13 2.54 mm,Retain SMT geometry. FH-00780 plated drills conflict with fixed backside JST pads. Quote exact retained Samtec strip and confirm current stock.
 ASPD-4525 donor pressure sensor,1,U11 integrated,No J3; verify donor components and hose clearance.
 Gimbal harness,1,J24 JST SH 4 pin,FC UART8; optional qualified power via R54.
 LTE service cable,1,J25 JST SH 6 pin,Native modem signals; verify levels.
@@ -17,5 +17,5 @@ UART / I2C expansion cable,2,J31/J32 JST SH 7 pin,"Switched 3.3 V; separate UART
 FC service cable,1,J23 JST SH 7 pin,New pinout; UART8 removed.
 JST SHR-03V-S-B mating housing reference,5,JST SH 1 mm cable assembly,"External accessory; nominal geometry; verify exact housing and crimp contacts, not an additional PCB BOM item."
 JST SHR-04V-S-B mating housing reference,3,JST SH 1 mm cable assembly,"External accessory; nominal geometry; verify exact housing and crimp contacts, not an additional PCB BOM item."
-JST SHR-06V-S-B mating housing reference,5,JST SH 1 mm cable assembly,"External accessory; nominal geometry; verify exact housing and crimp contacts, not an additional PCB BOM item."
+JST SHR-06V-S (LCSC C265411),5,"J5, J22, J25, J26, J27 JST SH 1 mm",25 pieces for five boards. Same SH header family; unsuffixed version omits side protrusions. Verify harness retention and housing clearance.
 JST SHR-07V-S-B mating housing reference,8,JST SH 1 mm cable assembly,"External accessory; nominal geometry; verify exact housing and crimp contacts, not an additional PCB BOM item."

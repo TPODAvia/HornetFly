@@ -3764,6 +3764,14 @@
 				)
 			)
 		)
+		(property "Datasheet" "https://www.waveshare.com/wiki/SIM7600G-H_4G_Module"
+			(at 269.24 217.17 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "Retain SMT socket geometry | FH-00780 through-holes conflict with fixed connectors"
+			(at 269.24 217.17 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "Device:R")

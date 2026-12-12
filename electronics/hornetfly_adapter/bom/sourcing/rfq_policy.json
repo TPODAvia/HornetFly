@@ -1,0 +1,20 @@
+{
+  "snapshot_date": "2026-12-12",
+  "board_quantity": 5,
+  "pcb_exclusions": ["H1","H2","H3","H4","H5","H6","H7","J17","J28","J29","J30","MECH1","MECH2","MECH3","TP1","TP2","TP3","TP4","TP5","TP6","TP7","TP8","TP9","TP10","TP11","U1","U11","U7"],
+  "alternate_sources": {
+    "C415541": "https://www.newark.com/murata/grm32er71a476me15l/cap-47-f-10v-20-x7r-1210/dp/08AC2728",
+    "C2936861": "https://www.mouser.com/en/ProductDetail/Panasonic-Industry/AQY221R2VY",
+    "C42231658": "https://www.digikey.com/en/products/detail/infineon-technologies/IQD005N04NM6SCATMA1/25595571",
+    "C5761919": "https://www.digikey.com/en/products/detail/samtec-inc/SSW-120-22-G-D-VS/7893787",
+    "C151255": "https://www.digikey.com/en/products/detail/littelfuse-inc/SMBJ16CA/688275"
+  },
+  "external_housing_codes": {"Mating housings for J5,J22,J25,J26,J27":"C265411"},
+  "optional_samples": {"J4":"C2685092","U7 socket pair":"C2685211","R25":"C482628","R27":"C482614"},
+  "sample_notes": {
+    "J4":"Drill, height and mating conflicts. Evaluation sample only. Use retained Samtec for current geometry.",
+    "U7 socket pair":"Plated drills hit fixed opposite-side JST pads and other copper. Evaluation sample only. Use retained Samtec SMT geometry.",
+    "R25":"Retained design 1.32 MΩ. Optional 1.33 MΩ sample for separately qualified LTE rail.",
+    "R27":"Retained design 1.12 MΩ. Optional 1.13 MΩ sample exceeds the XM125 rail limit in the conservative static screen."
+  }
+}

@@ -7,6 +7,7 @@ Start with the [current project README](../README.md) for KiCad, validation, and
 | Current engineering | [DRC repairs](engineering/DRC_REPAIR.md), [mechanical review](engineering/MECHANICAL_REVIEW.md), [In3 midpoint update](engineering/MIDPOINT.md) |
 | Project | [Changelog](project/CHANGELOG.md), [roadmap](project/ROADMAP.md), [contribution guide](project/CONTRIBUTING.md), [licensing](project/LICENSE_STATUS.md) |
 | Architecture | [System overview](architecture/overview.md), [power domains](architecture/power_domains.md) |
+| Purchasing | [Sourcing](hardware/component_sourcing.md), [connector compatibility](hardware/connector_compatibility.md), [substitutions](hardware/component_substitutions.md), [procurement](manufacturing/procurement.md) |
 | Hardware | [PCB](hardware/pcb.md), [power management](hardware/power_management.md), [connectors](hardware/connectors.md), [pinout](hardware/pinout.md), [Orange Pi](hardware/orange_pi.md), [MicoAir](hardware/micoair.md), [LTE](hardware/lte.md), [sensors](hardware/sensors.md) |
 | Mechanical | [Overview](mechanical/overview.md), [cooling](mechanical/cooling.md), [mounting](mechanical/mounting.md), [tolerances](mechanical/tolerances.md), [CAD development](mechanical/cad_development.md) |
 | Integration | [Software](integration/software.md), [interfaces](integration/interfaces.md) |

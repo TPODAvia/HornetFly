@@ -1763,7 +1763,7 @@
 				)
 			)
 		)
-		(property "Value" "ACCESSORY FUSE TBD"
+		(property "Value" "6.3A fuse candidate"
 			(at 220.98 55.118 90)
 			(effects
 				(font
@@ -1794,6 +1794,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Littelfuse"
+			(at 220.98 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "045106.3MRL"
+			(at 220.98 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C178982"
+			(at 220.98 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C178982.html"
+			(at 220.98 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/fuse-451-and-453-datasheet?assetguid=533cd5cc-956c-4243-867f-6ab5a62f6ba1"
+			(at 220.98 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | RFQ sample, retain original land pattern pending solderability and fault coordination"
+			(at 220.98 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_Fuse2410")
@@ -1812,7 +1836,7 @@
 				)
 			)
 		)
-		(property "Value" "OP rail fuse candidate"
+		(property "Value" "4A fuse candidate"
 			(at 369.57 55.118 90)
 			(effects
 				(font
@@ -1820,7 +1844,7 @@
 				)
 			)
 		)
-		(property "Footprint" "HF_Compact:R20_Fuse2410"
+		(property "Footprint" "HF_Compact:Littelfuse_451_2410_F2"
 			(at 369.57 58.42 0)
 			(effects
 				(font
@@ -1842,6 +1866,30 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Manufacturer" "Littelfuse"
+			(at 369.57 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "0451004.MRL"
+			(at 369.57 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C27515"
+			(at 369.57 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C27515.html"
+			(at 369.57 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.littelfuse.com/assetdocs/fuse-451-and-453-datasheet?assetguid=533cd5cc-956c-4243-867f-6ab5a62f6ba1"
+			(at 369.57 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | RFQ sample, fault coordination and fit pending"
+			(at 369.57 58.42 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(symbol
@@ -2706,6 +2754,30 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 256.54 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "CL10C220JB8NNNC"
+			(at 256.54 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C1653"
+			(at 256.54 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C1653.html"
+			(at 256.54 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://static6.arrow.com/aropdfconversion/319a74f40bb0176ae5dcb3229bc5244299f7fbd2/specsheetcl10c220jb8nnn20250614.pdf"
+			(at 256.54 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | 22 pF C0G candidate matches nominal device and lands"
+			(at 256.54 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(symbol
@@ -4640,6 +4712,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 543.56 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "CL10C220JB8NNNC"
+			(at 543.56 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C1653"
+			(at 543.56 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C1653.html"
+			(at 543.56 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://static6.arrow.com/aropdfconversion/319a74f40bb0176ae5dcb3229bc5244299f7fbd2/specsheetcl10c220jb8nnn20250614.pdf"
+			(at 543.56 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | 22 pF C0G candidate matches nominal device and lands"
+			(at 543.56 146.05 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_R0603")
@@ -6267,6 +6363,10 @@
 				)
 			)
 		)
+		(property "Sourcing_Status" "Retain 1.32M | 1.33M C482628 is a separate RFQ sample"
+			(at 205.74 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_R0603")
@@ -7364,6 +7464,10 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Sourcing_Status" "Retain 1.12M | 1.13M C482614 is a separate RFQ sample"
+			(at 492.76 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(symbol

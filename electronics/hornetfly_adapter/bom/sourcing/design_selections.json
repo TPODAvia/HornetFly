@@ -1,0 +1,63 @@
+{
+  "C10": {
+    "code": "C1653",
+    "datasheet": "https://static6.arrow.com/aropdfconversion/319a74f40bb0176ae5dcb3229bc5244299f7fbd2/specsheetcl10c220jb8nnn20250614.pdf",
+    "status": "DNP | 22 pF C0G candidate matches nominal device and lands"
+  },
+  "C16": {
+    "code": "C1653",
+    "datasheet": "https://static6.arrow.com/aropdfconversion/319a74f40bb0176ae5dcb3229bc5244299f7fbd2/specsheetcl10c220jb8nnn20250614.pdf",
+    "status": "DNP | 22 pF C0G candidate matches nominal device and lands"
+  },
+  "C23": {
+    "code": "C95843",
+    "datasheet": "https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do",
+    "status": "DNP | bias-screened input bypass, assembly qualification pending"
+  },
+  "C24": {
+    "code": "C95843",
+    "datasheet": "https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do",
+    "status": "DNP | bias-screened input bypass, assembly qualification pending"
+  },
+  "F1": {
+    "code": "C178982",
+    "value": "6.3A fuse candidate",
+    "datasheet": "https://www.littelfuse.com/assetdocs/fuse-451-and-453-datasheet?assetguid=533cd5cc-956c-4243-867f-6ab5a62f6ba1",
+    "status": "DNP | RFQ sample, retain original land pattern pending solderability and fault coordination"
+  },
+  "F2": {
+    "code": "C27515",
+    "value": "4A fuse candidate",
+    "footprint": "HF_Compact:Littelfuse_451_2410_F2",
+    "datasheet": "https://www.littelfuse.com/assetdocs/fuse-451-and-453-datasheet?assetguid=533cd5cc-956c-4243-867f-6ab5a62f6ba1",
+    "status": "DNP | RFQ sample, fault coordination and fit pending"
+  },
+  "Q11": {
+    "code": "C42231658",
+    "datasheet": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iqd005n04nm6sc-datasheet-en.pdf",
+    "status": "Exact retained part | DNP propulsion engineering hold",
+    "alternate": "https://www.digikey.com/en/products/detail/infineon-technologies/IQD005N04NM6SCATMA1/25595571"
+  },
+  "Q13": {
+    "code": "C42231658",
+    "datasheet": "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iqd005n04nm6sc-datasheet-en.pdf",
+    "status": "Exact retained part | DNP propulsion engineering hold",
+    "alternate": "https://www.digikey.com/en/products/detail/infineon-technologies/IQD005N04NM6SCATMA1/25595571"
+  },
+  "J4": {
+    "code": "C5761919",
+    "datasheet": "https://www.samtec.com/products/ssw-120-22-g-d-vs",
+    "status": "Retain SMT socket | FH-00148 drill and mating height conflicts",
+    "alternate": "https://www.digikey.com/en/products/detail/samtec-inc/SSW-120-22-G-D-VS/7893787"
+  },
+  "U7": {
+    "status": "Retain SMT socket geometry | FH-00780 through-holes conflict with fixed connectors",
+    "datasheet": "https://www.waveshare.com/wiki/SIM7600G-H_4G_Module"
+  },
+  "R25": {
+    "status": "Retain 1.32M | 1.33M C482628 is a separate RFQ sample"
+  },
+  "R27": {
+    "status": "Retain 1.12M | 1.13M C482614 is a separate RFQ sample"
+  }
+}

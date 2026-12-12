@@ -2864,6 +2864,30 @@
 		(pin "8"
 			(uuid "40422b1f-411c-4425-b661-9db97e45cc49")
 		)
+		(property "Manufacturer" "Infineon"
+			(at 393.7 62.23 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "IQD005N04NM6SCATMA1"
+			(at 393.7 62.23 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C42231658"
+			(at 393.7 62.23 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C42231658.html"
+			(at 393.7 62.23 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iqd005n04nm6sc-datasheet-en.pdf"
+			(at 393.7 62.23 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "Exact retained part | DNP propulsion engineering hold"
+			(at 393.7 62.23 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:IQD005N04NM6SC")
@@ -2930,6 +2954,30 @@
 		)
 		(pin "8"
 			(uuid "0b2c92ec-d8a4-4198-b124-86b38127aa18")
+		)
+		(property "Manufacturer" "Infineon"
+			(at 472.44 57.15 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "IQD005N04NM6SCATMA1"
+			(at 472.44 57.15 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C42231658"
+			(at 472.44 57.15 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C42231658.html"
+			(at 472.44 57.15 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iqd005n04nm6sc-datasheet-en.pdf"
+			(at 472.44 57.15 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "Exact retained part | DNP propulsion engineering hold"
+			(at 472.44 57.15 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(symbol

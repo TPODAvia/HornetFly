@@ -2,8 +2,9 @@
 
 | File | Purpose |
 | --- | --- |
-| [Adapter BOM](Adapter_BOM.csv) | Current six-layer DRC Repair inventory |
-| [Manufacturer quote BOMs and placement files](../manufacturing/rfq/assembly/) | Quote scope with or without the XM125 radar |
+| [Adapter BOM](Adapter_BOM.csv) | Current six-layer sourcing inventory |
+| [Current purchasing BOM](LCSC_Purchasing_BOM.csv) | Loose parts RFQ, including DNP support circuitry |
+| [Optional samples](Component_Alternatives.csv) and [separate crimp quote](JST_Crimp_Contacts_Separate.csv) | Excluded from the main quote subtotal |
 | [External mating hardware](external_mating_hardware.csv) | Provisional external modules, cables and mating connectors |
 | [Mechanical BOM](mechanical_BOM.csv) | Nominal mounting and cooling parts for design review |
 
