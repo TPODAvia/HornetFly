@@ -1,0 +1,1 @@
+Opens reduced {'VBAT_RAW': 12, 'CELL_MID': 4, 'PACK_FET_SRC': 2, 'PACK_G_Q11': 1, 'PACK_G_Q13': 1, 'PACK_EN': 3, 'PACK_VCAP': 1, 'PACK_GATE': 3} increased {} DRC increase {} DRC decrease {} Warnings 58 58

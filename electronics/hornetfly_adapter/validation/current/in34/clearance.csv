@@ -1,0 +1,11 @@
+moved,nearby,clearance_mm,intersection_mm3
+R68,H5,5.717429,0
+R68,H6,1.062163,0
+R68,=>[0:1:1:64],0.12,0
+C42,H5,2.94686,0
+C42,REV47_Power_Solder_Stubs_REF,15.792774,0
+C42,=>[0:1:1:64],0.12,0
+U23,H5,2.683607,0
+U23,REV47_Power_Solder_Stubs_REF,12.306721,0
+U23,R20_C1210_REF_5,0.92,0
+U23,=>[0:1:1:64],0.12,0

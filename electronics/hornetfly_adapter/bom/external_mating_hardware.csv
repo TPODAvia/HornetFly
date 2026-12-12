@@ -1,0 +1,21 @@
+Item,Qty,Interface,Review disposition
+Orange Pi Zero 3W,1,J4 SMT 40 pin,Preinstalled male header plus independent mounting
+MicoAir AIO harness C1/C2/C3,3,J5/J26/J27 SH 6 way,Factory-prepared 3x6 pad harness or qualified fixture; mark three cables and verify continuity
+Pi 5 PWM fan,1,J1 JST SH side-entry,Verify fan cable and mounting
+FC I2C tee,1,J2 JST SH 4 pin,Verify cable mapping
+TMF8829 carrier,4,J6-J9 JST SH 7 pin,Verify SPI carrier and harness
+Tilt servo,4,J10-J13 JST SH 3 pin,Verify stall current and wire gauge; rated alternative if required
+XM125,1,SMD LGA,Factory solder; circuit pending
+SIM7600E-H Waveshare 24012,1,Two 13-pin male headers soldered to module,Plug-in on outward F.Cu face; verify supplied male header length and current rating
+Finder 2,1,J16 JST SH 3 pin,Verify cable mapping
+Two matched 1S battery cells,2,J17/J28 solder pads,Series midpoint and propulsion path remain unqualified; see current schematic and power engineering gates.
+Female socket strips (SMT candidate Samtec SSW-113-22-G-S-VS),2,1x13 2.54 mm,Verify actual land pattern and mated height before routing
+ASPD-4525 donor pressure sensor,1,U11 integrated,No J3; verify donor components and hose clearance.
+Gimbal harness,1,J24 JST SH 4 pin,FC UART8; optional qualified power via R54.
+LTE service cable,1,J25 JST SH 6 pin,Native modem signals; verify levels.
+UART / I2C expansion cable,2,J31/J32 JST SH 7 pin,"Switched 3.3 V; separate UART0/UART1, shared I2C. J31.7 NC; J32.7 GPIO28."
+FC service cable,1,J23 JST SH 7 pin,New pinout; UART8 removed.
+JST SHR-03V-S-B mating housing reference,5,JST SH 1 mm cable assembly,"External accessory; nominal geometry; verify exact housing and crimp contacts, not an additional PCB BOM item."
+JST SHR-04V-S-B mating housing reference,3,JST SH 1 mm cable assembly,"External accessory; nominal geometry; verify exact housing and crimp contacts, not an additional PCB BOM item."
+JST SHR-06V-S-B mating housing reference,5,JST SH 1 mm cable assembly,"External accessory; nominal geometry; verify exact housing and crimp contacts, not an additional PCB BOM item."
+JST SHR-07V-S-B mating housing reference,8,JST SH 1 mm cable assembly,"External accessory; nominal geometry; verify exact housing and crimp contacts, not an additional PCB BOM item."

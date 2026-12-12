@@ -1,0 +1,22 @@
+GND area (mm2), original and current 3887.21 3874.49 outlines 1 1
+In1 segment sums, mm
+ASPD_SCL_FC 17.78
+ASPD_SDA_FC 15.63
+AUX_EF_EN 5.97
+AUX_EF_OV 10.2
+CELL2_POL_LED 5.64
+FAN_TACH_OUT 26.04
+FC_LED_PWM11 61.36
+FC_PWM5 65.04
+FC_PWM6 118.08
+FC_PWM8 70.6
+FC_TX5 19.34
+LTE_RESET 33.36
+LTE_STATUS 13.35
+OP_I2C0_SDA 10.68
+OP_UART2_RX 30.13
+OP_UART2_TX 25.13
+PACK_OV 4.96
+SENSOR_FB 4.31
+SERVO_FB 1.72
+New gaps in L2 beneath projected priority track centerlines, mm, sampled at up to 0.05 mm

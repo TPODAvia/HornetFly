@@ -1,0 +1,2 @@
+Reference,Old X (mm),Old Y (mm),New X (mm),New Y (mm),Old angle,New angle,Side,Reason,Check
+R77,142.00,86.50,142.00,86.18,0,0,F.Cu,Clear H5 courtyard and reconstruct local switched supply escape,Native continuity and nominal STEP solid comparison

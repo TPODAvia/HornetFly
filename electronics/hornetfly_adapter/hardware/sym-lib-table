@@ -1,0 +1,1 @@
+(sym_lib_table (version 7) (lib (name "HF_Compact") (type "KiCad") (uri "${KIPRJMOD}/symbols/HF_Compact.kicad_sym") (options "") (descr "HornetFly compact harness symbols")))

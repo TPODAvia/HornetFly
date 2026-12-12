@@ -1,0 +1,122 @@
+Replaced or edited ('ASPD_SUPPLY', (138.735, 84.94), (144.873, 84.94), 0, 250000) to None
+Replaced or edited ('ASPD_SUPPLY', (123.457, 86.368), (137.307, 86.368), 0, 250000) to None
+Replaced or edited ('ASPD_SUPPLY', (137.307, 86.368), (138.735, 84.94), 0, 250000) to None
+Replaced or edited ('GND', (135.595, 113.63), (135.565, 113.755), 0, 200000) to ('GND', (135.555, 113.63), (135.565, 113.755), 0, 200000)
+Replaced or edited ('GND', (135.23, 109.33), (134.92, 109.02), 0, 250000) to ('GND', (135.23, 109.33), (134.56, 109.37), 0, 250000)
+Replaced or edited ('GND', (135.595, 113.1), (135.595, 113.63), 0, 200000) to ('GND', (135.555, 113.1), (135.555, 113.63), 0, 200000)
+Replaced or edited ('GND', (191.6, 106.5), (191.6, 106.5), 0, 500000) to None
+Replaced or edited ('GND', (134.92, 109.02), (134.92, 109.02), 0, 500000) to ('GND', (134.56, 109.37), (134.56, 109.37), 0, 500000)
+Replaced or edited ('BEC_5V', (190.55, 105.073), (190.55, 105.073), 0, 600000) to ('BEC_5V', (190.55, 104.985), (190.55, 104.985), 0, 600000)
+Replaced or edited ('BEC_5V', (193.325, 105.0), (193.325, 106.052), 2, 750000) to ('BEC_5V', (193.325, 105.0), (193.325, 106.42), 2, 750000)
+Replaced or edited ('BEC_5V', (188.948, 105.073), (190.55, 105.073), 2, 750000) to ('BEC_5V', (188.948, 105.073), (190.55, 104.985), 2, 750000)
+Replaced or edited ('BEC_5V', (191.552, 107.825), (190.0, 107.825), 2, 750000) to ('BEC_5V', (191.92, 107.825), (190.0, 107.825), 2, 750000)
+Replaced or edited ('BEC_5V', (193.325, 106.052), (191.552, 107.825), 2, 750000) to ('BEC_5V', (193.325, 106.42), (191.92, 107.825), 2, 750000)
+Replaced or edited ('BEC_5V', (189.8, 105.073), (190.55, 105.073), 6, 1500000) to ('BEC_5V', (189.8, 105.073), (190.55, 104.985), 6, 1500000)
+Replaced or edited ('FAN_PWM_IN', (144.3, 120.7), (145.45, 119.55), 6, 200000) to ('FAN_PWM_IN', (144.3, 120.887), (145.45, 119.55), 6, 200000)
+Replaced or edited ('FAN_PWM_IN', (140.2, 120.7), (144.3, 120.7), 6, 200000) to ('FAN_PWM_IN', (140.2, 120.7), (144.3, 120.887), 6, 200000)
+Replaced or edited ('OP_3V3', (137.47, 108.45), (138.04, 108.93), 0, 250000) to ('OP_3V3', (137.6, 108.49), (138.04, 108.93), 0, 250000)
+Replaced or edited ('OP_3V3', (135.05, 108.06), (137.47, 108.45), 0, 250000) to ('OP_3V3', (135.05, 108.06), (137.6, 108.49), 0, 250000)
+Replaced or edited ('OP_I2C0_SDA', (154.35, 126.55), (157.25, 123.65), 8, 200000) to None
+Replaced or edited ('OP_I2C0_SCL', (154.86, 125.44), (157.05, 123.25), 8, 200000) to None
+Replaced or edited ('OP_UART2_TX', (139.2, 94.2), (140.6, 94.2), 4, 200000) to ('OP_UART2_TX', (139.2, 93.93), (140.99, 93.93), 4, 200000)
+Replaced or edited ('OP_UART2_TX', (134.95, 89.95), (139.2, 94.2), 4, 200000) to ('OP_UART2_TX', (134.95, 89.95), (139.2, 93.93), 4, 200000)
+Replaced or edited ('OP_UART2_TX', (140.6, 94.2), (146.05, 99.65), 4, 200000) to ('OP_UART2_TX', (140.99, 93.93), (146.05, 99.65), 4, 200000)
+Replaced or edited ('OP_UART2_RX', (137.2, 95.05), (137.9, 95.75), 0, 200000) to ('OP_UART2_RX', (137.2, 95.05), (137.82, 95.24), 0, 200000)
+Replaced or edited ('OP_UART2_RX', (137.9, 95.75), (137.9, 95.75), 0, 500000) to ('OP_UART2_RX', (137.82, 95.24), (137.82, 95.24), 0, 500000)
+Replaced or edited ('OP_UART2_RX', (137.95, 95.75), (150.1, 107.9), 4, 200000) to None
+Replaced or edited ('OP_UART2_RX', (137.9, 95.75), (137.95, 95.75), 4, 200000) to ('OP_UART2_RX', (137.82, 95.24), (138.2, 95.24), 4, 200000)
+Replaced or edited ('SPI3_CS0', (156.5, 126.7), (159.9, 123.3), 0, 200000) to None
+Replaced or edited ('OP_GPIO28', (156.65, 126.0), (156.95, 125.7), 8, 200000) to None
+Replaced or edited ('OP_GPIO28', (155.7, 125.8), (156.45, 125.8), 8, 200000) to None
+Replaced or edited ('OP_GPIO28', (154.52, 126.95), (155.7, 125.8), 8, 200000) to None
+Replaced or edited ('OP_GPIO28', (156.95, 125.7), (157.3, 125.7), 8, 200000) to None
+Replaced or edited ('OP_GPIO28', (156.45, 125.8), (156.65, 126.0), 8, 200000) to None
+Replaced or edited ('OP_GPIO38_I2S_DIN', (140.5, 96.8), (141.5, 96.8), 2, 200000) to ('OP_GPIO38_I2S_DIN', (140.38, 96.8), (141.5, 96.8), 2, 200000)
+Replaced or edited ('OP_GPIO38_I2S_DIN', (138.4, 85.6), (138.4, 94.7), 2, 200000) to ('OP_GPIO38_I2S_DIN', (138.4, 85.6), (138.4, 94.82), 2, 200000)
+Replaced or edited ('OP_GPIO38_I2S_DIN', (138.4, 94.7), (140.5, 96.8), 2, 200000) to ('OP_GPIO38_I2S_DIN', (138.4, 94.82), (140.38, 96.8), 2, 200000)
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (134.5, 97.7), (135.4, 97.7), 2, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (132.9, 96.1), (134.5, 97.7), 2, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (140.4, 98.7), (140.7, 99.0), 2, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (136.4, 98.7), (140.4, 98.7), 2, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (135.4, 97.7), (136.4, 98.7), 2, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (140.7, 99.1), (142.3, 100.7), 2, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (140.7, 99.0), (140.7, 99.1), 2, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (142.3, 100.7), (143.8, 100.7), 2, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (132.9, 95.9), (132.9, 96.1), 2, 200000) to None
+Replaced or edited ('FC_PWM5', (133.1, 98.3), (136.3, 95.1), 4, 200000) to ('FC_PWM5', (133.1, 98.3), (136.74, 94.55), 4, 200000)
+Replaced or edited ('FC_PWM5', (139.1, 95.1), (144.4, 100.4), 4, 200000) to ('FC_PWM5', (140.7, 94.49), (144.4, 100.4), 4, 200000)
+Replaced or edited ('FC_PWM5', (136.3, 95.1), (139.1, 95.1), 4, 200000) to ('FC_PWM5', (136.74, 94.55), (140.7, 94.49), 4, 200000)
+Replaced or edited ('FC_PWM7', (136.8, 103.45), (145.95, 112.6), 8, 200000) to None
+Replaced or edited ('FC_PWM7', (135.75, 102.45), (135.75, 103.15), 8, 200000) to None
+Replaced or edited ('FC_PWM7', (135.75, 103.15), (136.05, 103.45), 8, 200000) to None
+Replaced or edited ('FC_PWM7', (136.05, 103.45), (136.8, 103.45), 8, 200000) to None
+Replaced or edited ('RADAR_1V8', (145.958, 118.291), (143.287, 120.962), 2, 250000) to None
+Replaced or edited ('VBAT_FUSED', (135.85, 112.1), (133.6, 112.1), 2, 1300000) to ('VBAT_FUSED', (135.79, 112.1), (133.6, 112.1), 2, 1300000)
+Replaced or edited ('VBAT_FUSED', (137.5, 113.75), (135.85, 112.1), 2, 1300000) to ('VBAT_FUSED', (137.5, 113.75), (135.79, 112.1), 2, 1300000)
+Replaced or edited ('SERVO_EN', (164.4, 91.8), (164.8, 92.2), 2, 200000) to ('SERVO_EN', (164.36, 92.01), (164.8, 92.2), 2, 200000)
+Replaced or edited ('SERVO_EN', (163.7, 92.5), (164.4, 91.8), 2, 200000) to ('SERVO_EN', (163.7, 92.5), (164.36, 92.01), 2, 200000)
+Replaced or edited ('SLEEP_ACTIVE', (140.2, 95.2), (140.2, 95.2), 0, 600000) to ('SLEEP_ACTIVE', (140.24, 95.157), (140.24, 95.157), 0, 600000)
+Replaced or edited ('SLEEP_ACTIVE', (134.5, 100.2), (135.4, 100.2), 2, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (159.0, 89.7), (156.1, 92.6), 2, 200000) to ('SLEEP_ACTIVE', (159.0, 89.89), (156.1, 92.6), 2, 200000)
+Replaced or edited ('SLEEP_ACTIVE', (133.7, 101.0), (134.5, 100.2), 2, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (160.5, 89.3), (160.1, 89.7), 2, 200000) to ('SLEEP_ACTIVE', (160.5, 89.3), (160.1, 89.89), 2, 200000)
+Replaced or edited ('SLEEP_ACTIVE', (135.6, 101.9), (136.5, 102.8), 2, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (135.4, 100.2), (135.6, 100.4), 2, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (160.1, 89.7), (159.0, 89.7), 2, 200000) to ('SLEEP_ACTIVE', (160.1, 89.89), (159.0, 89.89), 2, 200000)
+Replaced or edited ('SLEEP_ACTIVE', (133.3, 102.0), (133.7, 101.6), 2, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (135.6, 100.4), (135.6, 101.9), 2, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (140.2, 95.2), (142.1, 95.2), 2, 200000) to ('SLEEP_ACTIVE', (140.24, 95.157), (142.1, 95.2), 2, 200000)
+Replaced or edited ('SLEEP_ACTIVE', (133.7, 101.6), (133.7, 101.0), 2, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (137.6, 96.5), (139.0, 96.5), 6, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (136.5, 97.6), (137.6, 96.5), 6, 200000) to None
+Replaced or edited ('SLEEP_ACTIVE', (140.2, 95.3), (140.2, 95.2), 6, 200000) to ('SLEEP_ACTIVE', (140.2, 95.3), (140.24, 95.157), 6, 200000)
+Replaced or edited ('SLEEP_ACTIVE', (139.0, 96.5), (140.2, 95.3), 6, 200000) to None
+Replaced or edited ('BQ_VC0', (191.0, 106.1), (191.1, 106.0), 6, 200000) to None
+Replaced or edited ('BQ_VC0', (191.3, 106.0), (193.2, 104.1), 6, 200000) to None
+Replaced or edited ('BQ_VC0', (189.1, 107.8), (190.8, 106.1), 6, 200000) to None
+Replaced or edited ('BQ_VC0', (191.1, 106.0), (191.3, 106.0), 6, 200000) to None
+Replaced or edited ('BQ_VC0', (190.8, 106.1), (191.0, 106.1), 6, 200000) to None
+Replaced or edited ('VBAT_PROTECTED', (190.391, 110.55), (196.15, 104.791), 6, 2600000) to None
+Replaced or edited ('BQ_TOP_ISOLATED', (190.8, 106.9), (190.8, 105.7), 0, 200000) to ('BQ_TOP_ISOLATED', (190.72, 106.97), (190.8, 105.74), 0, 200000)
+Replaced or edited ('BQ_TOP_ISOLATED', (190.8, 105.7), (191.8, 104.7), 0, 200000) to ('BQ_TOP_ISOLATED', (190.8, 105.74), (191.8, 104.7), 0, 200000)
+Replaced or edited ('BQ_TOP_ISOLATED', (190.8, 106.9), (190.8, 106.9), 0, 500000) to ('BQ_TOP_ISOLATED', (190.72, 106.97), (190.72, 106.97), 0, 500000)
+Replaced or edited ('BQ_TOP_ISOLATED', (190.62, 106.9), (190.8, 106.9), 6, 200000) to ('BQ_TOP_ISOLATED', (190.62, 106.9), (190.72, 106.97), 6, 200000)
+Replaced or edited ('PACK_OV', (139.5, 96.4), (140.4, 97.3), 2, 200000) to None
+Replaced or edited ('PACK_OV', (137.3, 96.4), (139.5, 96.4), 2, 200000) to None
+Replaced or edited ('PACK_OV', (140.4, 97.3), (140.6, 97.3), 2, 200000) to ('PACK_OV', (140.32, 97.311), (140.6, 97.3), 2, 200000)
+Replaced or edited ('PACK_OV', (137.1, 96.2), (137.3, 96.4), 2, 200000) to None
+Replaced or edited ('PACK_OV', (138.2, 97.3), (137.1, 96.2), 4, 200000) to None
+Replaced or edited ('PACK_OV', (138.2, 100.7), (138.2, 97.3), 4, 200000) to None
+Replaced or edited ('PACK_VALID', (158.9, 90.5), (161.1, 88.3), 0, 200000) to None
+Replaced or edited ('PACK_VALID', (156.4, 125.4), (156.3, 125.4), 0, 200000) to None
+Replaced or edited ('PACK_VALID', (156.1, 125.2), (155.7, 125.2), 0, 200000) to None
+Replaced or edited ('PACK_VALID', (156.6, 125.2), (156.4, 125.4), 0, 200000) to None
+Replaced or edited ('PACK_VALID', (156.3, 125.4), (156.1, 125.2), 0, 200000) to None
+Replaced or edited ('PACK_VALID', (158.9, 92.2), (158.9, 90.5), 0, 200000) to None
+Replaced or edited ('PACK_VALID', (156.6, 125.2), (156.6, 125.2), 0, 600000) to None
+Replaced or edited ('PACK_VALID', (157.1, 124.7), (156.6, 125.2), 2, 200000) to ('PACK_VALID', (157.1, 124.7), (156.61, 124.793), 2, 200000)
+Replaced or edited ('PACK_VALID', (135.7, 107.2), (144.45, 115.45), 8, 200000) to None
+Replaced or edited ('VBAT_SERVO_PROTECTED', (163.92, 91.21), (163.92, 91.21), 0, 600000) to ('VBAT_SERVO_PROTECTED', (164.49, 91.32), (164.49, 91.32), 0, 500000)
+Replaced or edited ('AUX_EF_EN', (136.85, 111.435), (137.045, 111.435), 0, 200000) to ('AUX_EF_EN', (136.85, 111.435), (136.53, 111.435), 0, 200000)
+Replaced or edited ('AUX_EF_EN', (137.045, 111.435), (137.43, 111.62), 0, 200000) to ('AUX_EF_EN', (136.53, 111.435), (136.55, 110.68), 0, 200000)
+Replaced or edited ('AUX_EF_EN', (137.43, 111.62), (137.43, 111.62), 0, 500000) to ('AUX_EF_EN', (136.55, 110.68), (136.55, 110.68), 0, 500000)
+Replaced or edited ('AUX_EF_EN', (137.43, 111.62), (135.15, 111.63), 4, 200000) to ('AUX_EF_EN', (136.55, 110.68), (135.15, 111.63), 4, 200000)
+Replaced or edited ('AUX_EF_OV', (136.045, 110.795), (135.905, 110.655), 0, 200000) to ('AUX_EF_OV', (136.0, 110.87), (135.905, 110.655), 0, 200000)
+Replaced or edited ('AUX_EF_OV', (133.85, 110.52), (133.85, 110.25), 0, 200000) to ('AUX_EF_OV', (133.85, 110.52), (133.79, 110.305), 0, 200000)
+Replaced or edited ('AUX_EF_OV', (136.045, 111.235), (136.045, 110.795), 0, 200000) to ('AUX_EF_OV', (136.005, 111.235), (136.0, 110.87), 0, 200000)
+Replaced or edited ('AUX_EF_OV', (133.85, 110.25), (133.85, 110.25), 0, 500000) to ('AUX_EF_OV', (133.79, 110.305), (133.79, 110.305), 0, 500000)
+Replaced or edited ('AUX_EF_OV', (133.85, 110.25), (133.85, 108.95), 4, 200000) to ('AUX_EF_OV', (133.79, 110.305), (133.85, 108.95), 4, 200000)
+Replaced or edited ('AUX_EF_ILM', (136.045, 113.1), (136.045, 113.96), 0, 200000) to ('AUX_EF_ILM', (136.005, 113.1), (136.005, 113.96), 0, 200000)
+Replaced or edited ('AUX_EF_ILM', (136.045, 113.96), (135.83, 114.175), 0, 200000) to ('AUX_EF_ILM', (136.005, 113.96), (135.83, 114.175), 0, 200000)
+Replaced or edited ('AUX_EF_DVDT', (133.68, 109.4), (134.5, 109.4), 0, 200000) to ('AUX_EF_DVDT', (133.68, 109.4), (133.88, 109.45), 0, 200000)
+Replaced or edited ('AUX_EF_DVDT', (134.5, 109.865), (134.74, 110.105), 0, 200000) to ('AUX_EF_DVDT', (134.39, 110.105), (134.74, 110.105), 0, 200000)
+Replaced or edited ('AUX_EF_DVDT', (134.5, 109.4), (134.5, 109.865), 0, 200000) to ('AUX_EF_DVDT', (133.88, 109.45), (134.39, 110.105), 0, 200000)
+Replaced or edited ('SERVO_EF_EN', (163.1, 92.2), (163.1, 91.2), 0, 200000) to ('SERVO_EF_EN', (163.1, 92.2), (163.04, 91.2), 0, 200000)
+Replaced or edited ('SERVO_EF_EN', (163.1, 91.2), (163.1, 91.2), 0, 600000) to ('SERVO_EF_EN', (163.04, 91.2), (163.04, 91.2), 0, 500000)
+Replaced or edited ('SERVO_EF_EN', (163.1, 91.2), (161.8, 91.2), 2, 200000) to ('SERVO_EF_EN', (163.04, 91.2), (161.8, 91.2), 2, 200000)
+Prior objects 3258 current 3441
+C42 (136.255, 109.33) 180.0 (136.341, 109.33) 180.0
+U23 (135.82, 112.185) -90.0 (135.78, 112.185) -90.0
+Local zone connection change Q7 2 GND
+R68 (135.85, 109.95) 90.0 (135.49, 109.95) 90.0
+All other footprint poses and all DNP flags, PCB sides and pad nets unchanged

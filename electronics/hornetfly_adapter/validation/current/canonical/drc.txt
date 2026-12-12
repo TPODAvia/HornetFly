@@ -1,0 +1,23 @@
+** Drc report for HornetFly_Adapter.kicad_pcb **
+** Created on 2026-12-12T20:38:19+0300 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 3 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(137.5000 mm, 116.5000 mm): Footprint F1
+    @(142.0000 mm, 117.5000 mm): Footprint H6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(137.0000 mm, 117.5000 mm): Footprint D7
+    @(142.0000 mm, 117.5000 mm): Footprint H6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(205.3500 mm, 96.0000 mm): Footprint U11
+    @(210.0000 mm, 111.0000 mm): Footprint H7
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

@@ -1,0 +1,79 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T12:58:37+0300",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604",
+            "violations": []
+        },
+        {
+            "path": "/Orange Pi and flight-controller interfaces/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/7acb5676-d7d5-58c3-a252-1703c4014907",
+            "violations": []
+        },
+        {
+            "path": "/Servo and buzzer interfaces/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/b50edab2-3736-5230-9d0c-62d306c40ee9",
+            "violations": []
+        },
+        {
+            "path": "/LiDAR and LTE interfaces/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/a562a439-6820-5146-a151-95eac9ce68cb",
+            "violations": []
+        },
+        {
+            "path": "/Regulated power distribution/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/d409b1b4-7de5-5db3-badb-a0bbc24c6f43",
+            "violations": []
+        },
+        {
+            "path": "/External expansion and service connectors/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/2158c07f-954e-587d-b163-01401bc959dd",
+            "violations": []
+        },
+        {
+            "path": "/Blower control and tachometer/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/1e30b203-2c07-54b2-853a-ee8d1ef3c30a",
+            "violations": []
+        },
+        {
+            "path": "/Integrated airspeed sensor/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/a53d903d-ea99-5e95-ae3e-6af5f9c56a45",
+            "violations": []
+        },
+        {
+            "path": "/XM125 radar and debug/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/c44e473a-67ee-484c-9f01-38ffeabb7902",
+            "violations": []
+        },
+        {
+            "path": "/Deep Sleep and switched peripheral supplies/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb",
+            "violations": []
+        },
+        {
+            "path": "/Battery, current and temperature monitoring/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/5fa64c62-1c58-4fbd-84e5-83678fdaf17f",
+            "violations": []
+        },
+        {
+            "path": "/Battery input and propulsion protection/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/7ebbcbd4-5ab9-46cb-b126-20174a8cb285",
+            "violations": []
+        },
+        {
+            "path": "/Chassis and mounting hardware/",
+            "uuid_path": "/e35f5766-739e-5d43-b234-238578f94604/ef8b4b00-e31c-4676-a10e-a830ad2b1e1a",
+            "violations": []
+        }
+    ],
+    "source": "HornetFly_Adapter.kicad_sch"
+}

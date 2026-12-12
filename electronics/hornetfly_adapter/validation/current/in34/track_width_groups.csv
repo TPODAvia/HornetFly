@@ -1,0 +1,10 @@
+net,layer,subsystem,rule,undersized segments
+CELL_MID,B.Cu,Input protection,Propulsion copper review outer,3
+CELL_MID,F.Cu,Input protection,Propulsion copper review outer,3
+CELL_MID,In3.Cu,Input protection,Propulsion copper review inner,14
+CELL_MID,In4.Cu,Input protection,Propulsion copper review inner,9
+PACK_FET_SRC,B.Cu,Input protection,Propulsion copper review outer,4
+VBAT_RAW,B.Cu,Input protection,Propulsion copper review outer,10
+VBAT_RAW,F.Cu,Input protection,Propulsion copper review outer,7
+VBAT_RAW,In3.Cu,Input protection,Propulsion copper review inner,10
+VBAT_RAW,In4.Cu,Input protection,Propulsion copper review inner,41

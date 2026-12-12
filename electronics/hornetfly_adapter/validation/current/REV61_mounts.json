@@ -1,0 +1,89 @@
+{
+  "revision": 61,
+  "hole": {
+    "ref": "H7",
+    "center_kicad_mm": [
+      210,
+      111
+    ],
+    "drill_mm": 3.2,
+    "plating": "NPTH",
+    "hardware_reserve_diameter_mm": 6,
+    "edge_distance_mm": 3
+  },
+  "shared": [
+    "H5",
+    "H6"
+  ],
+  "FC": [
+    "H5",
+    "H6"
+  ],
+  "exhaust": [
+    "H5",
+    "H6",
+    "H7"
+  ],
+  "case_only": [
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+  ],
+  "removed_copper": [
+    {
+      "kind": "segment",
+      "uuid": "\"4db25766-ea96-4080-bb12-bac80d2e2238\"",
+      "net": "3",
+      "layer": "\"B.Cu\"",
+      "start": [
+        210.387,
+        114.3768
+      ],
+      "end": [
+        205.55,
+        109.5398
+      ],
+      "width": 0.25,
+      "edge_distance_mm": 1.9891
+    }
+  ],
+  "native_drc": "not run",
+  "board_drill_removed_volume_mm3": 12.867963509122092,
+  "parts": {
+    "FC_Holder_Suction_Duct": {
+      "solid_valid": true,
+      "solids": 1,
+      "volume_mm3": 12146.124369115967,
+      "case_clearance_intersections_mm3": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0
+      },
+      "mount_bore_intersections_mm3": [
+        0,
+        0
+      ],
+      "changed_local_region_component_intersections": []
+    },
+    "OrangePi_Exhaust_Duct": {
+      "solid_valid": true,
+      "solids": 1,
+      "volume_mm3": 7558.332700666616,
+      "case_clearance_intersections_mm3": {
+        "H1": 0,
+        "H2": 0,
+        "H3": 0,
+        "H4": 0
+      },
+      "mount_bore_intersections_mm3": [
+        0,
+        0,
+        0
+      ],
+      "changed_local_region_component_intersections": []
+    }
+  },
+  "duct_to_duct_intersection_mm3": 0
+}

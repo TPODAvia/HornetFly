@@ -1,0 +1,11 @@
+# Local EDA and CAD output
+*.kicad_prl
+*.lck
+*-backups/
+__pycache__/
+.venv/
+mechanical/source/generated/
+validation/native-output/
+validation/cad-output/
+.DS_Store
+Thumbs.db

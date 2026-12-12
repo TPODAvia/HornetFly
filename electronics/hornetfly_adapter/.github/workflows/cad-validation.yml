@@ -1,0 +1,16 @@
+name: Independent duct regeneration
+on: [workflow_dispatch, pull_request]
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r mechanical/source/requirements.txt
+      - run: python mechanical/source/standalone_rev62.py --out validation/cad-output --clearance 0.30
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nominal-duct-geometry
+          path: validation/cad-output/

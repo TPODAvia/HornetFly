@@ -1,0 +1,82 @@
+(footprint "Standby_FC_Pads_Board1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(locked yes)
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -3.5 90)
+		(layer "F.Fab")
+		(uuid "8f892154-d62b-4ab5-ad57-fb0836f37d24")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Standby_FC_Pads_Board1"
+		(at 0 2.9 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e0156349-57d6-4f70-b189-ee6b7dcc53ea")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "79a4f7ec-ca0e-45ac-9d4a-56fcbaec3fcb")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6357c642-a10b-48ef-9b5a-dd169bdb1651")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -5.1 -2.1)
+		(end 5.1 2.1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b82c726f-f24c-43bb-884a-f0157ef6a161")
+	)
+	(pad "1" smd roundrect
+		(at -2.75 -0.2 270)
+		(size 3.6 3.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(zone_connect 2)
+		(uuid "650551c0-656b-46d2-832a-a32e1607eb3b")
+	)
+	(pad "2" smd roundrect
+		(at 2.75 -0.2 270)
+		(size 3.6 3.5)
+		(layers "F.Cu" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "c860e872-41ef-4acd-8622-1e2c0cc056a3")
+	)
+	(embedded_fonts no)
+)

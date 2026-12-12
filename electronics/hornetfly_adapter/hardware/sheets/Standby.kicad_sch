@@ -1,0 +1,5030 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(uuid "0e1a5541-9dc2-4b1e-87fb-3c4eaf38d901")
+	(paper "A2")
+	(title_block
+		(title "HornetFly Rev50 — Deep Sleep and switched peripheral supplies")
+		(rev "50")
+		(date "2026-12-09")
+		(company "HornetFly | Engineering prototype")
+	)
+	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 1.27)
+						(xy -1.016 1.905)
+						(xy 0 2.54)
+						(xy 1.016 1.905)
+						(xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "HF_Compact:Standby_R0603"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 6.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Standby_R0603"
+				(at 0 4.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:Standby_R0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Standby control resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Standby_R0603_0_1"
+				(rectangle
+					(start -1.016 2.54)
+					(end 1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Standby_R0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Standby_NMOS_GSD"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 8.08 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Standby_NMOS_GSD"
+				(at 0 6.08 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:Standby_SOT23_GSD"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "AO3400A logic-level NMOS"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Standby_NMOS_GSD_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905)
+						(xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0)
+						(xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508)
+						(xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27)
+						(xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778)
+						(xy 3.302 -1.778)
+						(xy 3.302 1.778)
+						(xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0)
+						(xy 2.032 0.381)
+						(xy 2.032 -0.381)
+						(xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 2.54 0)
+						(xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381)
+						(xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381)
+						(xy 2.921 -0.254)
+						(xy 3.683 -0.254)
+						(xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Standby_NMOS_GSD_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Standby_TPS22918"
+			(pin_names
+				(offset 0.508)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 9.35 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Standby_TPS22918"
+				(at 0 7.35 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:Standby_SOT23_6"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "TPS22918 active-high 2A switch; check exact land pattern"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Standby_TPS22918_0_1"
+				(rectangle
+					(start -16.51 5.08)
+					(end 16.51 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Standby_TPS22918_1_1"
+				(pin passive line
+					(at -20.32 2.54 0)
+					(length 3.81)
+					(name "VIN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -8.89 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -20.32 0 0)
+					(length 3.81)
+					(name "ON"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 0 180)
+					(length 3.81)
+					(name "CT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -2.54 180)
+					(length 3.81)
+					(name "QOD"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 2.54 180)
+					(length 3.81)
+					(name "VOUT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Wire_1S"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 6.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Wire_1S"
+				(at 0 4.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:Standby_Cell2_Pads"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Second 1S cell, series midpoint and pack positive"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Wire_1S_0_1"
+				(rectangle
+					(start -3.81 3.81)
+					(end 2.54 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 1.8415)
+					(end -2.286 0.6985)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 -0.6985)
+					(end -2.286 -1.8415)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Wire_1S_1_1"
+				(pin passive line
+					(at -7.62 1.27 0)
+					(length 3.81)
+					(name "CELL-"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -1.27 0)
+					(length 3.81)
+					(name "CELL+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Wire_FC"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 6.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Wire_FC"
+				(at 0 4.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:Standby_FC_Pads"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "FC power solder pads; propulsion rating not qualified"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Wire_FC_0_1"
+				(rectangle
+					(start -3.81 3.81)
+					(end 2.54 -3.81)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 1.8415)
+					(end -2.286 0.6985)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 -0.6985)
+					(end -2.286 -1.8415)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Wire_FC_1_1"
+				(pin passive line
+					(at -7.62 1.27 0)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -1.27 0)
+					(length 3.81)
+					(name "FC_SW+"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Service_Enable"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 6.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Service_Enable"
+				(at 0 4.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:Standby_Service_Pads"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Normally open physical bench-only enable link"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Service_Enable_0_1"
+				(circle
+					(center 0 1.905)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.905)
+					(radius 0.508)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.397)
+						(xy 1.905 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Service_Enable_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.397)
+					(name "GPIO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.397)
+					(name "SLEEP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Standby_C0603"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 6.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "Standby_C0603"
+				(at 0 4.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:Standby_C0603"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "10 V X7R input bypass; verify effective capacitance"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Standby_C0603_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width .508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width .508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Standby_C0603_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 3.048)
+					(name "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 3.048)
+					(name "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:IQD005N04NM6SC"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 10.62 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "IQD005N04NM6SC"
+				(at 0 8.62 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:PG_WHSON_8_U02_SourceDown"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.infineon.com/assets/row/public/documents/24/49/infineon-iqd005n04nm6sc-datasheet-en.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "40 V N-channel source-down MOSFET; pins 1-3 S, 4 G, 5-8 D; exposed top tab D"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "IQD005N04NM6SC_0_1"
+				(polyline
+					(pts
+						(xy 0.254 1.905)
+						(xy 0.254 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.254 0)
+						(xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 2.286)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 0.508)
+						(xy 0.762 -0.508)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.27)
+						(xy 0.762 -2.286)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.762 -1.778)
+						(xy 3.302 -1.778)
+						(xy 3.302 1.778)
+						(xy 0.762 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.016 0)
+						(xy 2.032 0.381)
+						(xy 2.032 -0.381)
+						(xy 1.016 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 1.651 0)
+					(radius 2.794)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 2.54)
+						(xy 2.54 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.54 1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(circle
+					(center 2.54 -1.778)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -2.54)
+						(xy 2.54 0)
+						(xy 0.762 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.921 0.381)
+						(xy 3.683 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.302 0.381)
+						(xy 2.921 -0.254)
+						(xy 3.683 -0.254)
+						(xy 3.302 0.381)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "IQD005N04NM6SC_1_1"
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:LM74502DDFR"
+			(pin_names
+				(offset 0.508)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0 10.62 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "LM74502DDFR"
+				(at 0 8.62 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:TI_DDF0008A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lm74502.pdf"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "High-side N-channel load switch controller, charge pump"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LM74502DDFR_0_1"
+				(rectangle
+					(start -16.51 6.35)
+					(end 16.51 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "LM74502DDFR_1_1"
+				(pin input line
+					(at -20.32 1.27 0)
+					(length 3.81)
+					(name "EN_UVLO"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 3.81)
+					(name "GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 20.32 -3.81 180)
+					(length 3.81)
+					(name "NC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 -1.27 180)
+					(length 3.81)
+					(name "VCAP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -20.32 3.81 0)
+					(length 3.81)
+					(name "VS"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 20.32 3.81 180)
+					(length 3.81)
+					(name "GATE"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -20.32 -1.27 0)
+					(length 3.81)
+					(name "OV"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 20.32 1.27 180)
+					(length 3.81)
+					(name "SRC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Standby_Zener_KA"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(pin_numbers
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 6.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Value" "BZT52C15"
+				(at 0 4.81 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:Standby_SOD123_KA"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "15 V gate-source clamp; candidate verify pulse and leakage"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Standby_Zener_KA_0_1"
+				(polyline
+					(pts
+						(xy -1.778 -1.905)
+						(xy 1.778 -1.905)
+						(xy 0 1.905)
+						(xy -1.778 -1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 1.905)
+						(xy 1.778 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.159 1.397)
+						(xy -1.778 1.905)
+						(xy 1.778 1.905)
+						(xy 2.159 2.413)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Standby_Zener_KA_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.905)
+					(name "K"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.905)
+					(name "A"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:GND"
+		(power)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	)
+	(sheet_instances
+		(path "/"
+			(page "10")
+		)
+	)
+	(text "DEEP SLEEP AND SWITCHED PERIPHERAL SUPPLIES"
+		(at 15.24 12.7 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3048b713-5d34-45d6-8dbc-5680bb87333d")
+	)
+	(text "REV 50  |  Same electrical design as Rev49  |  DNP and qualification status unchanged"
+		(at 15.24 20.32 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "a536968d-fac4-4071-85ae-890c75605a8e")
+	)
+	(text "01  /  Cell 2, switched FC output and sleep enable"
+		(at 19.05 34.29 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d2f34fe2-1c9a-42c4-892a-271b80b7cf1a")
+	)
+	(polyline
+		(pts
+			(xy 15.24 30.48)
+			(xy 574.04 30.48)
+			(xy 574.04 96.52)
+			(xy 15.24 96.52)
+			(xy 15.24 30.48)
+		)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(uuid "08bcbe8a-071e-4907-baa0-961095be2872")
+	)
+	(symbol
+		(lib_id "HF_Compact:Wire_1S")
+		(at 77.47 62.23 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "764e839f-6292-411f-b2c9-55f4022af0d2")
+		(property "Reference" "J28"
+			(at 77.47 54.61 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "CELL 2 1S INPUT"
+			(at 77.47 57.023 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_Cell2_Pads_Board1"
+			(at 77.47 62.23 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 62.23 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "966442fc-776f-4fed-b6a3-880f65f33d01")
+		)
+		(pin "2"
+			(uuid "76d0a022-43a7-42eb-bd43-f9c7c878c1d8")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "J28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Wire_FC")
+		(at 184.15 62.23 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7238dd32-5735-4c31-aa29-9353b0b8fea5")
+		(property "Reference" "J29"
+			(at 184.15 54.61 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "FC SWITCHED OUT - BENCH ONLY"
+			(at 184.15 57.023 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_FC_Pads_Board1"
+			(at 184.15 62.23 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 62.23 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8cef07fd-6959-49a5-ae35-68ac521497c8")
+		)
+		(pin "2"
+			(uuid "9c5b3e13-9b4d-41a8-82b6-7fa4d79fcba9")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "J29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Service_Enable")
+		(at 313.69 62.23 90)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "06b9da35-dc1d-40ca-ad03-665ca5b5aa5c")
+		(property "Reference" "J30"
+			(at 313.69 56.896 90)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "OPEN = RUN; CLOSE = BENCH SLEEP ENABLE"
+			(at 313.69 58.928 90)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_Service_Pads_Board1"
+			(at 313.69 62.23 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 313.69 62.23 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bfb8b909-99bb-426f-945f-2f93ba108e34")
+		)
+		(pin "2"
+			(uuid "ae2c3f5c-da37-4966-abe6-30ff142e5f2d")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "J30")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_R0603")
+		(at 262.89 81.28 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "5f0567b9-eca1-4530-8693-11a5fd30aa9a")
+		(property "Reference" "R31"
+			(at 266.319 79.883 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 266.319 82.677 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_R0603_Board1"
+			(at 262.89 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0a906519-286a-4083-be7e-e1d067732f79")
+		)
+		(pin "2"
+			(uuid "be6a54c1-4234-4952-9276-78818c18635a")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_R0603")
+		(at 368.3 81.28 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "67cd985c-ca61-438d-84cb-127f53a8e16b")
+		(property "Reference" "R32"
+			(at 371.729 79.883 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100k"
+			(at 371.729 82.677 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_R0603_Board2"
+			(at 368.3 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 81.28 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ab576ba2-ccfc-4777-8d15-f2bc2159edd0")
+		)
+		(pin "2"
+			(uuid "6a10b812-afe4-4d3d-a49c-3ce5436f6b91")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(hierarchical_label "CELL_MID"
+		(shape passive)
+		(at 67.31 60.96 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "8fbebc0f-4526-49ae-9c19-276161b44883")
+	)
+	(hierarchical_label "VBAT_RAW"
+		(shape passive)
+		(at 67.31 63.5 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "14926813-d743-4606-9841-a16da4c3fa05")
+	)
+	(hierarchical_label "FC_SW_VBAT"
+		(shape passive)
+		(at 173.99 63.5 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "8906416b-1235-49af-a22f-1d521df809c6")
+	)
+	(hierarchical_label "SLEEP_GPIO"
+		(shape passive)
+		(at 307.34 62.23 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "bfb6e32b-ab64-4f2c-9a3b-a19eead92a18")
+	)
+	(global_label "SLEEP_ACTIVE"
+		(shape passive)
+		(at 320.04 62.23 180)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "94010053-fce0-4737-876a-842c0533efd8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 320.04 62.23 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 262.89 88.9 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "65e4ca4f-2906-4bc4-9b4d-46cdf7efbc89")
+		(property "Reference" "#PWR50079"
+			(at 262.89 92.71 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 262.89 92.202 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 88.9 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ee12461a-79c6-4782-ac42-77b968c07083")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 173.99 60.96 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "e603b325-8a8c-403b-8d12-843748945295")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 173.99 60.96 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 368.3 88.9 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "af2e42af-11e9-47f6-b425-638004dd8100")
+		(property "Reference" "#PWR50080"
+			(at 368.3 92.71 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 368.3 92.202 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 368.3 88.9 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "89ab84f0-fd44-4265-b08d-5a33533869c2")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 69.85 60.96)
+			(xy 67.31 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6272d5ea-5fdb-4aa4-885e-32c0f323804e")
+	)
+	(wire
+		(pts
+			(xy 69.85 63.5)
+			(xy 67.31 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92ba1e52-df35-4b9b-902d-29e8b05897ad")
+	)
+	(wire
+		(pts
+			(xy 176.53 60.96)
+			(xy 173.99 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99f28f11-c672-448a-9b6f-d259ec66e00e")
+	)
+	(wire
+		(pts
+			(xy 262.89 85.09)
+			(xy 262.89 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51bbcad9-6090-4664-8a5f-315a7331d13a")
+	)
+	(wire
+		(pts
+			(xy 368.3 88.9)
+			(xy 368.3 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da622b73-055c-4768-92cf-73cd13df1d69")
+	)
+	(wire
+		(pts
+			(xy 176.53 63.5)
+			(xy 173.99 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98613a90-8d7b-459e-869e-3325372b966f")
+	)
+	(wire
+		(pts
+			(xy 262.89 74.93)
+			(xy 262.89 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f478ed31-3ccf-4179-8ed7-a91ba6927ed1")
+	)
+	(wire
+		(pts
+			(xy 262.89 74.93)
+			(xy 307.34 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f0ab19c-c497-4d26-a4dd-20a56c0cd2f6")
+	)
+	(wire
+		(pts
+			(xy 307.34 62.23)
+			(xy 309.88 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d23a25b-8e4b-49b8-a0d7-092a069613e5")
+	)
+	(wire
+		(pts
+			(xy 307.34 62.23)
+			(xy 307.34 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfc96a89-e9e4-41ff-b88c-66965c8bf535")
+	)
+	(wire
+		(pts
+			(xy 320.04 74.93)
+			(xy 368.3 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a7d3249-a7d8-42ca-bbec-8e322687c24c")
+	)
+	(wire
+		(pts
+			(xy 320.04 74.93)
+			(xy 320.04 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "329544fe-c4d2-48b9-b0ac-fff2cd703659")
+	)
+	(wire
+		(pts
+			(xy 368.3 77.47)
+			(xy 368.3 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e93c4d2-313a-4ceb-a83c-3f89fee8208d")
+	)
+	(wire
+		(pts
+			(xy 317.5 62.23)
+			(xy 320.04 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3d81545-6757-4350-8491-c72e67653e35")
+	)
+	(text "02  /  Servo enable"
+		(at 19.05 110.49 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "713136fb-0e14-4ace-aeaa-53f21eda7645")
+	)
+	(polyline
+		(pts
+			(xy 15.24 106.68)
+			(xy 189.23 106.68)
+			(xy 189.23 220.98)
+			(xy 15.24 220.98)
+			(xy 15.24 106.68)
+		)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(uuid "263730b9-3293-4f73-8661-66707b25d364")
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_NMOS_GSD")
+		(at 102.87 176.53 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "b961b453-3e54-4b96-87df-93fdf29302db")
+		(property "Reference" "Q3"
+			(at 109.22 173.99 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 109.22 176.53 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_SOT23_GSD_Board1"
+			(at 102.87 176.53 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 176.53 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "99575fe3-7d47-4928-9205-3b6b689736f5")
+		)
+		(pin "2"
+			(uuid "acb7d144-a7d6-453d-bfb6-3d515b042067")
+		)
+		(pin "3"
+			(uuid "d2b165f9-ff4c-466b-ab23-05f1b09a997b")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "Q3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_R0603")
+		(at 105.41 143.51 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "c1b2c3f6-8642-40cd-88e7-321536e44ecf")
+		(property "Reference" "R33"
+			(at 108.839 142.113 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 108.839 144.907 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_R0603_Board3"
+			(at 105.41 143.51 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 105.41 143.51 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "13a202cd-e33e-4768-b311-23286ca4b517")
+		)
+		(pin "2"
+			(uuid "50d76dcd-e468-48c7-915b-012df538f8e4")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "SLEEP_ACTIVE"
+		(shape passive)
+		(at 95.25 176.53 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "ab9d01f7-e3a9-4fc5-88b9-fd5881720c9f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.25 176.53 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "VBAT_SERVO_PROTECTED"
+		(shape passive)
+		(at 105.41 137.16 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "7ab3e1da-d7d2-4f36-b3d9-de0762f8de45")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 105.41 137.16 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(hierarchical_label "SERVO_EN"
+		(shape passive)
+		(at 105.41 154.94 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "408e52e9-0a56-48a0-9903-21dd0f9b4f5b")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 105.41 185.42 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "82530af4-7d7f-498e-9483-fc084b09887a")
+		(property "Reference" "#PWR50081"
+			(at 105.41 189.23 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 105.41 188.722 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 105.41 185.42 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "468d000c-758c-41f7-8755-0f9d76751e90")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 97.79 176.53)
+			(xy 95.25 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25075236-ef15-4b2a-b22d-6aca0265a13b")
+	)
+	(wire
+		(pts
+			(xy 105.41 185.42)
+			(xy 105.41 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f67f004a-4423-48b8-bdf3-fa3fa69e1a48")
+	)
+	(wire
+		(pts
+			(xy 105.41 154.94)
+			(xy 105.41 171.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74db7fb8-3196-4c62-8415-aa8c93218f16")
+	)
+	(wire
+		(pts
+			(xy 105.41 154.94)
+			(xy 105.41 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43e7c6f8-1041-4d26-b464-0886216a2c37")
+	)
+	(wire
+		(pts
+			(xy 105.41 137.16)
+			(xy 105.41 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9c965b7-e4f7-41a7-957c-979befda9a61")
+	)
+	(text "03  /  Radar enable"
+		(at 205.74 110.49 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b326f3bf-83df-4a2a-a617-aae7fb1c748a")
+	)
+	(polyline
+		(pts
+			(xy 201.93 106.68)
+			(xy 375.92 106.68)
+			(xy 375.92 220.98)
+			(xy 201.93 220.98)
+			(xy 201.93 106.68)
+		)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(uuid "7aeff85e-adf6-4506-b3f1-5519878a085b")
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_NMOS_GSD")
+		(at 289.56 176.53 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "d0a70169-20e4-4f4a-8c4d-4f40a11acf0f")
+		(property "Reference" "Q4"
+			(at 295.91 173.99 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 295.91 176.53 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_SOT23_GSD_Board2"
+			(at 289.56 176.53 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 176.53 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f2f0f6a6-d858-4642-a9cf-cdf3703c031e")
+		)
+		(pin "2"
+			(uuid "ab6d457d-0a58-46da-baf4-83007b497266")
+		)
+		(pin "3"
+			(uuid "398803ba-f7e7-470e-9507-82ac86cc5aa6")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "Q4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_R0603")
+		(at 292.1 143.51 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "e29705e5-0ba1-4988-a4ad-da6da59398ec")
+		(property "Reference" "R34"
+			(at 295.529 142.113 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 295.529 144.907 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_R0603_Board4"
+			(at 292.1 143.51 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 143.51 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7ceee233-5adb-49ce-83bd-fdf0d73f4572")
+		)
+		(pin "2"
+			(uuid "2de77ce8-ce38-48ed-a74d-19cf6db72c4e")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "SLEEP_ACTIVE"
+		(shape passive)
+		(at 281.94 176.53 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "3247aa63-1898-4d48-b59f-115231012b64")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 281.94 176.53 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BEC_5V"
+		(shape passive)
+		(at 292.1 138.43 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "bbdfb53b-89f9-4cfc-aaf4-fe8119838346")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 292.1 138.43 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(hierarchical_label "RADAR_EN"
+		(shape passive)
+		(at 292.1 160.02 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "8de0ed42-58bf-41ec-aa64-8b2d9fdb4500")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 292.1 185.42 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "500e87d7-1e0e-4f06-b68a-22798249ead2")
+		(property "Reference" "#PWR50082"
+			(at 292.1 189.23 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 292.1 188.722 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 292.1 185.42 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5dcd573b-eb16-433d-b2a1-715b1f9b67e0")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 284.48 176.53)
+			(xy 281.94 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ce54d3e-396e-421d-8c2b-5604a822d25d")
+	)
+	(wire
+		(pts
+			(xy 292.1 185.42)
+			(xy 292.1 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cdf97e99-817d-4f14-bb6e-c146ff4591e1")
+	)
+	(wire
+		(pts
+			(xy 292.1 171.45)
+			(xy 292.1 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "041a1644-a192-407f-99de-695345b0f2dc")
+	)
+	(wire
+		(pts
+			(xy 292.1 160.02)
+			(xy 292.1 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "41686a05-8585-44b5-a402-2363a57b932d")
+	)
+	(wire
+		(pts
+			(xy 292.1 138.43)
+			(xy 292.1 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e907e2e2-39f7-41b5-8efc-128164410d8f")
+	)
+
+	(text "04  /  Propulsion enable and gate clamp"
+		(at 392.43 110.49 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d8230c7b-9a0d-419b-8cf1-0c1fd8b1d527")
+	)
+	(polyline
+		(pts
+			(xy 388.62 106.68)
+			(xy 574.04 106.68)
+			(xy 574.04 220.98)
+			(xy 388.62 220.98)
+			(xy 388.62 106.68)
+		)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(uuid "02df9af7-6569-4345-a912-840a7ce9babd")
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_NMOS_GSD")
+		(at 445.77 176.53 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "ba1b6b2c-1d81-4958-a392-da1ca6265efc")
+		(property "Reference" "Q7"
+			(at 452.12 173.99 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 452.12 176.53 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_SOT23_GSD_Board4"
+			(at 445.77 176.53 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 445.77 176.53 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "Q7")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82a3a8ed-fc79-47be-873b-bbfbe71c980e")
+		)
+		(pin "2"
+			(uuid "abdedc9d-06b6-467c-9fa5-b8a05cf68db6")
+		)
+		(pin "3"
+			(uuid "3cc5b13f-dcf4-4b43-93a8-52b85ff5b005")
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_Zener_KA")
+		(at 520.7 157.48 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "332c3807-f23d-42a9-8d12-12a5709b3b2a")
+		(property "Reference" "D1"
+			(at 524.129 156.083 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BZT52C15"
+			(at 524.129 158.877 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_SOD123_KA_Board1"
+			(at 520.7 157.48 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 520.7 157.48 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "D1")
+					(unit 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e534d017-7b4d-4531-afb2-6bb6adc8f49c")
+		)
+		(pin "2"
+			(uuid "9d5e531d-a9a1-41c7-a929-aa1a85ed0f07")
+		)
+	)
+	(global_label "SLEEP_ACTIVE"
+		(shape passive)
+		(at 438.15 176.53 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "2caaeb8a-8f0c-4f84-8614-71c572bb8af7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 438.15 176.53 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(hierarchical_label "PACK_EN"
+		(shape passive)
+		(at 448.31 168.91 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "18996227-3ac7-44e1-b428-84a602e4e439")
+	)
+	(global_label "PACK_GATE"
+		(shape passive)
+		(at 520.7 152.4 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "c6f6a2ac-cf16-41a3-928f-0d2b4c03ed79")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 520.7 152.4 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "PACK_FET_SRC"
+		(shape passive)
+		(at 520.7 162.56 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "4e78655a-71fe-4d00-beb1-25b335307e58")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 520.7 162.56 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 448.31 185.42 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2760cb4d-e892-421f-b1c5-33bc44e9330c")
+		(property "Reference" "#PWR50083"
+			(at 448.31 189.23 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 448.31 188.722 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 448.31 185.42 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9dfb3780-6c94-49aa-8674-47fe85b68816")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 440.69 176.53)
+			(xy 438.15 176.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "238c7fad-1107-4e8f-ab3d-cc214240e338")
+	)
+	(wire
+		(pts
+			(xy 448.31 181.61)
+			(xy 448.31 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7612bb5c-50e1-4efb-9896-87ba9d648dc4")
+	)
+	(wire
+		(pts
+			(xy 448.31 171.45)
+			(xy 448.31 168.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d2671724-22ee-4267-9c0f-21a6298ae4cb")
+	)
+	(wire
+		(pts
+			(xy 520.7 152.4)
+			(xy 520.7 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fce82356-6be2-4db1-a270-66943196dd86")
+	)
+
+	(wire
+		(pts
+			(xy 520.7 161.29)
+			(xy 520.7 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "66af7be7-eaf3-4741-8b8c-11816b9aefb8")
+	)
+
+	(text "05  /  Switched peripheral 5 V"
+		(at 19.05 234.95 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "ed428256-e00b-4b63-aad4-445b7e7a3cf2")
+	)
+	(polyline
+		(pts
+			(xy 15.24 231.14)
+			(xy 287.02 231.14)
+			(xy 287.02 374.65)
+			(xy 15.24 374.65)
+			(xy 15.24 231.14)
+		)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(uuid "4e85643d-dba7-4e8c-806e-d3709f11c0bb")
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_TPS22918")
+		(at 162.56 281.94 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "6c84309d-f3ea-40b3-9e3d-304959c159a2")
+		(property "Reference" "U8"
+			(at 162.56 273.05 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TPS22918DBVR"
+			(at 162.56 275.463 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_SOT23_6_Board1"
+			(at 162.56 281.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 281.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f6ad4ad1-39ec-4e72-a96a-df825d012e7d")
+		)
+		(pin "2"
+			(uuid "fa47e4b0-9b7b-4a25-a97e-6e7edab32366")
+		)
+		(pin "3"
+			(uuid "999b9132-a23c-4a92-8eba-b335123b9fbe")
+		)
+		(pin "4"
+			(uuid "58f334fb-c33a-45ab-bb4c-fe7bdad66830")
+		)
+		(pin "5"
+			(uuid "cdc4399d-ed55-4d7a-8248-4dc1abea0cf0")
+		)
+		(pin "6"
+			(uuid "5aa63512-6f73-4af7-8fb2-5ec74f3f7f1c")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_NMOS_GSD")
+		(at 93.98 325.12 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "be6714f5-9306-488b-a2b4-6f4bbeb61c68")
+		(property "Reference" "Q5"
+			(at 100.33 322.58 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 100.33 325.12 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_SOT23_GSD_Board3"
+			(at 93.98 325.12 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 93.98 325.12 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f08a0c2e-63b4-405b-87ba-673356ca9bdd")
+		)
+		(pin "2"
+			(uuid "a9d7b40b-5d6d-411d-9b23-6cec4d77893d")
+		)
+		(pin "3"
+			(uuid "704a21df-e794-4cc5-b160-4ad10d456450")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_R0603")
+		(at 96.52 289.56 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "e9ff8511-c128-436e-887b-983156e10dbd")
+		(property "Reference" "R35"
+			(at 99.949 288.163 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 99.949 290.957 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_R0603_Board5"
+			(at 96.52 289.56 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 96.52 289.56 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4b12c1c4-6587-49c4-9a38-9a61e9d0d638")
+		)
+		(pin "2"
+			(uuid "a70644d4-c623-4dda-82c0-cc62fb51af6d")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "R35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_C0603")
+		(at 50.8 262.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "ee13b226-7fe5-452b-840f-78f55db39eb0")
+		(property "Reference" "C23"
+			(at 54.229 261.493 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 10V X7R"
+			(at 54.229 264.287 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_C0603_Board1"
+			(at 50.8 262.89 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 50.8 262.89 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0ec12a7d-c9c8-490f-8bde-bf723a44b68b")
+		)
+		(pin "2"
+			(uuid "7eb24251-e38c-49d6-84d8-59dcb089f178")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "C23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 182.88 281.94)
+		(uuid "9cbf4bc1-59d7-493a-848c-f43c11fa54cc")
+	)
+	(no_connect
+		(at 182.88 284.48)
+		(uuid "3a00e3ef-b945-450a-b741-b76b61c85cf6")
+	)
+	(hierarchical_label "PERIPH_5V"
+		(shape passive)
+		(at 185.42 279.4 180)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "97082ff3-a18b-44b1-9003-f516626a0e4f")
+	)
+	(global_label "SLEEP_ACTIVE"
+		(shape passive)
+		(at 86.36 325.12 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "758e0196-4ce4-450a-98bc-7d46c92a4cdd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.36 325.12 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "PERIPH5_EN"
+		(shape passive)
+		(at 139.7 281.94 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "51cb854c-00ad-4875-9a36-82f31aa66d03")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 139.7 281.94 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "BEC_5V"
+		(shape passive)
+		(at 96.52 262.89 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "066e3fe5-ec8d-4dbf-a6d5-4d6d0fbe0758")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 96.52 262.89 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 50.8 270.51 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "27e0a3fa-9d27-4617-8901-6a4b61767470")
+		(property "Reference" "#PWR50084"
+			(at 50.8 274.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 50.8 273.812 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 50.8 270.51 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ce3086da-01d2-43f8-8892-85e46737a6cf")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 162.56 294.64 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "82419662-d958-4782-a7ec-fac62a1a4273")
+		(property "Reference" "#PWR50085"
+			(at 162.56 298.45 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 162.56 297.942 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 294.64 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a55104a3-5a06-4397-8328-62d1e6a72761")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 96.52 334.01 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "85dee443-41c1-4012-b4bd-61fd8e10865a")
+		(property "Reference" "#PWR50086"
+			(at 96.52 337.82 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 96.52 337.312 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 96.52 334.01 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "53f87438-f00c-4bcd-a0cd-da12fc2cf36e")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 96.52 257.81)
+			(xy 50.8 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d2a0bd5-0712-41d8-a60a-55a6b8c9ff68")
+	)
+	(wire
+		(pts
+			(xy 96.52 257.81)
+			(xy 96.52 262.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b14f9389-e8d8-47df-a6f3-f3914c85fb6d")
+	)
+	(junction
+		(at 50.8 257.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7710ac00-3453-43c9-9d43-36b30d114d73")
+	)
+
+	(wire
+		(pts
+			(xy 50.8 257.81)
+			(xy 50.8 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c78a5b39-b572-4049-9a98-61ea37ed8386")
+	)
+	(wire
+		(pts
+			(xy 142.24 279.4)
+			(xy 96.52 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e7d4ae1-8294-4c09-9438-8c5b7854ea53")
+	)
+	(wire
+		(pts
+			(xy 96.52 262.89)
+			(xy 96.52 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa2ea6fa-aed8-4ae1-89e8-a9413ea1b97f")
+	)
+	(junction
+		(at 96.52 279.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a53bcbc9-33d4-41bb-b9f7-7a9c0138c78f")
+	)
+	(wire
+		(pts
+			(xy 96.52 279.4)
+			(xy 96.52 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2213e498-9f9d-4043-b3db-ba5d1b524ab3")
+	)
+	(wire
+		(pts
+			(xy 50.8 266.7)
+			(xy 50.8 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d70e3f3c-ea3b-401d-a53c-0500badba287")
+	)
+	(wire
+		(pts
+			(xy 162.56 294.64)
+			(xy 162.56 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd08c648-1905-4a45-83bf-b595c60b4726")
+	)
+	(wire
+		(pts
+			(xy 96.52 334.01)
+			(xy 96.52 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e22ceeb3-7f4b-4470-9ef9-2268c197bab8")
+	)
+	(wire
+		(pts
+			(xy 139.7 281.94)
+			(xy 142.24 281.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "956e8bac-b97c-47c4-8d67-350f5617546b")
+	)
+	(wire
+		(pts
+			(xy 139.7 281.94)
+			(xy 139.7 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97a3d25c-04f1-430c-b94d-0c4e1248aa5e")
+	)
+	(wire
+		(pts
+			(xy 96.52 320.04)
+			(xy 96.52 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7bdf78ad-9250-4f96-9f58-10095cf39f95")
+	)
+	(wire
+		(pts
+			(xy 139.7 294.64)
+			(xy 96.52 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5b9951b-1966-4745-984c-27dcef3e29f3")
+	)
+	(junction
+		(at 96.52 294.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e98db266-87b2-48bf-a2e0-914cc421b9a4")
+	)
+	(wire
+		(pts
+			(xy 96.52 294.64)
+			(xy 96.52 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcb7d30f-6be5-43a5-ad2e-1164bf9f4513")
+	)
+	(wire
+		(pts
+			(xy 185.42 279.4)
+			(xy 182.88 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9da514ce-c782-4e3e-b8b2-a4f1994fd67c")
+	)
+	(wire
+		(pts
+			(xy 86.36 325.12)
+			(xy 88.9 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "264bc251-1aaf-43ed-8e04-2eedfe127727")
+	)
+	(text "06  /  Switched peripheral 3.3 V"
+		(at 306.07 234.95 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "d02a3c6c-776d-4cf7-9a8e-a40012b66c52")
+	)
+	(polyline
+		(pts
+			(xy 302.26 231.14)
+			(xy 574.04 231.14)
+			(xy 574.04 374.65)
+			(xy 302.26 374.65)
+			(xy 302.26 231.14)
+		)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(uuid "9b0c3f4d-697f-49be-b47b-cd06c9a2e283")
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_TPS22918")
+		(at 449.58 281.94 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "6dc96c5a-da49-496f-9a26-20b9ff58e50f")
+		(property "Reference" "U9"
+			(at 449.58 273.05 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "TPS22918DBVR"
+			(at 449.58 275.463 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_SOT23_6_Board2"
+			(at 449.58 281.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 449.58 281.94 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "95d5d87a-8034-40b5-9a63-be5a98c563bf")
+		)
+		(pin "2"
+			(uuid "d2b131e5-46db-4da9-93af-f10d1049f158")
+		)
+		(pin "3"
+			(uuid "edf9faed-4f8b-4316-93a5-fd4be0dd2dfa")
+		)
+		(pin "4"
+			(uuid "ad3980dc-b1ca-41a6-8264-7b0a2518df4b")
+		)
+		(pin "5"
+			(uuid "2dd914f9-3e79-4381-9cf8-827b6f743681")
+		)
+		(pin "6"
+			(uuid "a872a544-ef37-4a5f-90cc-a274ec502124")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "U9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_NMOS_GSD")
+		(at 381 325.12 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "74e2ad07-98ac-4e71-8ea3-c9c98a2f07db")
+		(property "Reference" "Q6"
+			(at 387.35 322.58 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3400A"
+			(at 387.35 325.12 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_SOT23_GSD_Board2"
+			(at 381 325.12 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 381 325.12 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6e5f4f76-9f1d-4713-b9ec-04290ce77674")
+		)
+		(pin "2"
+			(uuid "347c2790-2efb-472c-9dba-f9d04219bda4")
+		)
+		(pin "3"
+			(uuid "8adc4093-1a49-49b2-90ac-809b351b88c3")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_R0603")
+		(at 383.54 289.56 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "e22fc4a3-f7f5-44aa-b75d-75a50a60821b")
+		(property "Reference" "R36"
+			(at 386.969 288.163 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "47k"
+			(at 386.969 290.957 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_R0603_Board5"
+			(at 383.54 289.56 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 289.56 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "622c6c08-b15f-4610-94a2-d6721bc7ab94")
+		)
+		(pin "2"
+			(uuid "1306eca7-9c53-4715-b595-6b82e8470ba9")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "R36")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Standby_C0603")
+		(at 337.82 262.89 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "b9d34ccc-6c05-4286-95a8-4a7287d7a3ca")
+		(property "Reference" "C24"
+			(at 341.249 261.493 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1uF 10V X7R"
+			(at 341.249 264.287 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "HF_Compact:Standby_C0603_Board2"
+			(at 337.82 262.89 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 262.89 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8e6349a0-1db9-4a4e-93d8-eb1e433a93fd")
+		)
+		(pin "2"
+			(uuid "309fe3f8-63e4-45e1-9e43-1445e434c879")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "C24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 469.9 281.94)
+		(uuid "f32906e3-9ecf-4b93-b00d-266fac7fd578")
+	)
+	(no_connect
+		(at 469.9 284.48)
+		(uuid "fee632d1-6df9-4e80-9a87-c80c36c779fc")
+	)
+	(hierarchical_label "PERIPH_3V3"
+		(shape passive)
+		(at 472.44 279.4 180)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "5f97328e-4fa8-4b4b-aafe-9909f3b86d10")
+	)
+	(global_label "SLEEP_ACTIVE"
+		(shape passive)
+		(at 373.38 325.12 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "97e16fb2-4e88-42d6-9410-c61c903486bf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 373.38 325.12 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "PERIPH3_EN"
+		(shape passive)
+		(at 426.72 281.94 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "a9e89730-4715-4676-823f-62a52f1398df")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 426.72 281.94 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "OP_3V3"
+		(shape passive)
+		(at 383.54 264.16 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "d252312b-fbd5-4071-ac60-04adf375d19c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 383.54 264.16 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 449.58 294.64 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "55f759f4-218e-4519-bd94-0fa816f3a691")
+		(property "Reference" "#PWR50087"
+			(at 449.58 298.45 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 449.58 297.942 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 449.58 294.64 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "d983e073-abf5-41e0-ad66-a85be2630dd6")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50087")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 337.82 270.51 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4a63f924-f41b-4e6a-b4de-98e43a46e962")
+		(property "Reference" "#PWR50088"
+			(at 337.82 274.32 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 337.82 273.812 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 337.82 270.51 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f05dcfb8-56d0-4b59-a6da-281fa966d0ec")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 383.54 334.01 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bf0c62fa-bc7f-4975-99f8-093fc1171547")
+		(property "Reference" "#PWR50089"
+			(at 383.54 337.82 0)
+			(effects
+				(font
+					(size 1.0 1.0)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 383.54 337.312 0)
+			(effects
+				(font
+					(size 0.9 0.9)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 383.54 334.01 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "5c073569-7a5a-4846-bd24-cc7dcc046aad")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/ea6bb194-8bf0-4676-9b0b-0c043ea1d0fb"
+					(reference "#PWR50089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 383.54 257.81)
+			(xy 383.54 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8e79263-401c-4c30-8758-bfc12a356411")
+	)
+	(wire
+		(pts
+			(xy 383.54 257.81)
+			(xy 337.82 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f3a37d6-717a-4fda-a675-308b09fd6baa")
+	)
+	(junction
+		(at 337.82 257.81)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c21ec8c8-70e7-4475-9e7c-20d0eedcf63c")
+	)
+	(wire
+		(pts
+			(xy 337.82 257.81)
+			(xy 337.82 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2242613-a8a8-4926-b8ff-821331d8fdde")
+	)
+
+	(junction
+		(at 383.54 279.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "670fdb39-5ae8-4be6-b56c-83b8b6759f39")
+	)
+	(wire
+		(pts
+			(xy 383.54 279.4)
+			(xy 383.54 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2054311f-e778-4cd8-a324-77c35011271b")
+	)
+	(wire
+		(pts
+			(xy 383.54 279.4)
+			(xy 429.26 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f43a183-3bbd-468c-b345-b160169dd8ca")
+	)
+	(wire
+		(pts
+			(xy 383.54 279.4)
+			(xy 383.54 264.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82a7668f-75d2-4a32-b561-649f124db4bf")
+	)
+	(wire
+		(pts
+			(xy 449.58 290.83)
+			(xy 449.58 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8e50732-cd85-4738-bc77-47e80f425f1b")
+	)
+	(wire
+		(pts
+			(xy 383.54 334.01)
+			(xy 383.54 330.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7f18584-1c08-4571-8e9b-b1f38b2f4451")
+	)
+	(wire
+		(pts
+			(xy 337.82 266.7)
+			(xy 337.82 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0f43a3a-a5db-4042-98ba-f05891c3d453")
+	)
+	(wire
+		(pts
+			(xy 426.72 294.64)
+			(xy 383.54 294.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8819985-bb66-41a2-8630-b27362d8eb30")
+	)
+	(wire
+		(pts
+			(xy 426.72 294.64)
+			(xy 426.72 281.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5986e884-1a53-43af-862d-9fbe59c4a067")
+	)
+	(junction
+		(at 383.54 294.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bfb9d49d-ca70-4d06-a94c-075a1b014ed1")
+	)
+	(wire
+		(pts
+			(xy 383.54 294.64)
+			(xy 383.54 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dab73ae5-2fb2-4f0c-af1f-b7d41fadb82b")
+	)
+	(wire
+		(pts
+			(xy 383.54 294.64)
+			(xy 383.54 320.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18a5220c-81fe-41ea-966c-fb043cf44f50")
+	)
+	(wire
+		(pts
+			(xy 426.72 281.94)
+			(xy 429.26 281.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a1733bc-6672-4bb3-84a2-2ebea26c3d04")
+	)
+	(wire
+		(pts
+			(xy 469.9 279.4)
+			(xy 472.44 279.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de33117c-a088-4769-a960-a2be5e11cfe1")
+	)
+	(wire
+		(pts
+			(xy 375.92 325.12)
+			(xy 373.38 325.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a159301a-93fa-47de-b559-53c6db7069dd")
+	)
+	(text "Hardware default: RUN if SLEEP_GPIO is LOW or floating. J30 is bench-only, not a flight safety interlock."
+		(at 24 91 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "cc46063d-8a04-45db-af63-bd2c31e1b638")
+	)
+	(text "U8/U9 switch expansion power; powered-off signals require isolation verification."
+		(at 24 366 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "99082e24-704d-44cc-8dea-d759e82f188f")
+	)
+)

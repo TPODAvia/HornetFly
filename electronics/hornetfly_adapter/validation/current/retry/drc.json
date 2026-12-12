@@ -1,0 +1,1645 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T18:59:06+0300",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "HornetFly_Adapter.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [VBAT_RAW] of U19 on F.Cu",
+                    "pos": {
+                        "x": 136.42,
+                        "y": 85.635
+                    },
+                    "uuid": "7f34e7ac-9b8b-404d-9afd-f54bb4f2cd3e"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of R59 on B.Cu",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 95.925
+                    },
+                    "uuid": "d228c79f-9e53-4cec-ae67-c68ea4e3580f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'VBAT_RAW distribution 130' [VBAT_RAW] on F.Cu, priority 3",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 96.2
+                    },
+                    "uuid": "b23360d4-e58f-435d-bdb4-10eac617e15b"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of C42 on F.Cu",
+                    "pos": {
+                        "x": 137.03,
+                        "y": 109.33
+                    },
+                    "uuid": "7199e67f-5222-4ac2-9854-59220caaddf0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VBAT_RAW] of C42 on F.Cu",
+                    "pos": {
+                        "x": 137.03,
+                        "y": 109.33
+                    },
+                    "uuid": "7199e67f-5222-4ac2-9854-59220caaddf0"
+                },
+                {
+                    "description": "Pad 5 [VBAT_RAW] of U23 on F.Cu",
+                    "pos": {
+                        "x": 135.82,
+                        "y": 111.935
+                    },
+                    "uuid": "0fb6111b-0671-496e-b1ef-d806bf184ce5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [VBAT_RAW] of C40 on B.Cu",
+                    "pos": {
+                        "x": 139.275,
+                        "y": 97.5
+                    },
+                    "uuid": "56209075-0dcd-4433-8fc6-4ef120783bc0"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of R59 on B.Cu",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 95.925
+                    },
+                    "uuid": "d228c79f-9e53-4cec-ae67-c68ea4e3580f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VBAT_RAW] of C41 on B.Cu",
+                    "pos": {
+                        "x": 139.275,
+                        "y": 103.0
+                    },
+                    "uuid": "2a72e298-5ee5-4dfd-9fc9-8e01e86d6866"
+                },
+                {
+                    "description": "Via [VBAT_RAW] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 135.1,
+                        "y": 102.7
+                    },
+                    "uuid": "a00b1da0-0d94-4d16-a0c3-f729837ceb13"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [VBAT_RAW] of U18 on B.Cu",
+                    "pos": {
+                        "x": 139.8,
+                        "y": 99.275
+                    },
+                    "uuid": "ae303ad5-9646-4d7d-b06f-429e6739f403"
+                },
+                {
+                    "description": "Pad 2 [VBAT_RAW] of C40 on B.Cu",
+                    "pos": {
+                        "x": 139.275,
+                        "y": 97.5
+                    },
+                    "uuid": "56209075-0dcd-4433-8fc6-4ef120783bc0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [VBAT_RAW] of U18 on B.Cu",
+                    "pos": {
+                        "x": 139.8,
+                        "y": 99.275
+                    },
+                    "uuid": "ae303ad5-9646-4d7d-b06f-429e6739f403"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of C41 on B.Cu",
+                    "pos": {
+                        "x": 139.275,
+                        "y": 103.0
+                    },
+                    "uuid": "2a72e298-5ee5-4dfd-9fc9-8e01e86d6866"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [VBAT_RAW] of R59 on B.Cu",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 95.925
+                    },
+                    "uuid": "d228c79f-9e53-4cec-ae67-c68ea4e3580f"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of R74 on F.Cu",
+                    "pos": {
+                        "x": 159.675,
+                        "y": 91.0
+                    },
+                    "uuid": "aad94884-268b-4e55-b736-ba248e621b34"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'VBAT_RAW distribution 124.5' [VBAT_RAW] on F.Cu, priority 3",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 121.65
+                    },
+                    "uuid": "badf6c59-6565-492c-8f70-dca7da56f374"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of R56 on F.Cu",
+                    "pos": {
+                        "x": 144.65,
+                        "y": 121.0
+                    },
+                    "uuid": "91504016-4a82-44ff-b8e3-9ca98e6841b7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [VBAT_RAW] of U24 on F.Cu",
+                    "pos": {
+                        "x": 163.75,
+                        "y": 93.0
+                    },
+                    "uuid": "452a2328-c21a-4f4e-ac42-97fa5a478e9d"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of C44 on F.Cu",
+                    "pos": {
+                        "x": 165.24,
+                        "y": 96.145
+                    },
+                    "uuid": "e7233398-92bc-448f-b386-fefee3969957"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 5 [VBAT_RAW] of U24 on F.Cu",
+                    "pos": {
+                        "x": 163.75,
+                        "y": 93.0
+                    },
+                    "uuid": "452a2328-c21a-4f4e-ac42-97fa5a478e9d"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of R74 on F.Cu",
+                    "pos": {
+                        "x": 159.675,
+                        "y": 91.0
+                    },
+                    "uuid": "aad94884-268b-4e55-b736-ba248e621b34"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [VBAT_RAW] of U22 on F.Cu",
+                    "pos": {
+                        "x": 192.42,
+                        "y": 105.635
+                    },
+                    "uuid": "156c312a-0c1c-440f-b31f-d2ce42761d28"
+                },
+                {
+                    "description": "Pad 1 [VBAT_RAW] of C44 on F.Cu",
+                    "pos": {
+                        "x": 165.24,
+                        "y": 96.145
+                    },
+                    "uuid": "e7233398-92bc-448f-b386-fefee3969957"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [CELL_MID] of D5 on B.Cu",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 114.65
+                    },
+                    "uuid": "da1a1489-947d-4f28-b98f-a218731b6785"
+                },
+                {
+                    "description": "Via [CELL_MID] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 150.15,
+                        "y": 121.24
+                    },
+                    "uuid": "ed1979b3-b54f-44a8-8d79-0ce24f9f77a5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Zone 'CELL_MID distribution 144' [CELL_MID] on F.Cu, priority 3",
+                    "pos": {
+                        "x": 144.0,
+                        "y": 80.5
+                    },
+                    "uuid": "d5169098-79f6-43e7-8106-2994d3543847"
+                },
+                {
+                    "description": "Pad 1 [CELL_MID] of R55 on F.Cu",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 90.35
+                    },
+                    "uuid": "97a33498-ec92-4155-b074-436db29231f6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Via [CELL_MID] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 151.98,
+                        "y": 121.85
+                    },
+                    "uuid": "c751ef57-bdfe-4d00-bf01-72c2624605be"
+                },
+                {
+                    "description": "Pad 2 [CELL_MID] of U20 on B.Cu",
+                    "pos": {
+                        "x": 155.42,
+                        "y": 126.135
+                    },
+                    "uuid": "2ac508b0-3579-42c7-adf9-ed67e57d967f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [CELL_MID] of U20 on B.Cu",
+                    "pos": {
+                        "x": 155.42,
+                        "y": 126.135
+                    },
+                    "uuid": "2ac508b0-3579-42c7-adf9-ed67e57d967f"
+                },
+                {
+                    "description": "Pad 3 [CELL_MID] of U21 on F.Cu",
+                    "pos": {
+                        "x": 184.92,
+                        "y": 109.635
+                    },
+                    "uuid": "1216d6de-5229-48f4-8fd9-4f30499a5102"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [PACK_FET_SRC] of Q11 on F.Cu",
+                    "pos": {
+                        "x": 139.865,
+                        "y": 101.74
+                    },
+                    "uuid": "373888da-a8c0-4c3c-9cf0-77723af45c89"
+                },
+                {
+                    "description": "Pad 8 [PACK_FET_SRC] of U18 on B.Cu",
+                    "pos": {
+                        "x": 139.8,
+                        "y": 101.225
+                    },
+                    "uuid": "294aa198-9491-43fc-b8b8-17d6be1c93ca"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [PACK_FET_SRC] of D1 on B.Cu",
+                    "pos": {
+                        "x": 141.35,
+                        "y": 101.75
+                    },
+                    "uuid": "3b941498-e8f9-41b8-af13-ad3290797034"
+                },
+                {
+                    "description": "Pad 2 [PACK_FET_SRC] of Q11 on F.Cu",
+                    "pos": {
+                        "x": 141.135,
+                        "y": 101.74
+                    },
+                    "uuid": "45aefa9b-27c1-495c-a9c1-89fa9c22e30e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [PACK_G_Q11] of R61 on F.Cu",
+                    "pos": {
+                        "x": 136.6,
+                        "y": 101.825
+                    },
+                    "uuid": "d05f16c9-8bd4-41fe-86ab-1b35f9c412de"
+                },
+                {
+                    "description": "Pad 4 [PACK_G_Q11] of Q11 on F.Cu",
+                    "pos": {
+                        "x": 138.595,
+                        "y": 101.9375
+                    },
+                    "uuid": "91c6e93e-272e-4815-8d1b-fea45f2d9612"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [PACK_G_Q13] of Q13 on F.Cu",
+                    "pos": {
+                        "x": 142.405,
+                        "y": 99.5625
+                    },
+                    "uuid": "9275a07f-6f60-4b9c-8d1f-772a58cb2067"
+                },
+                {
+                    "description": "Pad 2 [PACK_G_Q13] of R63 on B.Cu",
+                    "pos": {
+                        "x": 142.425,
+                        "y": 99.5
+                    },
+                    "uuid": "5b61d2af-b1d4-4e26-9f1b-ee9e7f717b24"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [PACK_EN] of Q7 on B.Cu",
+                    "pos": {
+                        "x": 134.9375,
+                        "y": 101.25
+                    },
+                    "uuid": "d118b5b1-c39e-42fd-8fe0-03c6f11ae52e"
+                },
+                {
+                    "description": "Pad 2 [PACK_EN] of R57 on B.Cu",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 103.925
+                    },
+                    "uuid": "dae385c3-4111-49e0-966a-626aa5471727"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PACK_EN] of R58 on B.Cu",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 98.575
+                    },
+                    "uuid": "a3e86ec5-c535-48b4-b984-62641c826253"
+                },
+                {
+                    "description": "Pad 3 [PACK_EN] of Q7 on B.Cu",
+                    "pos": {
+                        "x": 134.9375,
+                        "y": 101.25
+                    },
+                    "uuid": "d118b5b1-c39e-42fd-8fe0-03c6f11ae52e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PACK_EN] of U18 on B.Cu",
+                    "pos": {
+                        "x": 137.2,
+                        "y": 101.225
+                    },
+                    "uuid": "7cca9bf2-af87-4e0e-919c-ec9c039b73b9"
+                },
+                {
+                    "description": "Pad 3 [PACK_EN] of Q7 on B.Cu",
+                    "pos": {
+                        "x": 134.9375,
+                        "y": 101.25
+                    },
+                    "uuid": "d118b5b1-c39e-42fd-8fe0-03c6f11ae52e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [PACK_VCAP] of U18 on B.Cu",
+                    "pos": {
+                        "x": 137.2,
+                        "y": 99.275
+                    },
+                    "uuid": "db4187ca-5230-4074-95cc-90033a677417"
+                },
+                {
+                    "description": "Pad 1 [PACK_VCAP] of C40 on B.Cu",
+                    "pos": {
+                        "x": 137.725,
+                        "y": 97.5
+                    },
+                    "uuid": "83febf0b-84c3-4d53-aa59-743b0e01f79d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [PACK_GATE] of U18 on B.Cu",
+                    "pos": {
+                        "x": 139.8,
+                        "y": 99.925
+                    },
+                    "uuid": "fe3fb0d6-b52e-4c4b-906e-7a2eb3e10e70"
+                },
+                {
+                    "description": "Pad 1 [PACK_GATE] of R61 on F.Cu",
+                    "pos": {
+                        "x": 136.6,
+                        "y": 100.175
+                    },
+                    "uuid": "702c09e3-b9e4-45b7-b649-c8dcbca4bb65"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PACK_GATE] of R63 on B.Cu",
+                    "pos": {
+                        "x": 144.075,
+                        "y": 99.5
+                    },
+                    "uuid": "79430b83-7ef3-4858-8d95-9acb80f34989"
+                },
+                {
+                    "description": "Pad 6 [PACK_GATE] of U18 on B.Cu",
+                    "pos": {
+                        "x": 139.8,
+                        "y": 99.925
+                    },
+                    "uuid": "fe3fb0d6-b52e-4c4b-906e-7a2eb3e10e70"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [PACK_GATE] of D1 on B.Cu",
+                    "pos": {
+                        "x": 144.65,
+                        "y": 101.75
+                    },
+                    "uuid": "1512d775-abf3-4c21-a5bc-e726a9008dba"
+                },
+                {
+                    "description": "Pad 1 [PACK_GATE] of R63 on B.Cu",
+                    "pos": {
+                        "x": 144.075,
+                        "y": 99.5
+                    },
+                    "uuid": "79430b83-7ef3-4858-8d95-9acb80f34989"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 113.0
+                    },
+                    "uuid": "0257509c-c52b-4c81-b531-b33b5ac1c92e"
+                },
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 117.5
+                    },
+                    "uuid": "c12cf9be-896c-4381-b240-3e0e2f060c72"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint R56",
+                    "pos": {
+                        "x": 146.0,
+                        "y": 121.0
+                    },
+                    "uuid": "81a63a39-a421-40f9-82d1-dfcc3ba3d92a"
+                },
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 117.5
+                    },
+                    "uuid": "c12cf9be-896c-4381-b240-3e0e2f060c72"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 116.5
+                    },
+                    "uuid": "8541ca6e-f362-41e7-9be9-3ae63c291c00"
+                },
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 117.5
+                    },
+                    "uuid": "c12cf9be-896c-4381-b240-3e0e2f060c72"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D7",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 117.5
+                    },
+                    "uuid": "ad9490b8-b31a-44a4-bc1d-84955e54e130"
+                },
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 117.5
+                    },
+                    "uuid": "c12cf9be-896c-4381-b240-3e0e2f060c72"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U2",
+                    "pos": {
+                        "x": 146.5,
+                        "y": 115.0
+                    },
+                    "uuid": "aee036b9-59a6-4357-9502-76c955321e73"
+                },
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 117.5
+                    },
+                    "uuid": "c12cf9be-896c-4381-b240-3e0e2f060c72"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U11",
+                    "pos": {
+                        "x": 205.35,
+                        "y": 96.0
+                    },
+                    "uuid": "f9aa71d3-1d9c-48da-9de8-5bb12f86f5eb"
+                },
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 210.0,
+                        "y": 111.0
+                    },
+                    "uuid": "f9cd90b6-01a5-4b9f-9f42-92afe7cc97d9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R50",
+                    "pos": {
+                        "x": 193.5,
+                        "y": 94.0
+                    },
+                    "uuid": "1973c996-155d-4682-8c87-34398f7ed5c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint J22",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 83.8
+                    },
+                    "uuid": "2b19431f-9ef7-58d8-93c0-698bec7a56b0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R53",
+                    "pos": {
+                        "x": 200.0,
+                        "y": 113.0
+                    },
+                    "uuid": "5a99c15e-27b8-40f6-8f87-cd1ed5fa30e9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_FC_Pads' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint J29",
+                    "pos": {
+                        "x": 102.15,
+                        "y": 101.0
+                    },
+                    "uuid": "71d516ab-fa8c-4590-a627-547e2b59415b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C35",
+                    "pos": {
+                        "x": 195.5,
+                        "y": 95.0
+                    },
+                    "uuid": "7c992bed-cbcf-4cd8-97c7-bbaf167b56d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C33",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 95.0
+                    },
+                    "uuid": "87da2b09-873f-4c48-addb-cbd6fe48fa7c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R47",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 102.0
+                    },
+                    "uuid": "b27b0284-7e77-46b3-85fb-c3ec65f4fc56"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C34",
+                    "pos": {
+                        "x": 192.5,
+                        "y": 97.5
+                    },
+                    "uuid": "b9485daa-8d07-4b1a-86f7-c7fff7cf314c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C27",
+                    "pos": {
+                        "x": 210.95,
+                        "y": 103.2
+                    },
+                    "uuid": "c45acaa9-68c5-4bd4-8ca8-215ac204342d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C38",
+                    "pos": {
+                        "x": 182.5,
+                        "y": 101.0
+                    },
+                    "uuid": "e3449a0c-8e42-40df-a874-020f383adf3f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R34",
+                    "pos": {
+                        "x": 162.5,
+                        "y": 119.0
+                    },
+                    "uuid": "e6053e42-9049-4888-b0e2-0b51ee9a6b2c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_Cell2_Pads' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint J28",
+                    "pos": {
+                        "x": 144.1,
+                        "y": 125.4
+                    },
+                    "uuid": "f2547e55-cb7a-484a-91c3-611229bb22d3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R48",
+                    "pos": {
+                        "x": 185.5,
+                        "y": 98.5
+                    },
+                    "uuid": "ffd81e59-f618-4601-886b-559f058fb64c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Telemetry_Schottky_SOD123_KA' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint D5",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 113.0
+                    },
+                    "uuid": "0257509c-c52b-4c81-b531-b33b5ac1c92e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint Q6",
+                    "pos": {
+                        "x": 152.65,
+                        "y": 103.0
+                    },
+                    "uuid": "088c9a5c-755f-4de5-a3a4-01c40341e70f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C41",
+                    "pos": {
+                        "x": 138.5,
+                        "y": 103.0
+                    },
+                    "uuid": "0d081c3f-dec6-4aee-a2b1-faa660415283"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_SOT23_6' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint U8",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 98.5
+                    },
+                    "uuid": "109a90c1-bc92-4581-8999-53410fb020f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R35",
+                    "pos": {
+                        "x": 153.0,
+                        "y": 99.0
+                    },
+                    "uuid": "122d4390-64a7-4c34-9b94-93892b4f3d41"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C23",
+                    "pos": {
+                        "x": 151.0,
+                        "y": 98.0
+                    },
+                    "uuid": "12e3cc28-7777-41f0-94da-35e651c9fafa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint Q7",
+                    "pos": {
+                        "x": 134.0,
+                        "y": 101.25
+                    },
+                    "uuid": "1382e557-a969-47d0-9a8d-9cb6d013c619"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R33",
+                    "pos": {
+                        "x": 162.5,
+                        "y": 92.8
+                    },
+                    "uuid": "148d0017-7d96-4dd0-9227-e796713fbf97"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R71",
+                    "pos": {
+                        "x": 134.405,
+                        "y": 114.25
+                    },
+                    "uuid": "1b65c289-a8dc-46ff-a5ce-80191a6cb9dc"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C31",
+                    "pos": {
+                        "x": 205.5,
+                        "y": 92.5
+                    },
+                    "uuid": "1d711344-668a-4d94-82a5-051737c52ffb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Rev48_AQY221R2V_SSOP4_REVIEW' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint U20",
+                    "pos": {
+                        "x": 153.5,
+                        "y": 125.5
+                    },
+                    "uuid": "1fd6cee3-b412-4a13-824f-1d2d97ffc800"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'ASPD_LED0603_AK' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint D2",
+                    "pos": {
+                        "x": 211.0,
+                        "y": 116.0
+                    },
+                    "uuid": "25537e39-6e1b-4c14-9872-5c4c5cb649a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C28",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 102.0
+                    },
+                    "uuid": "25e68419-9505-4283-a9ea-81c68c561efa"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Telemetry_Schottky_SOD123_KA' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint D4",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 91.0
+                    },
+                    "uuid": "276452d8-263a-45ef-8349-c6a4aa34c02f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_Service_Pads' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint J30",
+                    "pos": {
+                        "x": 143.5,
+                        "y": 94.6
+                    },
+                    "uuid": "2e556fe8-4d0f-4e90-b5f6-44078e4348dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R43",
+                    "pos": {
+                        "x": 207.5,
+                        "y": 90.5
+                    },
+                    "uuid": "30fbcff8-64eb-496b-a60e-88a104329d42"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R40",
+                    "pos": {
+                        "x": 202.5,
+                        "y": 100.5
+                    },
+                    "uuid": "355c5853-ea06-458b-ade1-215e1cf9a90d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint Q3",
+                    "pos": {
+                        "x": 166.0,
+                        "y": 91.5
+                    },
+                    "uuid": "36072659-75f3-4344-b27d-f5157332a920"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_SOD123_KA' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint D1",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 101.75
+                    },
+                    "uuid": "3777d252-2a34-41d7-8be7-f9194d5de429"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_SOT23_6' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint U9",
+                    "pos": {
+                        "x": 149.5,
+                        "y": 107.0
+                    },
+                    "uuid": "3a4d2406-c984-49ce-9780-a34ba6a8eba3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C29",
+                    "pos": {
+                        "x": 205.5,
+                        "y": 109.0
+                    },
+                    "uuid": "3c270ae5-18c1-45c9-b281-717f067b5b58"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TPS7A20_DBV_SOT23-5' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint U12",
+                    "pos": {
+                        "x": 205.5,
+                        "y": 105.5
+                    },
+                    "uuid": "40a2871c-d38f-4aa2-831a-234a812d45d7"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint Q4",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 107.0
+                    },
+                    "uuid": "4353e07e-9171-414e-b90e-e2fd5334bfc9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R57",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 104.75
+                    },
+                    "uuid": "4f563fa6-db61-4290-980a-c4cfde0c7c59"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R42",
+                    "pos": {
+                        "x": 203.5,
+                        "y": 90.5
+                    },
+                    "uuid": "5374ee4a-bdb3-448d-ad8c-1b318fb64a45"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C30",
+                    "pos": {
+                        "x": 205.5,
+                        "y": 99.5
+                    },
+                    "uuid": "57531505-e26b-411e-a0da-4de50176945d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C40",
+                    "pos": {
+                        "x": 138.5,
+                        "y": 97.5
+                    },
+                    "uuid": "5cea3de7-5521-4358-b2bf-96f6f22860b6"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R58",
+                    "pos": {
+                        "x": 135.0,
+                        "y": 97.75
+                    },
+                    "uuid": "69883cb8-c1a0-4c3d-9d20-9553f7ac46f4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Rev48_SMB_DO214AA_REVIEW' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint D6",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 110.0
+                    },
+                    "uuid": "75321897-f19e-4698-97ce-5e4975335f79"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TI_DDF0008A' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint U18",
+                    "pos": {
+                        "x": 138.5,
+                        "y": 100.25
+                    },
+                    "uuid": "7f889fd6-9237-4422-bc33-519cba901ef1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R59",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 96.75
+                    },
+                    "uuid": "83a21499-4918-4ab6-a569-3ac05069f1c8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'R20_Fuse2410' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 116.5
+                    },
+                    "uuid": "8541ca6e-f362-41e7-9be9-3ae63c291c00"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R73",
+                    "pos": {
+                        "x": 159.0,
+                        "y": 95.0
+                    },
+                    "uuid": "a450f040-6837-416c-8ae2-f6f6db8c4c2f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R32",
+                    "pos": {
+                        "x": 147.5,
+                        "y": 95.3
+                    },
+                    "uuid": "a6d7d1ac-6392-435f-b908-4e1612cb3028"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R63",
+                    "pos": {
+                        "x": 143.25,
+                        "y": 99.5
+                    },
+                    "uuid": "ac6561f0-642d-4956-9d1f-14b777962342"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R41",
+                    "pos": {
+                        "x": 209.0,
+                        "y": 100.0
+                    },
+                    "uuid": "b5e30a3b-5634-4a8b-ac5c-8843b3802288"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'TI_DCU0008A_Airspeed' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint U13",
+                    "pos": {
+                        "x": 205.5,
+                        "y": 96.0
+                    },
+                    "uuid": "bc5d0f84-bb80-4c6a-810f-dd9281d82767"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Telemetry_Shunt_2512' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R45",
+                    "pos": {
+                        "x": 196.5,
+                        "y": 105.0
+                    },
+                    "uuid": "ce3df6eb-1a01-4f92-a5cc-9b31466c00ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R60",
+                    "pos": {
+                        "x": 143.5,
+                        "y": 97.25
+                    },
+                    "uuid": "d246c3ac-224b-4d16-8cf7-7072de402554"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint C24",
+                    "pos": {
+                        "x": 152.5,
+                        "y": 106.5
+                    },
+                    "uuid": "d665228a-81c5-4d8b-8b82-186c0b753257"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R68",
+                    "pos": {
+                        "x": 135.85,
+                        "y": 109.95
+                    },
+                    "uuid": "dd962e91-63ee-451b-8fb0-d8af08f2a51b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R36",
+                    "pos": {
+                        "x": 155.6,
+                        "y": 103.72
+                    },
+                    "uuid": "df184162-0181-4c35-bb7e-e894e665d37a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint Q5",
+                    "pos": {
+                        "x": 148.5,
+                        "y": 102.0
+                    },
+                    "uuid": "e1b20e76-deed-43b5-90b4-6e8b2d62100e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R31",
+                    "pos": {
+                        "x": 147.5,
+                        "y": 93.4
+                    },
+                    "uuid": "e42f29b3-4224-4fec-ab2d-90f09ff07134"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.",
+            "items": [
+                {
+                    "description": "Footprint R44",
+                    "pos": {
+                        "x": 208.0,
+                        "y": 116.0
+                    },
+                    "uuid": "fb78ea96-ee6f-47eb-9c03-8ecdc807cd18"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

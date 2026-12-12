@@ -1,0 +1,9 @@
+# Propulsion copper sizing decision
+
+The BOM identifies the MicoAir H743 V2 AIO 35A and two matched 1S cells. It does not specify the motor, propeller or cell SKU. MicoAir publishes 35 A continuous per channel with adequate cooling on a four-channel board, and gives no burst rating in the manual. Use 140 A as a conservative simultaneous channel-rating screen. Actual battery current depends on the motor and prop load, duty cycle, voltage sag and auxiliary load. The 140 A scenario is neither a measured pack rating nor a fault-current limit.
+
+The two series-midpoint pads are 42.8 mm apart, a lower bound for routed length. Using nominal 70 µm copper, uniform 60 °C copper, a 100 mV midpoint-only budget, copper resistivity of 1.724 × 10⁻⁸ Ω·m at 20 °C and a 0.00393/°C temperature coefficient gives a minimum width of 17.1 mm by voltage drop. The existing 4 mm width would have roughly 3.05 mΩ resistance, 0.43 V drop and 60 W loss at 140 A. A 20 mm wide strip has about 0.086 V drop and 12 W loss at that current. This is a geometric sizing screen and excludes pad spreading, joints, vias, MOSFETs and the negative return. The 100 mV allocation and 60 °C copper temperature are engineering assumptions, and neither value establishes a thermal rating.
+
+**Decision:** Reject the existing 4 mm carrier-only path for the full ESC-rating envelope. Use 20 mm of 70 µm copper equivalent (1.4 mm² cross-section) as a preliminary voltage-drop floor for the midpoint only. Reserve propulsion for a separately qualified harness or busbar under this envelope. Revisit an on-board option only for a documented lower pack-current envelope and a verified thermal and fault analysis. The current KiCad geometry and review rules were left untouched.
+
+[MicoAir manual](https://micoair.com/en/docs/flight-controller/micoair743-aio-series/micoair743v2-aio-35a-manual) · [IPC-2152 scope](https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=277660)

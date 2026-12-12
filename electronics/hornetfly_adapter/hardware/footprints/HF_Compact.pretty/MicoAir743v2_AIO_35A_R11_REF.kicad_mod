@@ -1,0 +1,32 @@
+(footprint "MicoAir743v2_AIO_35A_R11_REF"
+  (version 20241229)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (descr "Mechanical reference only; not electrical land pattern.")
+  (fp_poly
+      (pts (xy -18 -18) (xy 18 -18) (xy 18 18) (xy -18 18))
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (fill none)
+    (layer "User.2")
+    (uuid "725bd37e-6047-59de-a37a-a12721cedaa8")
+  )
+  (model "${KIPRJMOD}/3d/MicoAir743v2_AIO_35A_R18_Detailed_REF.step"
+    (offset (xyz 0 0 7.2)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+	(model "${KIPRJMOD}/3d/REV47_MicoAir_ESC_and_JST_REF.step"
+		(offset (xyz 0 0 7.2))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+)

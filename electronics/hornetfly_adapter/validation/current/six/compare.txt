@@ -1,0 +1,1 @@
+Opens reduced {'OP_I2C0_SDA': 1, 'OP_I2C0_SCL': 2, 'OP_GPIO28': 1, 'FC_TX8': 1, 'FC_RX8': 1, 'FC_BOOT': 1, 'FC_PWM7': 1, 'OP_UART0_TX': 1, 'CELL1_POL_LED': 1, 'PACK_VALID': 1} increased {} DRC increase {} DRC decrease {} Warnings 58 58

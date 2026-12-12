@@ -1,0 +1,401 @@
+[
+  {
+    "part": "FC",
+    "port": "FC USB-C",
+    "axis": "Y",
+    "center": [
+      112.2,
+      10.525
+    ],
+    "opening_mm": [
+      10.6,
+      5.199999999999999
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -86.8,
+      -70
+    ],
+    "removed_mm3": 97.87
+  },
+  {
+    "part": "FC",
+    "port": "FC GPS JST",
+    "axis": "X",
+    "center": [
+      -108.6,
+      10.275
+    ],
+    "opening_mm": [
+      8.6,
+      3.8000000000000003
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      135,
+      153
+    ],
+    "removed_mm3": 58.635
+  },
+  {
+    "part": "FC",
+    "port": "FC UART1/UART6 JST",
+    "axis": "X",
+    "center": [
+      -108.6,
+      5.725
+    ],
+    "opening_mm": [
+      8.6,
+      3.8000000000000003
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      135,
+      153
+    ],
+    "removed_mm3": 58.635
+  },
+  {
+    "part": "FC",
+    "port": "FC DJI VTX JST",
+    "axis": "Y",
+    "center": [
+      125.3,
+      10.275
+    ],
+    "opening_mm": [
+      8.6,
+      3.8000000000000003
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -136,
+      -118
+    ],
+    "removed_mm3": 16.349
+  },
+  {
+    "part": "FC",
+    "port": "FC UART4 JST",
+    "axis": "Y",
+    "center": [
+      113.5,
+      5.725
+    ],
+    "opening_mm": [
+      6.6,
+      3.8000000000000003
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -88,
+      -72
+    ],
+    "removed_mm3": 44.669
+  },
+  {
+    "part": "FC",
+    "port": "FC BOOT tool access",
+    "axis": "Z",
+    "center": [
+      127.7,
+      -93.0
+    ],
+    "opening_mm": [
+      4.0,
+      4.0
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      10.2,
+      22
+    ],
+    "removed_mm3": 21.658
+  },
+  {
+    "part": "FC",
+    "port": "FC microSD service",
+    "axis": "Z",
+    "center": [
+      127.5,
+      -101.6
+    ],
+    "opening_mm": [
+      6.6,
+      12.6
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      10.0,
+      22
+    ],
+    "removed_mm3": 149.221
+  },
+  {
+    "part": "FC",
+    "port": "OPI microSD slide extension",
+    "axis": "X",
+    "center": [
+      -101.0,
+      -14.02
+    ],
+    "opening_mm": [
+      11.9,
+      2.0
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      122,
+      142.8
+    ],
+    "removed_mm3": 109.984
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI USB-C power",
+    "axis": "Y",
+    "center": [
+      149.0,
+      -10.51
+    ],
+    "opening_mm": [
+      10.6,
+      5.199999999999999
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -86.2,
+      -68
+    ],
+    "removed_mm3": 105.024
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI USB-C DP",
+    "axis": "Y",
+    "center": [
+      163.2,
+      -10.51
+    ],
+    "opening_mm": [
+      10.6,
+      5.199999999999999
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -86.2,
+      -68
+    ],
+    "removed_mm3": 86.137
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI mini-HDMI",
+    "axis": "Y",
+    "center": [
+      194.0,
+      -10.56
+    ],
+    "opening_mm": [
+      12.4,
+      5.3999999999999995
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -86.2,
+      -68
+    ],
+    "removed_mm3": 122.621
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI LCD FPC latch and ribbon",
+    "axis": "Z",
+    "center": [
+      172.5,
+      -89.0
+    ],
+    "opening_mm": [
+      22.6,
+      4.6
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -13.6
+    ],
+    "removed_mm3": 186.771
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI CSI1 FPC latch and ribbon",
+    "axis": "Z",
+    "center": [
+      162.5,
+      -113.1
+    ],
+    "opening_mm": [
+      14.1,
+      4.6
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -13.6
+    ],
+    "removed_mm3": 115.761
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI CSI2 FPC latch and ribbon",
+    "axis": "Z",
+    "center": [
+      178.5,
+      -113.1
+    ],
+    "opening_mm": [
+      14.1,
+      4.6
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -13.6
+    ],
+    "removed_mm3": 116.982
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI PCIe FPC latch and ribbon",
+    "axis": "Z",
+    "center": [
+      201.5,
+      -99.8
+    ],
+    "opening_mm": [
+      4.6,
+      13.6
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -13.6
+    ],
+    "removed_mm3": 112.502
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI fan plug",
+    "axis": "Z",
+    "center": [
+      149.5,
+      -111.0
+    ],
+    "opening_mm": [
+      5.1,
+      4.1
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -12.9
+    ],
+    "removed_mm3": 38.384
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI microSD underside service",
+    "axis": "Z",
+    "center": [
+      146.2,
+      -101.0
+    ],
+    "opening_mm": [
+      9.6,
+      11.9
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -13.2
+    ],
+    "removed_mm3": 216.191
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI antenna coax access",
+    "axis": "Z",
+    "center": [
+      143.5,
+      -107.7
+    ],
+    "opening_mm": [
+      4.0,
+      4.0
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -9.5
+    ],
+    "removed_mm3": 18.984
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI POWER_ON test pads",
+    "axis": "Z",
+    "center": [
+      144.5,
+      -91.0
+    ],
+    "opening_mm": [
+      3.6,
+      2.4
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -13.1
+    ],
+    "removed_mm3": 13.561
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI BOOT test pads",
+    "axis": "Z",
+    "center": [
+      149.5,
+      -89.0
+    ],
+    "opening_mm": [
+      3.6,
+      2.4
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      -24,
+      -13.1
+    ],
+    "removed_mm3": 15.453
+  },
+  {
+    "part": "exhaust",
+    "port": "OPI microSD slide",
+    "axis": "X",
+    "center": [
+      -101.0,
+      -14.02
+    ],
+    "opening_mm": [
+      11.9,
+      2.0
+    ],
+    "allowance_per_side_mm": 0.3,
+    "axial_extent_mm": [
+      122,
+      142.8
+    ],
+    "removed_mm3": 43.806
+  }
+]

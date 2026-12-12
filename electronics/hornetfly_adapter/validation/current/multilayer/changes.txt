@@ -1,0 +1,27 @@
+Replaced or edited ('OP_3V3', (131.895, 108.93), (143.88, 108.93), 0, 250000) to None
+Replaced or edited ('TACH_RAW', (120.7, 121.1), (119.9, 121.1), 0, 200000) to ('TACH_RAW', (120.64, 121.1), (119.9, 121.1), 0, 200000)
+Replaced or edited ('TACH_RAW', (120.7, 121.1), (120.7, 121.1), 0, 600000) to ('TACH_RAW', (120.64, 121.1), (120.64, 121.1), 0, 600000)
+Replaced or edited ('TACH_RAW', (120.7, 121.7), (120.7, 121.1), 2, 200000) to ('TACH_RAW', (120.7, 121.7), (120.64, 121.1), 2, 200000)
+Replaced or edited ('SPI3_SCLK', (162.4, 89.5), (162.4, 93.9), 0, 200000) to None
+Replaced or edited ('SPI3_SCLK', (162.4, 93.9), (163.1, 94.6), 0, 200000) to None
+Replaced or edited ('SPI3_SCLK', (164.8, 87.1), (162.4, 89.5), 0, 200000) to None
+Replaced or edited ('OP_GPIO40_I2S_DOUT', (110.2, 87.1), (120.5, 87.1), 2, 200000) to None
+Replaced or edited ('PERIPH_5V', (135.902, 107.9), (136.45, 107.9), 2, 750000) to None
+Replaced or edited ('PERIPH_5V', (130.65, 112.25), (135.0, 107.9), 2, 750000) to None
+Replaced or edited ('PERIPH_5V', (136.45, 107.9), (141.32, 103.03), 2, 750000) to None
+Replaced or edited ('PERIPH_5V', (135.0, 107.9), (135.902, 107.9), 2, 750000) to None
+Replaced or edited ('ASPD_SDA_FC', (130.8, 87.6), (133.55, 87.6), 2, 200000) to None
+Replaced or edited ('AUX_EF_EN', (136.7, 111.6), (136.7, 111.4), 0, 200000) to None
+Replaced or edited ('AUX_EF_EN', (136.7, 111.4), (136.5, 111.2), 0, 200000) to None
+Replaced or edited ('AUX_EF_EN', (133.6, 111.2), (133.1, 111.7), 0, 200000) to None
+Replaced or edited ('AUX_EF_EN', (133.1, 111.7), (132.4, 111.7), 0, 200000) to None
+Replaced or edited ('AUX_EF_EN', (136.5, 111.2), (133.6, 111.2), 0, 200000) to None
+Replaced or edited ('AUX_EF_EN', (134.5, 110.2), (134.1, 110.2), 2, 200000) to None
+Replaced or edited ('AUX_EF_EN', (134.1, 110.2), (132.6, 111.7), 2, 200000) to None
+Replaced or edited ('AUX_EF_EN', (133.7, 111.1), (135.4, 109.4), 2, 200000) to None
+Replaced or edited ('AUX_EF_EN', (133.0, 111.1), (133.7, 111.1), 2, 200000) to None
+Replaced or edited ('AUX_EF_DVDT', (133.2, 110.6), (135.6, 110.6), 0, 200000) to None
+Replaced or edited ('AUX_EF_DVDT', (132.7, 111.1), (133.2, 110.6), 0, 200000) to None
+Prior objects 2612 current 2718
+Local zone connection change J1 3 GND
+Footprint poses, DNP flags and pad nets unchanged

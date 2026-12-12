@@ -1,0 +1,1 @@
+Opens reduced {'FC_LED_PWM11': 1, 'FC_PWM6': 1, 'AUX_EF_OV': 1, 'SERVO_EF_OV': 1} increased {} DRC increase {} DRC decrease {} Warnings 58 58

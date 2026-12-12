@@ -1,0 +1,56 @@
+CELL_MID distribution 144.6 F.Cu 8 vias ['J28.1']
+FC_SW_VBAT distribution 100.5 F.Cu 36 vias ['J29.2', 'Q13.5', 'Q13.6', 'Q13.7', 'Q13.8']
+109 13.53
+115 4.79
+119 3.46
+124 3.23
+130 3.56
+135 4.46
+138 4.08
+139 4.1
+PACK_FET_SRC distribution 137.4 F.Cu 0 vias ['Q11.1', 'Q11.2', 'Q11.3', 'Q13.1', 'Q13.2', 'Q13.3']
+98 6.04
+100 4.54
+100.75 5.26
+101.75 4.57
+104 5.62
+VBAT_RAW distribution 130 F.Cu 12 vias ['Q11.5', 'Q11.6', 'Q11.7', 'Q11.8', 'R69.1']
+135 12.09
+136 10.13
+137 9.5
+138 4.07
+139 2.18
+140 2.18
+141 2.18
+142 2.19
+VBAT_RAW distribution 124.5 F.Cu 12 vias ['J28.2']
+129 3.42
+130 3.54
+132 4.26
+133 4.26
+135 3.42
+138 5.85
+CELL_MID distribution 144 F.Cu 15 vias ['J17.2']
+VBAT_RAW distribution 138 B.Cu 2 vias ['D6.1']
+CELL_MID distribution 145.95 In2.Cu 23 vias []
+90 12.33
+100 12.15
+106 12.13
+108.7 11.15
+112 12.04
+118 12.13
+120 9.43
+FC_SW_VBAT distribution 103 In2.Cu 36 vias []
+109 13.8
+115 5.69
+119 4.72
+124 5.61
+130 4.0
+135 9.1
+VBAT_RAW distribution 112 In2.Cu 22 vias []
+100 5.56
+105 5.42
+109 3.74
+113 11.26
+116 16.79
+120 16.79

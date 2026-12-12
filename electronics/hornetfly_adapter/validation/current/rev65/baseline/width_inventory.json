@@ -1,0 +1,22 @@
+{
+  "total": 301,
+  "by_net": {
+    "BEC_5V": 141,
+    "V_LIDAR": 37,
+    "PERIPH_5V": 35,
+    "RADAR_1V8": 23,
+    "V_SERVO": 21,
+    "ASPD_SUPPLY": 12,
+    "V_LTE": 7,
+    "GIMBAL_V": 5,
+    "FC_12V": 3,
+    "FC_5V": 3,
+    "V_LTE_SENSED": 3,
+    "OP_I2C0_SCL": 2,
+    "RADAR_EN": 2,
+    "SLEEP_ACTIVE": 2,
+    "ASPD_3V3": 2,
+    "OP_5V_SENSED": 2,
+    "OP_5V": 1
+  }
+}

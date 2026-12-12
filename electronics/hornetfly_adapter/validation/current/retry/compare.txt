@@ -1,0 +1,1 @@
+Opens reduced {'OP_GPIO29_UART1_TX': 1, 'LTE_RTS': 1, 'LTE_CTS': 1, 'SLEEP_ACTIVE': 1, 'PERIPH3_EN': 2, 'BQ_MID_ISOLATED': 1, 'CELL_OK_CHAIN': 1, 'CELL2_POL_LED': 1, 'AUX_EF_ILM': 1, 'SERVO_EF_DVDT': 1} increased {} DRC increase {} DRC decrease {} Warnings 58 58

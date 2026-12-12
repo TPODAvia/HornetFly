@@ -1,0 +1,2931 @@
+** Drc report for HornetFly_Adapter.kicad_pcb **
+** Created on 2026-12-12T12:35:46+0300 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 542 DRC violations **
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)
+    Rule: Airspeed supply copper; error
+    @(204.4345 mm, 95.7500 mm): Track [ASPD_SUPPLY] on B.Cu, length 0.4120 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)
+    Rule: Airspeed supply copper; error
+    @(211.4153 mm, 116.0000 mm): Track [ASPD_SUPPLY] on B.Cu, length 0.4682 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2370 mm)
+    Rule: Airspeed supply copper; error
+    @(211.7464 mm, 114.3768 mm): Track [ASPD_SUPPLY] on B.Cu, length 1.3594 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Airspeed supply copper; error
+    @(209.0982 mm, 102.0000 mm): Track [ASPD_SUPPLY] on B.Cu, length 2.1922 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Airspeed supply copper; error
+    @(210.6483 mm, 100.4499 mm): Track [ASPD_SUPPLY] on B.Cu, length 3.1799 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Airspeed supply copper; error
+    @(205.5500 mm, 107.6517 mm): Track [ASPD_SUPPLY] on B.Cu, length 0.9000 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Airspeed supply copper; error
+    @(204.5500 mm, 107.6517 mm): Track [ASPD_SUPPLY] on B.Cu, length 1.0000 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)
+    Rule: Airspeed supply copper; error
+    @(204.7258 mm, 95.4587 mm): Track [ASPD_SUPPLY] on B.Cu, length 1.4281 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Airspeed supply copper; error
+    @(205.5500 mm, 109.5398 mm): Track [ASPD_SUPPLY] on B.Cu, length 1.8881 mm
+[track_width]: Track width (board setup constraints min width 0.4000 mm; actual 0.2500 mm)
+    Rule: Airspeed supply internal copper; error
+    @(141.0034 mm, 86.9945 mm): Track [ASPD_SUPPLY] on In2.Cu, length 0.4745 mm
+[track_width]: Track width (board setup constraints min width 0.4000 mm; actual 0.2500 mm)
+    Rule: Airspeed supply internal copper; error
+    @(140.6679 mm, 87.3300 mm): Track [ASPD_SUPPLY] on In2.Cu, length 18.1729 mm
+[track_width]: Track width (board setup constraints min width 0.4000 mm; actual 0.2000 mm)
+    Rule: Airspeed supply internal copper; error
+    @(194.6465 mm, 80.8715 mm): Track [ASPD_SUPPLY] on In2.Cu, length 50.8283 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(155.6500 mm, 94.1750 mm): Track [BEC_5V] on F.Cu, length 0.9000 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.0750 mm, 114.5000 mm): Track [BEC_5V] on F.Cu, length 0.2121 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.0250 mm, 115.2500 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.3000 mm, 115.1000 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.3000 mm, 119.8250 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(157.4500 mm, 114.9500 mm): Track [BEC_5V] on F.Cu, length 0.2121 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.1500 mm, 114.6500 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.0750 mm, 114.5750 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.1000 mm, 115.4000 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(154.0750 mm, 93.5750 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.0250 mm, 115.3250 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.4750 mm, 119.1500 mm): Track [BEC_5V] on F.Cu, length 0.6000 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.3000 mm, 115.1750 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(157.2250 mm, 114.8000 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(193.4500 mm, 98.6000 mm): Track [BEC_5V] on F.Cu, length 1.5000 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(154.9750 mm, 93.5000 mm): Track [BEC_5V] on F.Cu, length 0.9546 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(188.8750 mm, 122.1500 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(184.6000 mm, 113.7500 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.2250 mm, 115.2500 mm): Track [BEC_5V] on F.Cu, length 4.5000 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.6130 mm)
+    Rule: Main Power outer review width; error
+    @(156.7750 mm, 114.2000 mm): Track [BEC_5V] on F.Cu, length 0.6000 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.3000 mm, 119.9000 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(188.8750 mm, 122.2250 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3750 mm)
+    Rule: Main Power outer review width; error
+    @(175.8268 mm, 95.8500 mm): Track [BEC_5V] on F.Cu, length 0.1768 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.3250 mm, 118.8500 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(154.3000 mm, 93.4250 mm): Track [BEC_5V] on F.Cu, length 0.5250 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(184.6000 mm, 113.8250 mm): Track [BEC_5V] on F.Cu, length 2.0153 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(186.1750 mm, 115.5500 mm): Track [BEC_5V] on F.Cu, length 3.1500 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(159.6250 mm, 123.6500 mm): Track [BEC_5V] on F.Cu, length 1.2000 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(157.3000 mm, 119.9000 mm): Track [BEC_5V] on F.Cu, length 0.5303 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(156.6750 mm, 114.2500 mm): Track [BEC_5V] on F.Cu, length 0.1118 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(158.2750 mm, 121.1000 mm): Track [BEC_5V] on F.Cu, length 0.2250 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.3000 mm, 119.8250 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(154.2250 mm, 93.5000 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(189.0250 mm, 123.3500 mm): Track [BEC_5V] on F.Cu, length 1.0607 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(157.4500 mm, 114.6500 mm): Track [BEC_5V] on F.Cu, length 0.3000 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.2000 mm)
+    Rule: Main Power outer review width; error
+    @(156.7750 mm, 114.3500 mm): Track [BEC_5V] on F.Cu, length 0.1118 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.1000 mm, 115.4750 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(189.0250 mm, 122.4500 mm): Track [BEC_5V] on F.Cu, length 0.9000 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.4000 mm, 119.0000 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(157.1500 mm, 114.7250 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(154.1500 mm, 93.5000 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(153.3250 mm, 93.5750 mm): Track [BEC_5V] on F.Cu, length 0.7500 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(158.2750 mm, 120.8750 mm): Track [BEC_5V] on F.Cu, length 1.3789 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.2250 mm, 119.7500 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.3250 mm, 118.9250 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.4000 mm, 119.0750 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(156.9250 mm, 114.3500 mm): Track [BEC_5V] on F.Cu, length 0.1500 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(186.1750 mm, 118.7000 mm): Track [BEC_5V] on F.Cu, length 0.2121 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(188.9500 mm, 122.3000 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(186.4750 mm, 119.7500 mm): Track [BEC_5V] on F.Cu, length 3.3941 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(154.9000 mm, 93.5000 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(188.9500 mm, 122.3750 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(157.2250 mm, 119.7500 mm): Track [BEC_5V] on F.Cu, length 4.9500 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(154.8250 mm, 93.4250 mm): Track [BEC_5V] on F.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.3380 mm)
+    Rule: Main Power outer review width; error
+    @(160.8250 mm, 123.6500 mm): Track [BEC_5V] on F.Cu, length 1.3789 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(190.4500 mm, 100.9250 mm): Track [BEC_5V] on B.Cu, length 0.6750 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(190.3750 mm, 101.0250 mm): Track [BEC_5V] on B.Cu, length 0.1250 mm
+[track_width]: Track width (board setup constraints min width 0.7500 mm; actual 0.4750 mm)
+    Rule: Main Power outer review width; error
+    @(191.1250 mm, 100.9250 mm): Track [BEC_5V] on B.Cu, length 3.2880 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(163.0000 mm, 124.0250 mm): Track [BEC_5V] on In2.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.9380 mm)
+    Rule: Main Power inner review width; error
+    @(193.3250 mm, 105.0000 mm): Track [BEC_5V] on In2.Cu, length 6.2250 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(162.4750 mm, 124.1000 mm): Track [BEC_5V] on In2.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(162.4000 mm, 124.0250 mm): Track [BEC_5V] on In2.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.5250 mm)
+    Rule: Main Power inner review width; error
+    @(175.2250 mm, 109.7000 mm): Track [BEC_5V] on In2.Cu, length 1.0500 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(189.9248 mm, 107.9002 mm): Track [BEC_5V] on In2.Cu, length 4.4246 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(178.2548 mm, 101.4942 mm): Track [BEC_5V] on In2.Cu, length 0.9748 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(163.9000 mm, 123.3500 mm): Track [BEC_5V] on In2.Cu, length 0.1500 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(159.7646 mm, 127.0917 mm): Track [BEC_5V] on In2.Cu, length 2.9950 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.3120 mm)
+    Rule: Main Power inner review width; error
+    @(193.3250 mm, 105.0000 mm): Track [BEC_5V] on In2.Cu, length 1.5203 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(202.1500 mm, 125.2211 mm): Track [BEC_5V] on In2.Cu, length 40.0204 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(124.0916 mm, 116.7181 mm): Track [BEC_5V] on In2.Cu, length 4.3616 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(136.1568 mm, 127.0917 mm): Track [BEC_5V] on In2.Cu, length 23.6078 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(159.8500 mm, 97.1750 mm): Track [BEC_5V] on In2.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(169.6000 mm, 101.4500 mm): Track [BEC_5V] on In2.Cu, length 4.2426 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.1250 mm)
+    Rule: Main Power inner review width; error
+    @(120.5514 mm, 119.4486 mm): Track [BEC_5V] on In2.Cu, length 0.7798 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(162.3250 mm, 124.0250 mm): Track [BEC_5V] on In2.Cu, length 0.7425 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.1250 mm)
+    Rule: Main Power inner review width; error
+    @(189.9594 mm, 114.0976 mm): Track [BEC_5V] on In2.Cu, length 1.7417 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(161.8000 mm, 98.9000 mm): Track [BEC_5V] on In2.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(163.9750 mm, 123.2750 mm): Track [BEC_5V] on In2.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(184.7500 mm, 123.3500 mm): Track [BEC_5V] on In2.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(133.8742 mm, 112.2754 mm): Track [BEC_5V] on In2.Cu, length 3.6571 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(172.6750 mm, 104.6000 mm): Track [BEC_5V] on In2.Cu, length 1.5000 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(162.9250 mm, 124.1000 mm): Track [BEC_5V] on In2.Cu, length 0.4500 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(166.7500 mm, 100.3250 mm): Track [BEC_5V] on In2.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(161.6500 mm, 98.9000 mm): Track [BEC_5V] on In2.Cu, length 0.1500 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(161.9500 mm, 98.9750 mm): Track [BEC_5V] on In2.Cu, length 1.8031 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.3120 mm)
+    Rule: Main Power inner review width; error
+    @(185.5002 mm, 107.9002 mm): Track [BEC_5V] on In2.Cu, length 1.2731 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.5250 mm)
+    Rule: Main Power inner review width; error
+    @(176.2750 mm, 109.7000 mm): Track [BEC_5V] on In2.Cu, length 2.1213 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(159.9250 mm, 97.2500 mm): Track [BEC_5V] on In2.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(184.8250 mm, 123.3500 mm): Track [BEC_5V] on In2.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(166.8250 mm, 100.3250 mm): Track [BEC_5V] on In2.Cu, length 1.4849 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(193.7512 mm, 113.5086 mm): Track [BEC_5V] on In2.Cu, length 6.9398 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.5250 mm)
+    Rule: Main Power inner review width; error
+    @(161.8000 mm, 123.5000 mm): Track [BEC_5V] on In2.Cu, length 1.3500 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(199.5500 mm, 105.0000 mm): Track [BEC_5V] on In2.Cu, length 1.7678 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(161.8750 mm, 98.9750 mm): Track [BEC_5V] on In2.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(163.7500 mm, 123.3500 mm): Track [BEC_5V] on In2.Cu, length 0.9546 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(159.5500 mm, 97.1750 mm): Track [BEC_5V] on In2.Cu, length 0.3000 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(160.0000 mm, 97.2500 mm): Track [BEC_5V] on In2.Cu, length 2.3335 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(172.6000 mm, 104.5250 mm): Track [BEC_5V] on In2.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(166.6750 mm, 100.2500 mm): Track [BEC_5V] on In2.Cu, length 0.1061 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.9380 mm)
+    Rule: Main Power inner review width; error
+    @(128.4532 mm, 114.0393 mm): Track [BEC_5V] on In2.Cu, length 2.6788 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(184.6750 mm, 123.2750 mm): Track [BEC_5V] on In2.Cu, length 20.7000 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.3120 mm)
+    Rule: Main Power inner review width; error
+    @(162.1296 mm, 125.2211 mm): Track [BEC_5V] on In2.Cu, length 0.3496 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(185.5750 mm, 124.1000 mm): Track [BEC_5V] on In2.Cu, length 1.0607 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.5250 mm)
+    Rule: Main Power inner review width; error
+    @(193.0000 mm, 102.8000 mm): Track [BEC_5V] on In2.Cu, length 1.2750 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.3120 mm)
+    Rule: Main Power inner review width; error
+    @(182.2341 mm, 105.4735 mm): Track [BEC_5V] on In2.Cu, length 5.6276 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(163.0750 mm, 124.0250 mm): Track [BEC_5V] on In2.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(156.5500 mm, 94.1750 mm): Track [BEC_5V] on In2.Cu, length 4.2426 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(163.2250 mm, 100.2500 mm): Track [BEC_5V] on In2.Cu, length 3.4500 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.9380 mm)
+    Rule: Main Power inner review width; error
+    @(130.2171 mm, 112.2754 mm): Track [BEC_5V] on In2.Cu, length 2.4945 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.5250 mm)
+    Rule: Main Power inner review width; error
+    @(189.7750 mm, 124.1000 mm): Track [BEC_5V] on In2.Cu, length 4.2000 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.2000 mm)
+    Rule: Main Power inner review width; error
+    @(172.6000 mm, 104.4500 mm): Track [BEC_5V] on In2.Cu, length 0.0750 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.1250 mm)
+    Rule: Main Power inner review width; error
+    @(189.9594 mm, 107.8656 mm): Track [BEC_5V] on In2.Cu, length 6.2320 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.5250 mm)
+    Rule: Main Power inner review width; error
+    @(172.6750 mm, 106.1000 mm): Track [BEC_5V] on In2.Cu, length 0.6364 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Main Power inner review width; error
+    @(121.6310 mm, 119.1787 mm): Track [BEC_5V] on In2.Cu, length 3.4798 mm
+[track_width]: Track width (board setup constraints min width 0.4000 mm; actual 0.2800 mm)
+    Rule: Orange Pi Power outer review width; error
+    @(199.2518 mm, 106.9482 mm): Track [OP_5V] on F.Cu, length 0.0733 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Sensor Power outer review width; error
+    @(114.3740 mm, 114.9130 mm): Track [FC_12V] on B.Cu, length 9.9815 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Sensor Power outer review width; error
+    @(107.3160 mm, 97.9685 mm): Track [FC_12V] on B.Cu, length 10.0321 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Sensor Power outer review width; error
+    @(107.3160 mm, 107.8550 mm): Track [FC_12V] on B.Cu, length 9.8865 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Sensor Power outer review width; error
+    @(125.4790 mm, 114.3180 mm): Track [FC_5V] on B.Cu, length 4.9929 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)
+    Rule: Sensor Power outer review width; error
+    @(122.1290 mm, 84.7160 mm): Track [FC_5V] on B.Cu, length 5.1910 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Sensor Power outer review width; error
+    @(129.0090 mm, 110.7870 mm): Track [FC_5V] on B.Cu, length 0.1390 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)
+    Rule: Sensor Power outer review width; error
+    @(181.8330 mm, 85.2569 mm): Track [V_LIDAR] on F.Cu, length 4.8488 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)
+    Rule: Sensor Power outer review width; error
+    @(167.0780 mm, 119.0400 mm): Track [V_LIDAR] on F.Cu, length 2.5820 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Sensor Power outer review width; error
+    @(166.8200 mm, 116.5000 mm): Track [V_LIDAR] on F.Cu, length 2.2820 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2000 mm)
+    Rule: Sensor Power outer review width; error
+    @(166.8200 mm, 118.7820 mm): Track [V_LIDAR] on F.Cu, length 0.3649 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.4380 mm)
+    Rule: Servo Power inner review width; error
+    @(184.4988 mm, 127.2499 mm): Track [V_SERVO] on In2.Cu, length 0.1073 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.4380 mm)
+    Rule: Servo Power inner review width; error
+    @(171.8730 mm, 104.9520 mm): Track [V_SERVO] on In2.Cu, length 0.2869 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: Servo Power inner review width; error
+    @(171.6701 mm, 104.7491 mm): Track [V_SERVO] on In2.Cu, length 3.5028 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: Servo Power inner review width; error
+    @(163.1592 mm, 127.2499 mm): Track [V_SERVO] on In2.Cu, length 21.3396 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.4380 mm)
+    Rule: Servo Power inner review width; error
+    @(184.4283 mm, 123.9752 mm): Track [V_SERVO] on In2.Cu, length 7.7775 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.6120 mm)
+    Rule: Servo Power inner review width; error
+    @(165.7037 mm, 87.1933 mm): Track [V_SERVO] on In2.Cu, length 0.4665 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: Servo Power inner review width; error
+    @(169.1820 mm, 94.2604 mm): Track [V_SERVO] on In2.Cu, length 3.3019 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.4380 mm)
+    Rule: Servo Power inner review width; error
+    @(171.6936 mm, 108.9795 mm): Track [V_SERVO] on In2.Cu, length 5.8662 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.4380 mm)
+    Rule: Servo Power inner review width; error
+    @(163.0908 mm, 127.1815 mm): Track [V_SERVO] on In2.Cu, length 0.0967 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: Servo Power inner review width; error
+    @(176.7395 mm, 87.1933 mm): Track [V_SERVO] on In2.Cu, length 11.0358 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: LTE Power inner review width; error
+    @(174.8091 mm, 93.3231 mm): Track [V_LTE] on In2.Cu, length 2.8569 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: LTE Power inner review width; error
+    @(176.8292 mm, 95.3432 mm): Track [V_LTE] on In2.Cu, length 2.0194 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.4380 mm)
+    Rule: LTE Power inner review width; error
+    @(173.2750 mm, 93.4250 mm): Track [V_LTE] on In2.Cu, length 0.5303 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: LTE Power inner review width; error
+    @(176.8292 mm, 97.3626 mm): Track [V_LTE] on In2.Cu, length 2.2779 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: LTE Power inner review width; error
+    @(174.8091 mm, 93.3231 mm): Track [V_LTE] on In2.Cu, length 0.1493 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.4380 mm)
+    Rule: LTE Power inner review width; error
+    @(174.7000 mm, 93.4250 mm): Track [V_LTE] on In2.Cu, length 1.4250 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(124.2453 mm, 118.4472 mm): Track [PERIPH_5V] on In2.Cu, length 5.2689 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(150.8525 mm, 97.4525 mm): Track [PERIPH_5V] on In2.Cu, length 6.1361 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(141.1370 mm, 95.5717 mm): Track [PERIPH_5V] on In2.Cu, length 0.2452 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(135.0334 mm, 108.0807 mm): Track [PERIPH_5V] on In2.Cu, length 4.1103 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(151.8000 mm, 98.4000 mm): Track [PERIPH_5V] on In2.Cu, length 1.3400 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(136.9062 mm, 109.9535 mm): Track [PERIPH_5V] on In2.Cu, length 2.6485 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(159.4000 mm, 107.2000 mm): Track [PERIPH_5V] on In2.Cu, length 1.2000 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(140.9636 mm, 95.7451 mm): Track [PERIPH_5V] on In2.Cu, length 2.7134 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(160.6000 mm, 107.2000 mm): Track [PERIPH_5V] on In2.Cu, length 12.7279 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(134.6185 mm, 114.4350 mm): Track [PERIPH_5V] on In2.Cu, length 0.7082 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(138.2502 mm, 95.7451 mm): Track [PERIPH_5V] on In2.Cu, length 2.7135 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(136.4520 mm, 111.1130 mm): Track [PERIPH_5V] on In2.Cu, length 0.6423 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(151.8000 mm, 98.4000 mm): Track [PERIPH_5V] on In2.Cu, length 3.1113 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.1250 mm)
+    Rule: Switched 5V inner review; error
+    @(133.9120 mm, 115.5354 mm): Track [PERIPH_5V] on In2.Cu, length 0.3939 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.9380 mm)
+    Rule: Switched 5V inner review; error
+    @(123.7500 mm, 118.9425 mm): Track [PERIPH_5V] on In2.Cu, length 0.7005 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(169.6000 mm, 116.2000 mm): Track [PERIPH_5V] on In2.Cu, length 0.2000 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.3120 mm)
+    Rule: Switched 5V inner review; error
+    @(154.2000 mm, 101.8000 mm): Track [PERIPH_5V] on In2.Cu, length 0.2000 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(134.9293 mm, 113.4152 mm): Track [PERIPH_5V] on In2.Cu, length 1.4378 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(136.4276 mm, 111.8767 mm): Track [PERIPH_5V] on In2.Cu, length 0.6718 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.3120 mm)
+    Rule: Switched 5V inner review; error
+    @(134.9293 mm, 113.4160 mm): Track [PERIPH_5V] on In2.Cu, length 0.0008 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(154.2000 mm, 102.0000 mm): Track [PERIPH_5V] on In2.Cu, length 7.3539 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(142.8356 mm, 95.5717 mm): Track [PERIPH_5V] on In2.Cu, length 1.6986 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(130.9120 mm, 118.5353 mm): Track [PERIPH_5V] on In2.Cu, length 1.3642 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(154.0000 mm, 100.6000 mm): Track [PERIPH_5V] on In2.Cu, length 1.0000 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(135.9460 mm, 112.3985 mm): Track [PERIPH_5V] on In2.Cu, length 0.0402 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(135.9460 mm, 112.3583 mm): Track [PERIPH_5V] on In2.Cu, length 0.6811 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(130.9120 mm, 118.5353 mm): Track [PERIPH_5V] on In2.Cu, length 4.2426 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 1.3120 mm)
+    Rule: Switched 5V inner review; error
+    @(154.0000 mm, 101.6000 mm): Track [PERIPH_5V] on In2.Cu, length 0.2828 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(136.4276 mm, 111.2049 mm): Track [PERIPH_5V] on In2.Cu, length 0.0345 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(136.9062 mm, 110.6588 mm): Track [PERIPH_5V] on In2.Cu, length 0.7053 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(134.6185 mm, 113.7268 mm): Track [PERIPH_5V] on In2.Cu, length 0.4395 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(133.9120 mm, 115.1415 mm): Track [PERIPH_5V] on In2.Cu, length 0.9991 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(136.4520 mm, 111.1805 mm): Track [PERIPH_5V] on In2.Cu, length 0.0675 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)
+    Rule: Airspeed supply copper; error
+    @(207.0838 mm, 105.6855 mm): Track [ASPD_3V3] on B.Cu, length 2.5057 mm
+[track_width]: Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)
+    Rule: Airspeed supply copper; error
+    @(207.4344 mm, 100.8003 mm): Track [ASPD_3V3] on B.Cu, length 1.7986 mm
+[track_width]: Track width (board setup constraints min width 0.4000 mm; actual 0.2800 mm)
+    Rule: Orange Pi Power outer review width; error
+    @(199.2000 mm, 107.7500 mm): Track [OP_5V_SENSED] on F.Cu, length 0.2500 mm
+[track_width]: Track width (board setup constraints min width 0.4000 mm; actual 0.2800 mm)
+    Rule: Orange Pi Power outer review width; error
+    @(199.2000 mm, 108.0000 mm): Track [OP_5V_SENSED] on F.Cu, length 0.2500 mm
+[track_width]: Track width (board setup constraints min width 0.3500 mm; actual 0.2840 mm)
+    Rule: LTE Power outer review width; error
+    @(182.0000 mm, 93.8000 mm): Track [V_LTE_SENSED] on F.Cu, length 0.3215 mm
+[track_width]: Track width (board setup constraints min width 0.3500 mm; actual 0.2840 mm)
+    Rule: LTE Power outer review width; error
+    @(181.6785 mm, 93.8000 mm): Track [V_LTE_SENSED] on F.Cu, length 0.1785 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.5250 mm)
+    Rule: LTE Power inner review width; error
+    @(180.9274 mm, 101.7723 mm): Track [V_LTE_SENSED] on In2.Cu, length 0.5229 mm
+[track_width]: Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)
+    Rule: LTE Power inner review width; error
+    @(180.9274 mm, 101.2494 mm): Track [V_LTE_SENSED] on In2.Cu, length 2.4626 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(133.3500 mm, 119.5000 mm): Track [GIMBAL_V] on In2.Cu, length 3.9598 mm
+[track_width]: Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)
+    Rule: Switched 5V inner review; error
+    @(130.5500 mm, 122.3000 mm): Track [GIMBAL_V] on In2.Cu, length 0.0500 mm
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(145.0000 mm, 113.0000 mm): Footprint D5
+    @(142.0000 mm, 117.5000 mm): Footprint H6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(142.0000 mm, 86.5000 mm): Footprint R77
+    @(142.0000 mm, 90.5000 mm): Footprint H5
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(146.0000 mm, 121.0000 mm): Footprint R56
+    @(142.0000 mm, 117.5000 mm): Footprint H6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(137.5000 mm, 116.5000 mm): Footprint F1
+    @(142.0000 mm, 117.5000 mm): Footprint H6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(137.0000 mm, 117.5000 mm): Footprint D7
+    @(142.0000 mm, 117.5000 mm): Footprint H6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(146.5000 mm, 115.0000 mm): Footprint U2
+    @(142.0000 mm, 117.5000 mm): Footprint H6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(146.5000 mm, 118.5000 mm): Footprint C4
+    @(142.0000 mm, 117.5000 mm): Footprint H6
+[courtyards_overlap]: Courtyards overlap
+    Rule: board setup constraints courtyard; error
+    @(205.3500 mm, 96.0000 mm): Footprint U11
+    @(210.0000 mm, 111.0000 mm): Footprint H7
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(138.6000 mm, 85.9500 mm): PCB text 'C1-' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(117.2500 mm, 87.5500 mm): PCB text 'J2 I2C' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(163.2500 mm, 118.7500 mm): PCB text 'J12 SV3' on B.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(182.7500 mm, 119.5000 mm): PCB text 'J13 SERVO 4' on B.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(111.5000 mm, 87.5500 mm): PCB text 'J22 I2S' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(117.2500 mm, 119.7000 mm): PCB text 'J23 AUX' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(134.5000 mm, 116.3500 mm): PCB text 'J24 GMB' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(145.2500 mm, 87.5500 mm): PCB text 'J31 EXP A' on B.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)
+    Rule: board setup constraints silk text height; warning
+    @(145.5000 mm, 120.2500 mm): PCB text 'J32 EXP B' on B.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(190.7500 mm, 96.7000 mm): Reference field of U14
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(179.0500 mm, 97.2500 mm): Reference field of U16
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(172.5000 mm, 97.7250 mm): Reference field of U5
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(197.0000 mm, 103.5500 mm): Reference field of U15
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(162.7500 mm, 120.6250 mm): Reference field of R34
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(191.0000 mm, 108.1500 mm): Reference field of U17
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(150.0000 mm, 95.8500 mm): Reference field of U8
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(134.0000 mm, 103.6500 mm): Reference field of Q7
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(203.2250 mm, 106.5000 mm): Reference field of F2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(145.5000 mm, 99.7500 mm): Reference field of D1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(149.5000 mm, 104.6000 mm): Reference field of U9
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(140.1750 mm, 114.7500 mm): Reference field of F1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(147.5000 mm, 91.9250 mm): Reference field of R32
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(147.7500 mm, 104.4000 mm): Reference field of Q5
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(147.5000 mm, 90.7750 mm): Reference field of R31
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(143.9500 mm, 104.5000 mm): Reference field of Q11
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(136.5500 mm, 97.0000 mm): Reference field of Q13
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(138.5000 mm, 104.4000 mm): Reference field of U18
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(136.0000 mm, 104.3750 mm): Reference field of R67
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(135.0000 mm, 109.6250 mm): Reference field of R68
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(136.0000 mm, 103.1250 mm): Reference field of R69
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(130.7500 mm, 119.8750 mm): Reference field of R70
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(133.1250 mm, 113.5000 mm): Reference field of R71
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(141.5000 mm, 109.1250 mm): Reference field of C43
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(164.0000 mm, 88.6500 mm): Reference field of U24
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(160.5000 mm, 89.6250 mm): Reference field of R72
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(157.1250 mm, 95.0000 mm): Reference field of R73
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(160.5000 mm, 88.3750 mm): Reference field of R74
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(164.0000 mm, 87.3750 mm): Reference field of R75
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(166.6250 mm, 90.7500 mm): Reference field of R76
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(164.8750 mm, 98.2500 mm): Reference field of C44
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(193.5000 mm, 94.0000 mm): Footprint R50
+[lib_footprint_mismatch]: Footprint 'JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(111.5000 mm, 83.8000 mm): Footprint J22
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(200.0000 mm, 113.0000 mm): Footprint R53
+[lib_footprint_mismatch]: Footprint 'Standby_FC_Pads' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(102.1500 mm, 101.0000 mm): Footprint J29
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(195.5000 mm, 95.0000 mm): Footprint C35
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(185.5000 mm, 95.0000 mm): Footprint C33
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(185.5000 mm, 102.0000 mm): Footprint R47
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(192.5000 mm, 97.5000 mm): Footprint C34
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(210.9500 mm, 103.2000 mm): Footprint C27
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(182.5000 mm, 101.0000 mm): Footprint C38
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(162.5000 mm, 119.0000 mm): Footprint R34
+[lib_footprint_mismatch]: Footprint 'Standby_Cell2_Pads' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(144.1000 mm, 125.4000 mm): Footprint J28
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(185.5000 mm, 98.5000 mm): Footprint R48
+[lib_footprint_mismatch]: Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(153.0000 mm, 103.0000 mm): Footprint Q6
+[lib_footprint_mismatch]: Footprint 'Standby_SOT23_6' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(148.0000 mm, 98.5000 mm): Footprint U8
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(153.0000 mm, 99.0000 mm): Footprint R35
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(151.0000 mm, 98.0000 mm): Footprint C23
+[lib_footprint_mismatch]: Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(134.0000 mm, 101.2500 mm): Footprint Q7
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(162.5000 mm, 92.8000 mm): Footprint R33
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(205.5000 mm, 92.5000 mm): Footprint C31
+[lib_footprint_mismatch]: Footprint 'ASPD_LED0603_AK' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(211.0000 mm, 116.0000 mm): Footprint D2
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(207.5000 mm, 102.0000 mm): Footprint C28
+[lib_footprint_mismatch]: Footprint 'Standby_Service_Pads' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(143.5000 mm, 94.6000 mm): Footprint J30
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(207.5000 mm, 90.5000 mm): Footprint R43
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(202.5000 mm, 100.5000 mm): Footprint R40
+[lib_footprint_mismatch]: Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(166.0000 mm, 91.5000 mm): Footprint Q3
+[lib_footprint_mismatch]: Footprint 'Standby_SOD123_KA' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(143.0000 mm, 101.7500 mm): Footprint D1
+[lib_footprint_mismatch]: Footprint 'Standby_SOT23_6' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(149.5000 mm, 107.0000 mm): Footprint U9
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(205.5000 mm, 109.0000 mm): Footprint C29
+[lib_footprint_mismatch]: Footprint 'TPS7A20_DBV_SOT23-5' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(205.5000 mm, 105.5000 mm): Footprint U12
+[lib_footprint_mismatch]: Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(156.0000 mm, 107.0000 mm): Footprint Q4
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(203.5000 mm, 90.5000 mm): Footprint R42
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(205.5000 mm, 99.5000 mm): Footprint C30
+[lib_footprint_mismatch]: Footprint 'R20_Fuse2410' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(137.5000 mm, 116.5000 mm): Footprint F1
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(147.5000 mm, 95.3000 mm): Footprint R32
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(209.0000 mm, 100.0000 mm): Footprint R41
+[lib_footprint_mismatch]: Footprint 'TI_DCU0008A_Airspeed' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(205.5000 mm, 96.0000 mm): Footprint U13
+[lib_footprint_mismatch]: Footprint 'Telemetry_Shunt_2512' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(196.5000 mm, 105.0000 mm): Footprint R45
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(152.5000 mm, 106.5000 mm): Footprint C24
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(156.0000 mm, 103.5000 mm): Footprint R36
+[lib_footprint_mismatch]: Footprint 'Standby_SOT23_GSD' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(148.5000 mm, 102.0000 mm): Footprint Q5
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(147.5000 mm, 93.4000 mm): Footprint R31
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(208.0000 mm, 116.0000 mm): Footprint R44
+[lib_footprint_mismatch]: Footprint 'TI_DDF0008A' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(138.5000 mm, 100.2500 mm): Footprint U18
+[lib_footprint_mismatch]: Footprint 'Rev48_AQY221R2V_SSOP4_REVIEW' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(153.5000 mm, 125.5000 mm): Footprint U20
+[lib_footprint_mismatch]: Footprint 'Telemetry_Schottky_SOD123_KA' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(137.0000 mm, 91.0000 mm): Footprint D4
+[lib_footprint_mismatch]: Footprint 'Telemetry_Schottky_SOD123_KA' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(145.0000 mm, 113.0000 mm): Footprint D5
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(136.0000 mm, 104.7500 mm): Footprint R57
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(135.0000 mm, 97.7500 mm): Footprint R58
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(141.0000 mm, 96.7500 mm): Footprint R59
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(143.5000 mm, 97.2500 mm): Footprint R60
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(143.2500 mm, 99.5000 mm): Footprint R63
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(138.5000 mm, 97.5000 mm): Footprint C40
+[lib_footprint_mismatch]: Footprint 'Standby_C0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(138.5000 mm, 103.0000 mm): Footprint C41
+[lib_footprint_mismatch]: Footprint 'Rev48_SMB_DO214AA_REVIEW' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(140.0000 mm, 110.0000 mm): Footprint D6
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(135.0000 mm, 111.2500 mm): Footprint R68
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(134.5000 mm, 114.2500 mm): Footprint R71
+[lib_footprint_mismatch]: Footprint 'Standby_R0603' does not match copy in library 'HF_Compact'.
+    Local override; warning
+    @(159.0000 mm, 95.0000 mm): Footprint R73
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(211.7464 mm, 114.3768 mm): Track [ASPD_SUPPLY] on B.Cu, length 1.3594 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(141.0034 mm, 86.9945 mm): Track [ASPD_SUPPLY] on B.Cu, length 3.3082 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(205.5500 mm, 109.5398 mm): Track [ASPD_SUPPLY] on B.Cu, length 1.8881 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(141.0034 mm, 86.9945 mm): Track [ASPD_SUPPLY] on In2.Cu, length 0.4745 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(153.5060 mm, 120.3620 mm): Track [GND] on F.Cu, length 0.1790 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(154.2500 mm, 122.8267 mm): Track [GND] on F.Cu, length 1.2217 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(103.5000 mm, 98.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(110.5000 mm, 84.5982 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(119.8872 mm, 126.2750 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(150.3432 mm, 121.0267 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(139.1500 mm, 83.3500 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.1750 mm, 118.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(211.0000 mm, 116.8250 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(205.5000 mm, 106.8000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(210.9500 mm, 102.4250 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(146.1089 mm, 100.1522 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(128.5000 mm, 119.9500 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(204.7250 mm, 109.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.4500 mm, 117.9375 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(206.1219 mm, 95.1800 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(195.5000 mm, 94.2250 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(161.8664 mm, 102.0819 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(147.0150 mm, 108.9276 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(118.0000 mm, 122.4000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(186.7750 mm, 105.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(101.5000 mm, 98.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(176.9000 mm, 98.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(102.5000 mm, 98.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(180.1017 mm, 106.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(201.5994 mm, 107.6830 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(193.7750 mm, 102.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(139.1500 mm, 82.4000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(182.5000 mm, 92.7382 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(159.6860 mm, 120.4020 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(103.5000 mm, 97.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(193.6746 mm, 107.5421 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(162.0227 mm, 115.1008 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(126.3191 mm, 86.0262 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(153.6547 mm, 105.9113 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(102.5000 mm, 97.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(187.9070 mm, 113.0120 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(169.4000 mm, 104.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(206.7250 mm, 102.0000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(115.0676 mm, 84.6532 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(101.5000 mm, 97.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(201.6999 mm, 105.3275 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(149.1500 mm, 98.5000 mm): Via [GND] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(150.6500 mm, 107.0000 mm): Via [GND] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(142.0577 mm, 100.8200 mm): Track [GND] on B.Cu, length 1.0127 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(186.4700 mm, 119.9470 mm): Track [GND] on B.Cu, length 1.4566 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(173.1320 mm, 121.0710 mm): Track [GND] on B.Cu, length 6.9430 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(177.5080 mm, 121.9670 mm): Track [GND] on B.Cu, length 3.0406 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(173.7800 mm, 120.4220 mm): Track [GND] on B.Cu, length 1.9080 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(147.5650 mm, 118.3190 mm): Track [GND] on B.Cu, length 3.3361 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(161.1000 mm, 95.5000 mm): Track [GND] on B.Cu, length 1.6517 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(176.9380 mm, 83.7347 mm): Track [GND] on B.Cu, length 0.6110 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(193.4500 mm, 98.6000 mm): Track [BEC_5V] on F.Cu, length 1.5000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(184.6000 mm, 113.7500 mm): Track [BEC_5V] on F.Cu, length 0.0750 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(161.8824 mm, 122.5779 mm): Track [BEC_5V] on F.Cu, length 2.3135 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(193.0000 mm, 102.8000 mm): Via [BEC_5V] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(184.0781 mm, 104.3803 mm): Via [BEC_5V] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(157.6750 mm, 120.5000 mm): Via [BEC_5V] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(133.8742 mm, 112.2754 mm): Via [BEC_5V] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(159.6250 mm, 123.6500 mm): Via [BEC_5V] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(177.7750 mm, 111.2000 mm): Via [BEC_5V] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(158.2750 mm, 121.1000 mm): Via [BEC_5V] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(136.1568 mm, 121.2745 mm): Track [BEC_5V] on B.Cu, length 1.0921 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(136.1568 mm, 127.0917 mm): Track [BEC_5V] on In2.Cu, length 23.6078 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(148.9547 mm, 127.3825 mm): Track [FAN_PWM_IN] on B.Cu, length 7.6472 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(150.2703 mm, 123.6881 mm): Track [FAN_PWM_IN] on B.Cu, length 2.3788 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(138.1659 mm, 124.2409 mm): Track [FAN_PWM_IN] on B.Cu, length 0.5693 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(150.5219 mm, 121.9362 mm): Via [OP_3V3] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(133.8742 mm, 110.0568 mm): Track [OP_3V3] on B.Cu, length 0.5468 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(139.7852 mm, 110.4259 mm): Track [OP_3V3] on In2.Cu, length 2.3185 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(129.5663 mm, 111.4337 mm): Track [FAN_TACH_OUT] on F.Cu, length 0.2352 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(137.3043 mm, 112.0997 mm): Track [FAN_TACH_OUT] on In2.Cu, length 0.5318 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(181.3495 mm, 105.8735 mm): Track [OP_I2C0_SDA] on F.Cu, length 0.3048 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(194.8000 mm, 108.5000 mm): Track [OP_I2C0_SDA] on F.Cu, length 1.0691 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(127.2231 mm, 91.8202 mm): Track [OP_I2C0_SDA] on F.Cu, length 2.8901 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(191.3532 mm, 100.8667 mm): Track [OP_I2C0_SDA] on F.Cu, length 0.1393 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(136.9095 mm, 97.1673 mm): Track [OP_I2C0_SDA] on F.Cu, length 0.3159 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(145.9541 mm, 99.5504 mm): Track [OP_I2C0_SDA] on F.Cu, length 3.3702 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(111.9150 mm, 91.3316 mm): Via [OP_I2C0_SDA] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(111.5000 mm, 120.8956 mm): Track [OP_I2C0_SDA] on B.Cu, length 0.4279 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(175.8505 mm, 108.7938 mm): Track [OP_I2C0_SCL] on F.Cu, length 2.2025 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(192.6900 mm, 100.8600 mm): Via [OP_I2C0_SCL] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(128.9430 mm, 84.4731 mm): Via [OP_I2C0_SCL] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(111.4494 mm, 115.9544 mm): Track [OP_I2C0_SCL] on B.Cu, length 1.3427 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(158.3750 mm, 90.1609 mm): Track [OP_I2C0_SCL] on B.Cu, length 0.4752 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(156.7050 mm, 89.8249 mm): Track [OP_I2C0_SCL] on B.Cu, length 0.8045 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(164.7520 mm, 84.5121 mm): Track [LIDAR_CS1] on In2.Cu, length 9.1941 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(135.2185 mm, 89.3625 mm): Track [OP_UART2_TX] on F.Cu, length 1.0601 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(154.4770 mm, 105.1190 mm): Track [OP_UART2_TX] on F.Cu, length 0.2010 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(141.5016 mm, 96.8006 mm): Track [OP_UART2_TX] on In2.Cu, length 0.3522 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(168.9050 mm, 110.6260 mm): Track [OP_GPIO12_I2S_BCLK] on F.Cu, length 7.2691 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(182.3620 mm, 112.1540 mm): Track [OP_GPIO12_I2S_BCLK] on B.Cu, length 1.0990 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(146.6000 mm, 113.6000 mm): Track [OP_GPIO12_I2S_BCLK] on B.Cu, length 0.6000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(124.8524 mm, 87.8815 mm): Track [OP_GPIO12_I2S_BCLK] on In2.Cu, length 2.7859 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(155.6000 mm, 100.6000 mm): Track [OP_GPIO12_I2S_BCLK] on In2.Cu, length 0.5523 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(139.2000 mm, 89.0000 mm): Track [OP_GPIO12_I2S_BCLK] on In2.Cu, length 1.5818 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(178.9370 mm, 107.5240 mm): Track [LIDAR_CS2] on F.Cu, length 3.2380 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(191.3651 mm, 107.1982 mm): Track [LIDAR_CS2] on F.Cu, length 1.7635 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(187.5000 mm, 86.8117 mm): Track [LIDAR_CS2] on B.Cu, length 7.5752 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(180.8300 mm, 86.1124 mm): Track [SPI3_MOSI] on F.Cu, length 1.3036 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(183.7120 mm, 87.0340 mm): Via [SPI3_MOSI] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(186.5000 mm, 120.9640 mm): Track [SPI3_MOSI] on B.Cu, length 1.2707 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(162.2793 mm, 93.8925 mm): Track [SPI3_MOSI] on B.Cu, length 4.9466 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(162.3251 mm, 90.2376 mm): Track [SPI3_MOSI] on B.Cu, length 1.4310 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(162.5000 mm, 86.8271 mm): Track [SPI3_MOSI] on B.Cu, length 0.2473 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(163.3370 mm, 91.2495 mm): Track [SPI3_MOSI] on In2.Cu, length 1.5853 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(156.8000 mm, 122.2000 mm): Track [SPI3_MOSI] on In2.Cu, length 0.2828 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(163.3370 mm, 92.8348 mm): Track [SPI3_MOSI] on In2.Cu, length 1.4958 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(143.5000 mm, 122.3000 mm): Track [SPI3_MOSI] on In2.Cu, length 0.7648 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(179.5440 mm, 83.7550 mm): Track [SPI3_MISO] on F.Cu, length 1.9443 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(185.5000 mm, 92.7391 mm): Via [SPI3_MISO] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(165.1280 mm, 120.5800 mm): Track [SPI3_MISO] on B.Cu, length 0.5330 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(185.1400 mm, 119.5810 mm): Track [SPI3_MISO] on B.Cu, length 1.8328 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(185.8320 mm, 123.9540 mm): Track [SPI3_MISO] on B.Cu, length 0.7014 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(183.8960 mm, 83.7550 mm): Track [SPI3_MISO] on B.Cu, length 4.3520 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(188.4080 mm, 123.9540 mm): Track [SPI3_MISO] on B.Cu, length 2.5760 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(163.5000 mm, 122.2000 mm): Track [SPI3_MISO] on In2.Cu, length 3.2180 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(146.9275 mm, 121.3811 mm): Track [SPI3_MISO] on In2.Cu, length 4.2947 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(162.3080 mm, 123.4250 mm): Track [LIDAR_CS3] on B.Cu, length 0.4140 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(185.6660 mm, 124.3560 mm): Track [SPI3_SCLK] on B.Cu, length 1.6490 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(164.1300 mm, 120.1070 mm): Track [SPI3_SCLK] on B.Cu, length 0.9220 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(183.6160 mm, 118.8360 mm): Track [SPI3_SCLK] on B.Cu, length 1.2509 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(162.0000 mm, 120.8000 mm): Track [SPI3_SCLK] on B.Cu, length 0.2828 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(196.9790 mm, 119.0930 mm): Track [SPI3_SCLK] on B.Cu, length 3.0550 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(175.4940 mm, 83.1824 mm): Track [SPI3_SCLK] on B.Cu, length 8.8940 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(196.6190 mm, 96.7963 mm): Track [SPI3_SCLK] on B.Cu, length 0.2121 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(188.6610 mm, 124.3560 mm): Track [SPI3_SCLK] on B.Cu, length 2.9950 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(142.0217 mm, 121.1415 mm): Track [SPI3_SCLK] on In2.Cu, length 0.5217 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(163.3350 mm, 104.2810 mm): Track [SPI3_CS0] on F.Cu, length 1.4660 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(162.7000 mm, 104.2250 mm): Track [SPI3_CS0] on F.Cu, length 0.1129 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(161.8610 mm, 104.2730 mm): Track [SPI3_CS0] on F.Cu, length 0.5680 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(163.9030 mm, 104.2810 mm): Track [SPI3_CS1] on F.Cu, length 0.5678 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(140.2883 mm, 120.7897 mm): Via [SPI3_CS1] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(140.2883 mm, 120.7897 mm): Track [SPI3_CS1] on In2.Cu, length 0.5827 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(143.8374 mm, 120.3777 mm): Track [SPI3_CS1] on In2.Cu, length 3.7621 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(151.9465 mm, 91.7465 mm): Track [OP_GPIO28] on In2.Cu, length 8.4096 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(146.0970 mm, 87.8173 mm): Track [OP_GPIO29_UART1_TX] on In2.Cu, length 1.3894 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(158.6750 mm, 119.4000 mm): Track [LIDAR_EN] on B.Cu, length 0.9750 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(159.9104 mm, 90.2101 mm): Track [LIDAR_EN] on B.Cu, length 0.0774 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(160.5874 mm, 97.7980 mm): Track [LIDAR_EN] on B.Cu, length 0.3009 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(123.2992 mm, 91.3098 mm): Track [OP_GPIO35_I2S_LRCLK] on In2.Cu, length 0.7856 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(123.8547 mm, 91.8653 mm): Track [OP_GPIO35_I2S_LRCLK] on In2.Cu, length 0.4989 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(113.3102 mm, 92.3609 mm): Track [OP_GPIO35_I2S_LRCLK] on In2.Cu, length 1.4865 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(136.9786 mm, 104.4903 mm): Track [OP_GPIO35_I2S_LRCLK] on In2.Cu, length 5.4668 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(161.1730 mm, 127.3325 mm): Track [LIDAR_CS4] on B.Cu, length 5.3819 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(152.3210 mm, 121.9899 mm): Track [LIDAR_CS4] on B.Cu, length 3.0052 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(150.9100 mm, 119.0840 mm): Track [LIDAR_CS4] on B.Cu, length 1.9940 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(161.9324 mm, 126.5731 mm): Track [LIDAR_CS4] on In2.Cu, length 21.5676 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(150.9100 mm, 113.0120 mm): Track [OP_GPIO38_I2S_DIN] on B.Cu, length 1.1335 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(149.1720 mm, 113.8140 mm): Track [OP_GPIO40_I2S_DOUT] on B.Cu, length 4.2570 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(129.0090 mm, 110.7870 mm): Track [FC_5V] on B.Cu, length 0.1390 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(155.0000 mm, 85.3478 mm): Track [FC_PWM5] on In2.Cu, length 0.7797 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(133.8567 mm, 99.0290 mm): Track [FC_TX8] on B.Cu, length 1.4808 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(176.4510 mm, 84.3911 mm): Via [FC_PWM6] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(132.1975 mm, 121.1838 mm): Track [FC_RX8] on B.Cu, length 1.4970 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(133.6945 mm, 121.1838 mm): Track [FC_RX8] on B.Cu, length 0.8637 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(133.4507 mm, 114.0718 mm): Track [FC_RX8] on In2.Cu, length 0.2911 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(133.8654 mm, 100.2914 mm): Track [FC_BOOT] on B.Cu, length 0.5559 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(113.7000 mm, 87.7087 mm): Via [FC_PWM7] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(152.8861 mm, 123.2882 mm): Track [FC_PWM7] on In2.Cu, length 0.1611 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(132.4075 mm, 106.5578 mm): Track [FC_USB_DP] on F.Cu, length 2.9129 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(127.5394 mm, 118.3137 mm): Track [FC_USB_DP] on B.Cu, length 0.0000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(134.4672 mm, 104.4981 mm): Track [FC_USB_DP] on B.Cu, length 0.2729 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(174.4450 mm, 121.4720 mm): Track [FC_PWM8] on F.Cu, length 1.4890 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(174.4450 mm, 121.6450 mm): Track [FC_PWM8] on B.Cu, length 0.1730 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(133.7250 mm, 88.4502 mm): Track [FC_RX5] on F.Cu, length 1.0962 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(125.5000 mm, 87.9688 mm): Track [FC_RX5] on B.Cu, length 2.0690 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(127.7618 mm, 122.1758 mm): Via [FC_USB_DM] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(132.8444 mm, 99.1904 mm): Track [FC_USB_DM] on B.Cu, length 0.5808 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(129.6836 mm, 120.2540 mm): Track [FC_USB_DM] on B.Cu, length 1.7796 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(133.1958 mm, 111.8308 mm): Track [FC_USB_DM] on B.Cu, length 0.4970 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(135.9257 mm, 98.9789 mm): Track [FC_USB_DM] on In2.Cu, length 2.4714 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(181.8330 mm, 85.2569 mm): Track [V_LIDAR] on F.Cu, length 4.8488 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(167.1500 mm, 117.7020 mm): Track [V_LIDAR] on F.Cu, length 0.3910 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(193.2632 mm, 108.5856 mm): Track [V_LIDAR] on B.Cu, length 8.8512 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(187.7710 mm, 123.3460 mm): Track [V_LIDAR] on B.Cu, length 1.7530 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(181.8330 mm, 85.2569 mm): Track [V_LIDAR] on In2.Cu, length 2.1707 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(171.2443 mm, 101.1158 mm): Via [V_SERVO] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(177.4184 mm, 90.2767 mm): Via [V_SERVO] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(166.4125 mm, 100.9250 mm): Via [V_SERVO] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(175.3768 mm, 97.8518 mm): Via [V_SERVO] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(177.4960 mm, 88.3151 mm): Via [V_SERVO] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(159.7858 mm, 124.6553 mm): Track [V_SERVO] on B.Cu, length 1.2963 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(163.8428 mm, 88.7909 mm): Track [V_SERVO] on B.Cu, length 1.7928 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(184.4988 mm, 127.2499 mm): Track [V_SERVO] on In2.Cu, length 0.1073 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(155.4000 mm, 88.0000 mm): Track [V_SERVO] on In2.Cu, length 1.1185 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(156.1909 mm, 88.7909 mm): Track [V_SERVO] on In2.Cu, length 7.6519 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(163.0908 mm, 127.1815 mm): Track [V_SERVO] on In2.Cu, length 0.0967 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(161.5562 mm, 99.6177 mm): Track [LTE_PWRKEY] on F.Cu, length 5.0156 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(156.0073 mm, 123.6966 mm): Track [LTE_PWRKEY] on F.Cu, length 1.0710 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(169.0875 mm, 97.1020 mm): Track [LTE_PWRKEY] on F.Cu, length 3.2056 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(156.0073 mm, 123.6966 mm): Track [LTE_PWRKEY] on B.Cu, length 0.8488 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(160.1702 mm, 97.6519 mm): Track [LTE_RESET] on B.Cu, length 3.2583 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(157.0214 mm, 87.1908 mm): Track [LTE_RESET] on B.Cu, length 3.1569 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(145.4000 mm, 92.0000 mm): Track [LTE_RESET] on B.Cu, length 0.2000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(158.4300 mm, 86.5152 mm): Track [LTE_RESET] on In2.Cu, length 0.7330 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(174.8826 mm, 124.2972 mm): Via [LTE_STATUS] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(160.4138 mm, 120.9179 mm): Track [LTE_RTS] on F.Cu, length 0.1670 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(174.7580 mm, 116.8980 mm): Track [LTE_RTS] on F.Cu, length 2.3412 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(160.4138 mm, 120.9179 mm): Track [LTE_RTS] on In2.Cu, length 2.1878 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(184.0000 mm, 124.8500 mm): Track [LTE_CTS] on F.Cu, length 1.7678 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(190.4000 mm, 123.4500 mm): Track [LTE_CTS] on F.Cu, length 1.0500 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(188.8500 mm, 124.8500 mm): Track [LTE_CTS] on B.Cu, length 0.0707 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(190.4000 mm, 124.3000 mm): Track [LTE_CTS] on B.Cu, length 0.8500 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(143.6661 mm, 112.4350 mm): Track [V_RADAR] on F.Cu, length 1.9156 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(144.8983 mm, 115.2284 mm): Track [RADAR_1V8] on F.Cu, length 0.3117 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(146.2346 mm, 113.8921 mm): Track [RADAR_1V8] on In2.Cu, length 1.5781 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(155.0300 mm, 114.9700 mm): Via [RADAR_EN] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(130.6500 mm, 119.5000 mm): Track [PERIPH_5V] on B.Cu, length 1.2267 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(130.9120 mm, 118.5353 mm): Track [PERIPH_5V] on In2.Cu, length 1.3642 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(147.4000 mm, 92.6000 mm): Track [SLEEP_GPIO] on B.Cu, length 1.6000 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(149.8000 mm, 96.4000 mm): Track [SLEEP_GPIO] on B.Cu, length 0.2828 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(144.7181 mm, 99.1652 mm): Track [SLEEP_GPIO] on In2.Cu, length 5.6471 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(144.5000 mm, 123.7102 mm): Via [PERIPH_3V3] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(147.3140 mm, 106.9546 mm): Track [PERIPH_3V3] on B.Cu, length 0.7149 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(145.2875 mm, 116.9590 mm): Track [PERIPH_3V3] on B.Cu, length 2.4649 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(145.2875 mm, 119.4239 mm): Track [PERIPH_3V3] on B.Cu, length 1.1137 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(140.0044 mm, 97.8009 mm): Track [PERIPH_3V3] on In2.Cu, length 0.8716 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(143.0000 mm, 85.8000 mm): Track [PERIPH_3V3] on In2.Cu, length 1.0047 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(153.9375 mm, 93.8969 mm): Track [SLEEP_ACTIVE] on B.Cu, length 4.9076 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(147.3316 mm, 106.0559 mm): Track [SLEEP_ACTIVE] on B.Cu, length 2.8750 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(147.5640 mm, 102.4860 mm): Track [SLEEP_ACTIVE] on B.Cu, length 0.3759 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(126.9653 mm, 90.5579 mm): Track [ASPD_SCL_FC] on F.Cu, length 0.9559 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(129.1287 mm, 83.5031 mm): Track [ASPD_SCL_FC] on F.Cu, length 1.1578 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(171.0306 mm, 83.1752 mm): Via [ASPD_SCL_FC] on F.Cu - B.Cu
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(195.6707 mm, 111.1720 mm): Via [OP_5V_SENSED] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(133.3500 mm, 119.5000 mm): Track [GIMBAL_V] on In2.Cu, length 3.9598 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(130.5500 mm, 122.3000 mm): Track [GIMBAL_V] on In2.Cu, length 0.0500 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(178.0201 mm, 108.1864 mm): Via [OP_UART0_TX] on F.Cu - B.Cu
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(146.6494 mm, 89.7885 mm): Track [OP_UART0_TX] on B.Cu, length 0.9365 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(189.0100 mm, 109.4083 mm): Track [OP_UART0_TX] on B.Cu, length 0.9202 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(148.1539 mm, 89.7885 mm): Track [OP_UART0_TX] on In2.Cu, length 0.5680 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(186.4700 mm, 109.5059 mm): Track [OP_UART0_RX] on B.Cu, length 0.1181 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(182.3105 mm, 109.4082 mm): Track [OP_UART0_RX] on B.Cu, length 0.2563 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(182.4917 mm, 109.5894 mm): Track [OP_UART0_RX] on In2.Cu, length 3.8948 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(149.1091 mm, 89.7723 mm): Track [OP_UART0_RX] on In2.Cu, length 3.3600 mm
+
+** Found 314 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.0034 mm, 86.9945 mm): Track [ASPD_SUPPLY] on In2.Cu, length 0.4745 mm
+    @(141.0034 mm, 86.9945 mm): Track [ASPD_SUPPLY] on B.Cu, length 3.3082 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.5500 mm, 109.5398 mm): Track [ASPD_SUPPLY] on B.Cu, length 1.8881 mm
+    @(211.7464 mm, 114.3768 mm): Track [ASPD_SUPPLY] on B.Cu, length 1.3594 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.5000 mm, 85.8000 mm): Track [GND] on B.Cu, length 1.2018 mm
+    @(114.0000 mm, 85.8000 mm): Track [GND] on F.Cu, length 0.0792 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(110.5000 mm, 85.8000 mm): Track [GND] on B.Cu, length 1.2018 mm
+    @(103.5000 mm, 97.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.0000 mm, 122.4000 mm): Via [GND] on F.Cu - B.Cu
+    @(110.5000 mm, 122.2000 mm): Track [GND] on F.Cu, length 0.3380 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.0410 mm, 85.3413 mm): Track [GND] on B.Cu, length 1.2970 mm
+    @(115.0676 mm, 84.6532 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5000 mm, 85.8000 mm): Track [GND] on B.Cu, length 0.6489 mm
+    @(122.7262 mm, 86.0262 mm): Track [GND] on F.Cu, length 0.3199 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.5000 mm, 122.4000 mm): Track [GND] on B.Cu, length 3.8750 mm
+    @(118.0000 mm, 122.4000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.9440 mm, 118.5680 mm): Track [GND] on F.Cu, length 2.8630 mm
+    @(121.5000 mm, 122.4000 mm): Track [GND] on B.Cu, length 3.8750 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.2750 mm, 119.0500 mm): Track [GND] on F.Cu, length 0.9500 mm
+    @(122.5620 mm, 117.9500 mm): Track [GND] on F.Cu, length 0.0005 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.3191 mm, 86.0262 mm): Via [GND] on F.Cu - B.Cu
+    @(132.5800 mm, 85.6350 mm): Pad 2 [GND] of U19 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.9620 mm, 119.9500 mm): Track [GND] on F.Cu, length 0.4620 mm
+    @(130.5000 mm, 122.3000 mm): Pad 1 [GND] of J24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.1750 mm, 119.2500 mm): Pad 2 [GND] of R70 on F.Cu
+    @(128.9620 mm, 119.9500 mm): Track [GND] on F.Cu, length 0.4620 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.1750 mm, 119.2500 mm): Pad 2 [GND] of R70 on F.Cu
+    @(135.0000 mm, 122.3000 mm): Pad 1 [GND] of J19 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.1750 mm, 119.2500 mm): Pad 2 [GND] of R70 on F.Cu
+    @(134.5000 mm, 115.0750 mm): Pad 2 [GND] of R71 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.0625 mm, 100.3000 mm): Pad 2 [GND] of Q7 on B.Cu
+    @(135.0000 mm, 96.9250 mm): Pad 2 [GND] of R58 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.0625 mm, 100.3000 mm): Pad 2 [GND] of Q7 on B.Cu
+    @(137.2000 mm, 100.5750 mm): Pad 2 [GND] of U18 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.1750 mm, 111.2500 mm): Pad 2 [GND] of R68 on B.Cu
+    @(135.2250 mm, 109.7500 mm): Pad 2 [GND] of C42 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.0000 mm, 96.9250 mm): Pad 2 [GND] of R58 on B.Cu
+    @(137.0000 mm, 92.6500 mm): Pad 2 [GND] of D4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.2250 mm, 109.7500 mm): Pad 2 [GND] of C42 on F.Cu
+    @(137.7500 mm, 110.0000 mm): Pad 2 [GND] of D6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.7750 mm, 113.6500 mm): Pad 8 [GND] of U23 on F.Cu
+    @(134.5000 mm, 115.0750 mm): Pad 2 [GND] of R71 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.7750 mm, 113.6500 mm): Pad 8 [GND] of U23 on F.Cu
+    @(137.0000 mm, 115.2500 mm): Pad 2 [GND] of D7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.7750 mm, 113.6500 mm): Pad 8 [GND] of U23 on F.Cu
+    @(134.1750 mm, 111.2500 mm): Pad 2 [GND] of R68 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.7250 mm, 103.0000 mm): Pad 2 [GND] of C41 on B.Cu
+    @(137.2000 mm, 100.5750 mm): Pad 2 [GND] of U18 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.6000 mm, 112.5000 mm): Pad 2 [GND] of C15 on F.Cu
+    @(137.7500 mm, 110.0000 mm): Pad 2 [GND] of D6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.1500 mm, 83.3500 mm): Via [GND] on F.Cu - B.Cu
+    @(132.5800 mm, 85.6350 mm): Pad 2 [GND] of U19 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.2750 mm, 109.7500 mm): Pad 2 [GND] of C43 on F.Cu
+    @(137.7500 mm, 110.0000 mm): Pad 2 [GND] of D6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.2750 mm, 109.7500 mm): Pad 2 [GND] of C43 on F.Cu
+    @(146.7264 mm, 111.7762 mm): Track [GND] on F.Cu, length 3.4457 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0577 mm, 100.8200 mm): Track [GND] on B.Cu, length 1.0127 mm
+    @(137.2000 mm, 100.5750 mm): Pad 2 [GND] of U18 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0000 mm, 85.8000 mm): Pad 1 [GND] of J31 on B.Cu
+    @(143.3500 mm, 86.5000 mm): Pad 2 [GND] of R77 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0000 mm, 85.8000 mm): Pad 1 [GND] of J31 on B.Cu
+    @(140.6000 mm, 82.6000 mm): Pad 1 [GND] of J17 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0577 mm, 100.8200 mm): Track [GND] on B.Cu, length 1.0127 mm
+    @(146.6647 mm, 100.1522 mm): Track [GND] on B.Cu, length 0.5558 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.3500 mm, 86.5000 mm): Pad 2 [GND] of R77 on F.Cu
+    @(146.6750 mm, 93.4000 mm): Pad 2 [GND] of R31 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.3250 mm, 97.2500 mm): Pad 2 [GND] of R60 on B.Cu
+    @(147.0150 mm, 96.2550 mm): Track [GND] on F.Cu, length 1.5017 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.5000 mm, 116.3000 mm): Track [GND] on F.Cu, length 0.8517 mm
+    @(148.3700 mm, 116.2500 mm): Track [GND] on B.Cu, length 1.8020 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.0150 mm, 94.7533 mm): Track [GND] on F.Cu, length 0.3990 mm
+    @(146.6750 mm, 93.4000 mm): Track [GND] on B.Cu, length 1.0770 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.0150 mm, 96.2550 mm): Track [GND] on F.Cu, length 1.5017 mm
+    @(149.1500 mm, 98.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.0150 mm, 108.9276 mm): Track [GND] on F.Cu, length 1.8174 mm
+    @(149.5550 mm, 110.7450 mm): Track [GND] on F.Cu, length 1.5020 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.0000 mm, 122.2000 mm): Pad 1 [GND] of J32 on B.Cu
+    @(149.5000 mm, 121.0267 mm): Track [GND] on F.Cu, length 0.8432 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(151.0000 mm, 98.7750 mm): Track [GND] on B.Cu, length 1.5750 mm
+    @(147.5625 mm, 101.0500 mm): Pad 2 [GND] of Q5 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.5000 mm, 120.3250 mm): Track [GND] on F.Cu, length 0.7017 mm
+    @(148.0270 mm, 118.5000 mm): Track [GND] on F.Cu, length 0.1810 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.5000 mm, 121.0267 mm): Track [GND] on F.Cu, length 0.8432 mm
+    @(153.5060 mm, 120.3620 mm): Track [GND] on F.Cu, length 0.0304 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.6500 mm, 107.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(152.5000 mm, 107.2750 mm): Pad 2 [GND] of C24 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.5000 mm, 107.2750 mm): Pad 2 [GND] of C24 on B.Cu
+    @(154.6410 mm, 109.2430 mm): Track [GND] on F.Cu, length 1.2760 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(154.2500 mm, 122.4000 mm): Track [GND] on F.Cu, length 0.4267 mm
+    @(153.5060 mm, 120.3620 mm): Track [GND] on F.Cu, length 0.1790 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(157.1750 mm, 96.2550 mm): Track [GND] on F.Cu, length 1.5017 mm
+    @(159.0000 mm, 95.8250 mm): Pad 2 [GND] of R73 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.0000 mm, 116.1000 mm): Track [GND] on F.Cu, length 1.0017 mm
+    @(160.3250 mm, 119.4000 mm): Track [GND] on B.Cu, length 0.3630 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.9500 mm, 112.2781 mm): Track [GND] on F.Cu, length 1.7219 mm
+    @(159.0000 mm, 115.0983 mm): Track [GND] on F.Cu, length 2.1597 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.9850 mm, 95.7059 mm): Track [GND] on F.Cu, length 0.9526 mm
+    @(161.1000 mm, 95.5000 mm): Track [GND] on B.Cu, length 1.6517 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.9850 mm, 96.2550 mm): Track [GND] on F.Cu, length 0.5491 mm
+    @(164.5000 mm, 97.0250 mm): Pad 2 [GND] of C44 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.0000 mm, 122.2000 mm): Pad 1 [GND] of J12 on B.Cu
+    @(159.6860 mm, 120.4020 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.8664 mm, 102.0819 mm): Via [GND] on F.Cu - B.Cu
+    @(164.0000 mm, 100.8250 mm): Pad 2 [GND] of R24 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.3250 mm, 119.4000 mm): Track [GND] on B.Cu, length 3.8730 mm
+    @(173.1320 mm, 121.0710 mm): Track [GND] on B.Cu, length 6.9430 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.5000 mm, 97.0250 mm): Pad 2 [GND] of C44 on F.Cu
+    @(166.1500 mm, 97.3500 mm): Track [GND] on B.Cu, length 0.9020 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.8250 mm, 90.0000 mm): Pad 2 [GND] of R75 on F.Cu
+    @(159.0000 mm, 85.8000 mm): Pad 1 [GND] of J10 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.0983 mm, 91.7108 mm): Track [GND] on B.Cu, length 1.6239 mm
+    @(164.8250 mm, 90.0000 mm): Pad 2 [GND] of R75 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.0983 mm, 91.7108 mm): Track [GND] on B.Cu, length 1.6239 mm
+    @(167.5000 mm, 85.8000 mm): Pad 2 [GND] of J6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.0000 mm, 92.1750 mm): Pad 2 [GND] of R76 on F.Cu
+    @(169.1000 mm, 92.0000 mm): Track [GND] on B.Cu, length 1.0017 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.0000 mm, 92.1750 mm): Pad 2 [GND] of R76 on F.Cu
+    @(164.9000 mm, 93.2250 mm): Pad 8 [GND] of U24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(167.0000 mm, 95.7250 mm): Pad 2 [GND] of C45 on F.Cu
+    @(169.0000 mm, 97.2500 mm): Track [GND] on B.Cu, length 1.8480 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.7630 mm, 94.7533 mm): Track [GND] on F.Cu, length 0.3353 mm
+    @(169.1000 mm, 92.0000 mm): Track [GND] on B.Cu, length 1.0017 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(169.4000 mm, 104.0000 mm): Pad 2 [GND] of C13 on B.Cu
+    @(169.0000 mm, 99.9500 mm): Track [GND] on B.Cu, length 0.3000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.1320 mm, 121.0710 mm): Track [GND] on B.Cu, length 6.9430 mm
+    @(171.5000 mm, 122.2000 mm): Pad 2 [GND] of J8 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(173.7800 mm, 120.4220 mm): Track [GND] on B.Cu, length 1.9080 mm
+    @(177.5080 mm, 121.9670 mm): Track [GND] on B.Cu, length 3.0406 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(176.3500 mm, 94.7500 mm): Track [GND] on F.Cu, length 0.6520 mm
+    @(176.9000 mm, 98.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(176.9000 mm, 98.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(174.0000 mm, 98.6750 mm): Track [GND] on B.Cu, length 0.7770 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.1017 mm, 106.5000 mm): Via [GND] on F.Cu - B.Cu
+    @(181.0800 mm, 109.6350 mm): Pad 2 [GND] of U21 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(177.9017 mm, 98.5000 mm): Track [GND] on F.Cu, length 2.7983 mm
+    @(181.0000 mm, 100.4000 mm): Track [GND] on B.Cu, length 1.6517 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0000 mm, 85.8000 mm): Pad 1 [GND] of J11 on B.Cu
+    @(181.3340 mm, 85.9115 mm): Track [GND] on F.Cu, length 1.8975 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0800 mm, 109.6350 mm): Pad 2 [GND] of U21 on F.Cu
+    @(181.3900 mm, 111.2100 mm): Track [GND] on B.Cu, length 1.8020 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.0000 mm, 103.8250 mm): Pad 2 [GND] of R21 on B.Cu
+    @(180.1017 mm, 106.5000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.5000 mm, 92.7382 mm): Via [GND] on F.Cu - B.Cu
+    @(179.4100 mm, 84.6986 mm): Track [GND] on B.Cu, length 7.6143 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.0000 mm, 122.2000 mm): Pad 1 [GND] of J13 on B.Cu
+    @(179.6580 mm, 119.8170 mm): Track [GND] on B.Cu, length 5.2640 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.2280 mm, 83.1967 mm): Track [GND] on F.Cu, length 3.8394 mm
+    @(189.5000 mm, 85.8000 mm): Pad 2 [GND] of J7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.7750 mm, 105.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(187.0000 mm, 103.2500 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.7750 mm, 105.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(188.5800 mm, 105.6350 mm): Pad 2 [GND] of U22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.4000 mm, 107.0000 mm): Pad 2 [GND] of C8 on B.Cu
+    @(188.5800 mm, 105.6350 mm): Pad 2 [GND] of U22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.4000 mm, 107.0000 mm): Pad 2 [GND] of C8 on B.Cu
+    @(190.0250 mm, 110.0000 mm): Track [GND] on F.Cu, length 0.5362 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.4700 mm, 119.9470 mm): Track [GND] on B.Cu, length 1.4566 mm
+    @(193.5000 mm, 122.2000 mm): Pad 2 [GND] of J9 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.2015 mm, 110.6500 mm): Via [GND] on F.Cu - B.Cu
+    @(193.6746 mm, 107.5421 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.7750 mm, 102.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(192.0000 mm, 101.6750 mm): Track [GND] on B.Cu, length 0.7770 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.5000 mm, 94.2250 mm): Via [GND] on F.Cu - B.Cu
+    @(194.9000 mm, 99.0000 mm): Track [GND] on B.Cu, length 1.0020 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.3724 mm, 105.0000 mm): Track [GND] on F.Cu, length 3.5974 mm
+    @(194.2579 mm, 107.5421 mm): Track [GND] on F.Cu, length 0.7666 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(201.6999 mm, 105.3275 mm): Via [GND] on F.Cu - B.Cu
+    @(201.5994 mm, 107.6830 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.7250 mm, 99.5000 mm): Track [GND] on B.Cu, length 0.5000 mm
+    @(206.4987 mm, 95.7500 mm): Track [GND] on B.Cu, length 0.5513 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.7250 mm, 109.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(201.5994 mm, 107.6830 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(204.7250 mm, 109.0000 mm): Via [GND] on F.Cu - B.Cu
+    @(211.0000 mm, 116.8250 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.5000 mm, 106.8000 mm): Via [GND] on F.Cu - B.Cu
+    @(204.7250 mm, 109.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(205.5000 mm, 106.8000 mm): Via [GND] on F.Cu - B.Cu
+    @(206.7250 mm, 102.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(210.9500 mm, 102.4250 mm): Via [GND] on F.Cu - B.Cu
+    @(211.7000 mm, 99.8100 mm): PTH pad 1 [GND] of U11
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(210.9500 mm, 102.4250 mm): Via [GND] on F.Cu - B.Cu
+    @(206.7250 mm, 102.0000 mm): Via [GND] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.5000 mm, 118.0500 mm): Track [BEC_5V] on F.Cu, length 1.2851 mm
+    @(136.1568 mm, 121.2745 mm): Track [BEC_5V] on B.Cu, length 1.0921 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.1568 mm, 121.2745 mm): Track [BEC_5V] on B.Cu, length 1.0921 mm
+    @(136.1568 mm, 127.0917 mm): Track [BEC_5V] on In2.Cu, length 23.6078 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158.2750 mm, 121.1000 mm): Track [BEC_5V] on F.Cu, length 0.2250 mm
+    @(159.6250 mm, 123.6500 mm): Track [BEC_5V] on F.Cu, length 1.2000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.8824 mm, 122.5779 mm): Track [BEC_5V] on F.Cu, length 2.3135 mm
+    @(159.7646 mm, 127.0917 mm): Track [BEC_5V] on In2.Cu, length 2.9950 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(176.2750 mm, 109.7000 mm): Track [BEC_5V] on In2.Cu, length 2.1213 mm
+    @(181.9000 mm, 106.5000 mm): Track [BEC_5V] on B.Cu, length 0.6924 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.9483 mm, 104.5642 mm): Track [BEC_5V] on B.Cu, length 0.9040 mm
+    @(192.2500 mm, 103.9250 mm): Track [BEC_5V] on In2.Cu, length 1.6240 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.3250 mm, 105.0000 mm): Pad 1 [BEC_5V] of C10 on B.Cu
+    @(193.3250 mm, 105.0000 mm): Track [BEC_5V] on In2.Cu, length 6.2250 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.1659 mm, 124.2409 mm): Track [FAN_PWM_IN] on B.Cu, length 0.5693 mm
+    @(148.9547 mm, 127.3825 mm): Track [FAN_PWM_IN] on B.Cu, length 7.6472 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.2703 mm, 123.6881 mm): Track [FAN_PWM_IN] on B.Cu, length 2.3788 mm
+    @(148.9547 mm, 127.3825 mm): Track [FAN_PWM_IN] on B.Cu, length 7.6472 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.8742 mm, 110.0568 mm): Track [OP_3V3] on B.Cu, length 0.5468 mm
+    @(139.7852 mm, 110.4259 mm): Track [OP_3V3] on In2.Cu, length 2.3185 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(152.5330 mm, 108.4631 mm): Track [OP_3V3] on In2.Cu, length 2.7758 mm
+    @(150.5219 mm, 121.9362 mm): Via [OP_3V3] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(153.0000 mm, 122.8250 mm): Pad 1 [OP_3V3] of R17 on B.Cu
+    @(150.5219 mm, 122.3031 mm): Track [OP_3V3] on B.Cu, length 0.3669 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.3043 mm, 112.0997 mm): Track [FAN_TACH_OUT] on In2.Cu, length 0.5318 mm
+    @(129.5663 mm, 111.4337 mm): Track [FAN_TACH_OUT] on F.Cu, length 0.2352 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.8340 mm, 98.4122 mm): Track [OP_I2C0_SDA] on B.Cu, length 10.0138 mm
+    @(127.2231 mm, 91.8202 mm): Track [OP_I2C0_SDA] on F.Cu, length 2.8901 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.9095 mm, 97.1673 mm): Track [OP_I2C0_SDA] on F.Cu, length 0.3159 mm
+    @(145.9541 mm, 99.5504 mm): Track [OP_I2C0_SDA] on F.Cu, length 3.3702 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.0461 mm, 99.5504 mm): Track [OP_I2C0_SDA] on F.Cu, length 9.0920 mm
+    @(144.0000 mm, 122.2000 mm): Pad 5 [OP_I2C0_SDA] of J32 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.0000 mm, 85.8000 mm): Pad 5 [OP_I2C0_SDA] of J31 on B.Cu
+    @(145.9541 mm, 99.5504 mm): Track [OP_I2C0_SDA] on F.Cu, length 3.3702 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.1733 mm, 105.8735 mm): Track [OP_I2C0_SDA] on F.Cu, length 10.1762 mm
+    @(182.5000 mm, 99.1824 mm): Track [OP_I2C0_SDA] on In2.Cu, length 0.9734 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.6500 mm, 100.0000 mm): Track [OP_I2C0_SDA] on F.Cu, length 0.3452 mm
+    @(191.3532 mm, 100.8667 mm): Track [OP_I2C0_SDA] on F.Cu, length 0.1393 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.6321 mm, 100.1567 mm): Track [OP_I2C0_SDA] on In2.Cu, length 0.2498 mm
+    @(191.3532 mm, 100.8667 mm): Track [OP_I2C0_SDA] on F.Cu, length 0.1393 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.0000 mm, 122.2000 mm): Pad 6 [OP_I2C0_SCL] of J32 on B.Cu
+    @(164.1490 mm, 101.2000 mm): Track [OP_I2C0_SCL] on In2.Cu, length 2.9490 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.0000 mm, 85.8000 mm): Pad 6 [OP_I2C0_SCL] of J31 on B.Cu
+    @(156.7050 mm, 89.8249 mm): Track [OP_I2C0_SCL] on B.Cu, length 0.8045 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.0000 mm, 85.8000 mm): Pad 6 [OP_I2C0_SCL] of J31 on B.Cu
+    @(128.9430 mm, 84.4731 mm): Via [OP_I2C0_SCL] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.7150 mm, 96.2550 mm): Track [OP_I2C0_SCL] on F.Cu, length 1.5017 mm
+    @(158.3750 mm, 90.1609 mm): Track [OP_I2C0_SCL] on B.Cu, length 0.4752 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.8799 mm, 101.7825 mm): Track [OP_I2C0_SCL] on F.Cu, length 5.1869 mm
+    @(190.6500 mm, 100.5000 mm): Track [OP_I2C0_SCL] on F.Cu, length 1.6800 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.3300 mm, 100.5000 mm): Track [OP_I2C0_SCL] on F.Cu, length 0.5091 mm
+    @(192.0971 mm, 108.6944 mm): Track [OP_I2C0_SCL] on B.Cu, length 1.0454 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.5000 mm, 85.8000 mm): Pad 6 [LIDAR_CS1] of J6 on B.Cu
+    @(164.7520 mm, 84.5121 mm): Track [LIDAR_CS1] on In2.Cu, length 9.1941 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.2185 mm, 89.3625 mm): Track [OP_UART2_TX] on F.Cu, length 1.0601 mm
+    @(141.5016 mm, 96.8006 mm): Track [OP_UART2_TX] on In2.Cu, length 0.3522 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.2000 mm, 89.0000 mm): Track [OP_GPIO12_I2S_BCLK] on In2.Cu, length 1.5818 mm
+    @(124.8524 mm, 87.8815 mm): Track [OP_GPIO12_I2S_BCLK] on In2.Cu, length 2.7859 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.2000 mm, 89.0000 mm): Track [OP_GPIO12_I2S_BCLK] on In2.Cu, length 1.5818 mm
+    @(150.0853 mm, 104.2243 mm): Track [OP_GPIO12_I2S_BCLK] on F.Cu, length 1.7594 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.3620 mm, 112.1540 mm): Track [OP_GPIO12_I2S_BCLK] on B.Cu, length 1.0990 mm
+    @(168.9050 mm, 110.6260 mm): Track [OP_GPIO12_I2S_BCLK] on F.Cu, length 7.2691 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.3651 mm, 107.1982 mm): Track [LIDAR_CS2] on F.Cu, length 1.7635 mm
+    @(178.9370 mm, 107.5240 mm): Track [LIDAR_CS2] on F.Cu, length 3.2380 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(193.5000 mm, 85.8000 mm): Pad 6 [LIDAR_CS2] of J7 on B.Cu
+    @(187.5000 mm, 86.8117 mm): Track [LIDAR_CS2] on B.Cu, length 7.5752 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.0000 mm, 122.3000 mm): Pad 3 [SPI3_MOSI] of J19 on B.Cu
+    @(143.5000 mm, 122.3000 mm): Track [SPI3_MOSI] on In2.Cu, length 0.7648 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.3370 mm, 92.8348 mm): Track [SPI3_MOSI] on In2.Cu, length 1.4958 mm
+    @(162.2793 mm, 93.8925 mm): Track [SPI3_MOSI] on B.Cu, length 4.9466 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.3370 mm, 91.2495 mm): Track [SPI3_MOSI] on In2.Cu, length 1.5853 mm
+    @(162.3251 mm, 90.2376 mm): Track [SPI3_MOSI] on B.Cu, length 1.4310 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.5000 mm, 85.8000 mm): Pad 3 [SPI3_MOSI] of J6 on B.Cu
+    @(162.5000 mm, 86.8271 mm): Track [SPI3_MOSI] on B.Cu, length 0.2473 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(170.5000 mm, 122.2000 mm): Pad 3 [SPI3_MOSI] of J8 on B.Cu
+    @(171.7880 mm, 117.7050 mm): Track [SPI3_MOSI] on F.Cu, length 0.5812 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(180.8300 mm, 86.1124 mm): Track [SPI3_MOSI] on F.Cu, length 1.3036 mm
+    @(168.5000 mm, 85.8000 mm): Pad 3 [SPI3_MOSI] of J6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(186.5000 mm, 120.9640 mm): Track [SPI3_MOSI] on B.Cu, length 1.2707 mm
+    @(192.5000 mm, 122.2000 mm): Pad 3 [SPI3_MOSI] of J9 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.5000 mm, 85.8000 mm): Pad 3 [SPI3_MOSI] of J7 on B.Cu
+    @(181.7520 mm, 87.0340 mm): Track [SPI3_MOSI] on F.Cu, length 1.9600 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.9275 mm, 121.3811 mm): Track [SPI3_MISO] on In2.Cu, length 4.2947 mm
+    @(132.0000 mm, 122.3000 mm): Pad 4 [SPI3_MISO] of J19 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.5000 mm, 122.2000 mm): Track [SPI3_MISO] on In2.Cu, length 3.2180 mm
+    @(165.1280 mm, 120.5800 mm): Track [SPI3_MISO] on B.Cu, length 0.5330 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(169.5000 mm, 122.2000 mm): Pad 4 [SPI3_MISO] of J8 on B.Cu
+    @(171.8770 mm, 119.9580 mm): Track [SPI3_MISO] on B.Cu, length 1.0062 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(179.5440 mm, 83.7550 mm): Track [SPI3_MISO] on F.Cu, length 1.9443 mm
+    @(169.5000 mm, 85.8000 mm): Pad 4 [SPI3_MISO] of J6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.8960 mm, 83.7550 mm): Track [SPI3_MISO] on B.Cu, length 4.3520 mm
+    @(175.7616 mm, 101.2265 mm): Track [SPI3_MISO] on In2.Cu, length 12.0030 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.8320 mm, 123.9540 mm): Track [SPI3_MISO] on B.Cu, length 0.7014 mm
+    @(185.1400 mm, 119.5810 mm): Track [SPI3_MISO] on B.Cu, length 1.8328 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.4080 mm, 123.9540 mm): Track [SPI3_MISO] on B.Cu, length 2.5760 mm
+    @(191.5000 mm, 122.2000 mm): Pad 4 [SPI3_MISO] of J9 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(191.5000 mm, 85.8000 mm): Pad 4 [SPI3_MISO] of J7 on B.Cu
+    @(183.8960 mm, 83.7550 mm): Track [SPI3_MISO] on B.Cu, length 4.3520 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.5170 mm, 120.3630 mm): Track [LIDAR_CS3] on F.Cu, length 4.3303 mm
+    @(167.5000 mm, 122.2000 mm): Pad 6 [LIDAR_CS3] of J8 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0217 mm, 121.1415 mm): Track [SPI3_SCLK] on In2.Cu, length 0.5217 mm
+    @(131.0000 mm, 122.3000 mm): Pad 5 [SPI3_SCLK] of J19 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(162.0000 mm, 120.8000 mm): Track [SPI3_SCLK] on B.Cu, length 0.2828 mm
+    @(164.1300 mm, 120.1070 mm): Track [SPI3_SCLK] on B.Cu, length 0.9220 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(168.5000 mm, 122.2000 mm): Pad 5 [SPI3_SCLK] of J8 on B.Cu
+    @(167.2670 mm, 119.4390 mm): Track [SPI3_SCLK] on B.Cu, length 1.2488 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(175.4940 mm, 83.1824 mm): Track [SPI3_SCLK] on B.Cu, length 8.8940 mm
+    @(170.5000 mm, 85.8000 mm): Pad 5 [SPI3_SCLK] of J6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(185.6660 mm, 124.3560 mm): Track [SPI3_SCLK] on B.Cu, length 1.6490 mm
+    @(183.6160 mm, 118.8360 mm): Track [SPI3_SCLK] on B.Cu, length 1.2509 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.6610 mm, 124.3560 mm): Track [SPI3_SCLK] on B.Cu, length 2.9950 mm
+    @(190.5000 mm, 122.2000 mm): Pad 5 [SPI3_SCLK] of J9 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.5000 mm, 122.2000 mm): Pad 5 [SPI3_SCLK] of J9 on B.Cu
+    @(196.9790 mm, 119.0930 mm): Track [SPI3_SCLK] on B.Cu, length 3.0550 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(192.5000 mm, 85.8000 mm): Pad 5 [SPI3_SCLK] of J7 on B.Cu
+    @(175.4940 mm, 83.1824 mm): Track [SPI3_SCLK] on B.Cu, length 8.8940 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(196.6190 mm, 96.7963 mm): Track [SPI3_SCLK] on B.Cu, length 0.2121 mm
+    @(192.5000 mm, 85.8000 mm): Pad 5 [SPI3_SCLK] of J7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.8610 mm, 104.2730 mm): Track [SPI3_CS0] on F.Cu, length 0.5680 mm
+    @(130.0000 mm, 122.3000 mm): Pad 6 [SPI3_CS0] of J19 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.2883 mm, 120.7897 mm): Track [SPI3_CS1] on In2.Cu, length 0.5827 mm
+    @(129.0000 mm, 122.3000 mm): Pad 7 [SPI3_CS1] of J19 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.2883 mm, 120.7897 mm): Track [SPI3_CS1] on In2.Cu, length 0.5827 mm
+    @(143.8374 mm, 120.3777 mm): Track [SPI3_CS1] on In2.Cu, length 3.7621 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.4913 mm, 111.3674 mm): Track [OP_GPIO28] on F.Cu, length 2.6583 mm
+    @(142.0000 mm, 122.2000 mm): Pad 7 [OP_GPIO28] of J32 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.0000 mm, 122.2000 mm): Pad 3 [OP_GPIO29_UART1_TX] of J32 on B.Cu
+    @(161.0700 mm, 116.2500 mm): Pad 29 [OP_GPIO29_UART1_TX] of J4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.0000 mm, 122.2000 mm): Pad 4 [OP_GPIO31_UART1_RX] of J32 on B.Cu
+    @(158.5300 mm, 116.2500 mm): Pad 31 [OP_GPIO31_UART1_RX] of J4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.9104 mm, 90.2101 mm): Track [LIDAR_EN] on B.Cu, length 0.0774 mm
+    @(172.5000 mm, 85.8000 mm): Pad 7 [LIDAR_EN] of J6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.5874 mm, 97.7980 mm): Track [LIDAR_EN] on B.Cu, length 0.3009 mm
+    @(159.9104 mm, 90.2101 mm): Track [LIDAR_EN] on B.Cu, length 0.0774 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.8300 mm, 118.1230 mm): Track [LIDAR_EN] on B.Cu, length 0.5438 mm
+    @(166.5000 mm, 122.2000 mm): Pad 7 [LIDAR_EN] of J8 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(166.5000 mm, 122.2000 mm): Pad 7 [LIDAR_EN] of J8 on B.Cu
+    @(188.5000 mm, 122.2000 mm): Pad 7 [LIDAR_EN] of J9 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(194.5000 mm, 85.8000 mm): Pad 7 [LIDAR_EN] of J7 on B.Cu
+    @(172.5000 mm, 85.8000 mm): Pad 7 [LIDAR_EN] of J6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.2992 mm, 91.3098 mm): Track [OP_GPIO35_I2S_LRCLK] on In2.Cu, length 0.7856 mm
+    @(113.3102 mm, 92.3609 mm): Track [OP_GPIO35_I2S_LRCLK] on In2.Cu, length 1.4865 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.8547 mm, 91.8653 mm): Track [OP_GPIO35_I2S_LRCLK] on In2.Cu, length 0.4989 mm
+    @(136.9786 mm, 104.4903 mm): Track [OP_GPIO35_I2S_LRCLK] on In2.Cu, length 5.4668 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(153.0000 mm, 121.1750 mm): Pad 2 [LIDAR_CS4] of R17 on B.Cu
+    @(152.3210 mm, 121.9899 mm): Track [LIDAR_CS4] on B.Cu, length 3.0052 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.1730 mm, 127.3325 mm): Track [LIDAR_CS4] on B.Cu, length 5.3819 mm
+    @(152.3210 mm, 121.9899 mm): Track [LIDAR_CS4] on B.Cu, length 3.0052 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.1730 mm, 127.3325 mm): Track [LIDAR_CS4] on B.Cu, length 5.3819 mm
+    @(161.9324 mm, 126.5731 mm): Track [LIDAR_CS4] on In2.Cu, length 21.5676 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.9324 mm, 126.5731 mm): Track [LIDAR_CS4] on In2.Cu, length 21.5676 mm
+    @(189.5000 mm, 122.2000 mm): Pad 6 [LIDAR_CS4] of J9 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.0000 mm, 85.8000 mm): Pad 3 [FC_PWM5] of J10 on B.Cu
+    @(155.0000 mm, 85.3478 mm): Track [FC_PWM5] on In2.Cu, length 0.7797 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(131.5000 mm, 122.3000 mm): Pad 2 [FC_TX8] of J24 on F.Cu
+    @(133.8567 mm, 99.0290 mm): Track [FC_TX8] on B.Cu, length 1.4808 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(183.0000 mm, 85.8000 mm): Pad 3 [FC_PWM6] of J11 on B.Cu
+    @(173.7633 mm, 81.7034 mm): Track [FC_PWM6] on In2.Cu, length 3.8010 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.1975 mm, 121.1838 mm): Track [FC_RX8] on B.Cu, length 1.4970 mm
+    @(132.5000 mm, 122.3000 mm): Pad 3 [FC_RX8] of J24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.6945 mm, 121.1838 mm): Track [FC_RX8] on B.Cu, length 0.8637 mm
+    @(133.4507 mm, 114.0718 mm): Track [FC_RX8] on In2.Cu, length 0.2911 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.8654 mm, 100.2914 mm): Track [FC_BOOT] on B.Cu, length 0.5559 mm
+    @(134.5000 mm, 85.8000 mm): Pad 4 [FC_BOOT] of J27 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.0000 mm, 122.2000 mm): Pad 3 [FC_PWM7] of J12 on B.Cu
+    @(152.8861 mm, 123.2882 mm): Track [FC_PWM7] on In2.Cu, length 0.1611 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.4075 mm, 106.5578 mm): Track [FC_USB_DP] on F.Cu, length 2.9129 mm
+    @(134.4672 mm, 104.4981 mm): Track [FC_USB_DP] on B.Cu, length 0.2729 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.2478 mm, 86.3510 mm): Track [FC_USB_DP] on B.Cu, length 0.5681 mm
+    @(134.4672 mm, 104.4981 mm): Track [FC_USB_DP] on B.Cu, length 0.2729 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(174.4450 mm, 121.4720 mm): Track [FC_PWM8] on F.Cu, length 1.4890 mm
+    @(174.4450 mm, 121.6450 mm): Track [FC_PWM8] on B.Cu, length 0.1730 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0000 mm, 122.2000 mm): Pad 3 [FC_PWM8] of J13 on B.Cu
+    @(177.8200 mm, 120.4190 mm): Track [FC_PWM8] on B.Cu, length 0.1259 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5000 mm, 87.9688 mm): Track [FC_RX5] on B.Cu, length 2.0690 mm
+    @(133.7250 mm, 88.4502 mm): Track [FC_RX5] on F.Cu, length 1.0962 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(124.2242 mm, 122.1758 mm): Track [FC_USB_DM] on F.Cu, length 3.5376 mm
+    @(129.6836 mm, 120.2540 mm): Track [FC_USB_DM] on B.Cu, length 1.7796 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(132.8444 mm, 99.1904 mm): Track [FC_USB_DM] on B.Cu, length 0.5808 mm
+    @(133.1958 mm, 111.8308 mm): Track [FC_USB_DM] on B.Cu, length 0.4970 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.3290 mm, 85.9713 mm): Track [FC_USB_DM] on B.Cu, length 0.2395 mm
+    @(135.9257 mm, 98.9789 mm): Track [FC_USB_DM] on In2.Cu, length 2.4714 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(176.2790 mm, 122.0490 mm): Track [V_LIDAR] on F.Cu, length 0.6039 mm
+    @(172.5000 mm, 122.2000 mm): Pad 1 [V_LIDAR] of J8 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8330 mm, 85.2569 mm): Track [V_LIDAR] on F.Cu, length 4.8488 mm
+    @(166.5000 mm, 85.8000 mm): Pad 1 [V_LIDAR] of J6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.8330 mm, 85.2569 mm): Track [V_LIDAR] on F.Cu, length 4.8488 mm
+    @(181.8330 mm, 85.2569 mm): Track [V_LIDAR] on In2.Cu, length 2.1707 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.7710 mm, 123.3460 mm): Track [V_LIDAR] on B.Cu, length 1.7530 mm
+    @(194.5000 mm, 122.2000 mm): Pad 1 [V_LIDAR] of J9 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.5000 mm, 85.8000 mm): Pad 1 [V_LIDAR] of J7 on B.Cu
+    @(184.0037 mm, 85.2569 mm): Track [V_LIDAR] on In2.Cu, length 15.2563 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(194.5000 mm, 122.2000 mm): Pad 1 [V_LIDAR] of J9 on B.Cu
+    @(193.2632 mm, 108.5856 mm): Track [V_LIDAR] on B.Cu, length 8.8512 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.4000 mm, 112.5000 mm): Pad 1 [V_SERVO] of C15 on F.Cu
+    @(160.0000 mm, 122.2000 mm): Pad 2 [V_SERVO] of J12 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.7858 mm, 124.6553 mm): Track [V_SERVO] on B.Cu, length 1.2963 mm
+    @(160.0000 mm, 122.2000 mm): Pad 2 [V_SERVO] of J12 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.0000 mm, 85.8000 mm): Pad 2 [V_SERVO] of J10 on B.Cu
+    @(155.4000 mm, 88.0000 mm): Track [V_SERVO] on In2.Cu, length 1.1185 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.7858 mm, 124.6553 mm): Track [V_SERVO] on B.Cu, length 1.2963 mm
+    @(163.0908 mm, 127.1815 mm): Track [V_SERVO] on In2.Cu, length 0.0967 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.8428 mm, 88.7909 mm): Track [V_SERVO] on B.Cu, length 1.7928 mm
+    @(156.1909 mm, 88.7909 mm): Track [V_SERVO] on In2.Cu, length 7.6519 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.9998 mm, 120.3415 mm): Track [V_SERVO] on F.Cu, length 1.4465 mm
+    @(182.0000 mm, 122.2000 mm): Pad 2 [V_SERVO] of J13 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.0000 mm, 85.8000 mm): Pad 2 [V_SERVO] of J11 on B.Cu
+    @(177.4960 mm, 88.3151 mm): Track [V_SERVO] on B.Cu, length 0.9552 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.4988 mm, 127.2499 mm): Track [V_SERVO] on In2.Cu, length 0.1073 mm
+    @(184.5747 mm, 124.1216 mm): Track [V_SERVO] on B.Cu, length 0.2070 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.0073 mm, 123.6966 mm): Track [LTE_PWRKEY] on B.Cu, length 0.8488 mm
+    @(156.0073 mm, 123.6966 mm): Track [LTE_PWRKEY] on F.Cu, length 1.0710 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.5562 mm, 99.6177 mm): Track [LTE_PWRKEY] on F.Cu, length 5.0156 mm
+    @(169.0875 mm, 97.1020 mm): Track [LTE_PWRKEY] on F.Cu, length 3.2056 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.4000 mm, 92.0000 mm): Track [LTE_RESET] on B.Cu, length 0.2000 mm
+    @(157.0214 mm, 87.1908 mm): Track [LTE_RESET] on B.Cu, length 3.1569 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(157.0214 mm, 87.1908 mm): Track [LTE_RESET] on B.Cu, length 3.1569 mm
+    @(158.4300 mm, 86.5152 mm): Track [LTE_RESET] on In2.Cu, length 0.7330 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(157.0214 mm, 87.1908 mm): Track [LTE_RESET] on B.Cu, length 3.1569 mm
+    @(160.1702 mm, 97.6519 mm): Track [LTE_RESET] on B.Cu, length 3.2583 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(160.4138 mm, 120.9179 mm): Track [LTE_RTS] on In2.Cu, length 2.1878 mm
+    @(160.4138 mm, 120.9179 mm): Track [LTE_RTS] on F.Cu, length 0.1670 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.8500 mm, 124.8500 mm): Track [LTE_CTS] on B.Cu, length 0.0707 mm
+    @(184.0000 mm, 124.8500 mm): Track [LTE_CTS] on F.Cu, length 1.7678 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(190.4000 mm, 124.3000 mm): Track [LTE_CTS] on B.Cu, length 0.8500 mm
+    @(190.4000 mm, 123.4500 mm): Track [LTE_CTS] on F.Cu, length 1.0500 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.5500 mm, 116.3000 mm): Track [V_RADAR] on In2.Cu, length 13.0091 mm
+    @(143.6661 mm, 112.4350 mm): Track [V_RADAR] on F.Cu, length 1.9156 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.8983 mm, 115.2284 mm): Track [RADAR_1V8] on F.Cu, length 0.3117 mm
+    @(145.6750 mm, 118.5000 mm): Pad 1 [RADAR_1V8] of C4 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.2346 mm, 113.8921 mm): Track [RADAR_1V8] on In2.Cu, length 1.5781 mm
+    @(145.1187 mm, 115.0080 mm): Track [RADAR_1V8] on F.Cu, length 0.6100 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.1750 mm, 105.7500 mm): Pad 1 [VBAT_RAW] of R69 on F.Cu
+    @(138.5950 mm, 107.3000 mm): Pad 5 [VBAT_RAW] of Q11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.7750 mm, 109.7500 mm): Pad 1 [VBAT_RAW] of C42 on F.Cu
+    @(136.0000 mm, 112.5000 mm): Pad 5 [VBAT_RAW] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.7750 mm, 109.7500 mm): Pad 1 [VBAT_RAW] of C42 on F.Cu
+    @(138.5950 mm, 107.3000 mm): Pad 5 [VBAT_RAW] of Q11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.2750 mm, 97.5000 mm): Pad 2 [VBAT_RAW] of C40 on B.Cu
+    @(139.8000 mm, 99.2750 mm): Pad 5 [VBAT_RAW] of U18 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.2750 mm, 97.5000 mm): Pad 2 [VBAT_RAW] of C40 on B.Cu
+    @(141.0000 mm, 95.9250 mm): Pad 1 [VBAT_RAW] of R59 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.8000 mm, 99.2750 mm): Pad 5 [VBAT_RAW] of U18 on B.Cu
+    @(139.2750 mm, 103.0000 mm): Pad 1 [VBAT_RAW] of C41 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.5000 mm, 107.1100 mm): Pad 5 [VBAT_RAW] of Q11 on F.Cu
+    @(139.2750 mm, 103.0000 mm): Pad 1 [VBAT_RAW] of C41 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.6000 mm, 125.4000 mm): Pad 2 [VBAT_RAW] of J28 on F.Cu
+    @(144.6500 mm, 121.0000 mm): Pad 1 [VBAT_RAW] of R56 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.0000 mm, 95.9250 mm): Pad 1 [VBAT_RAW] of R59 on B.Cu
+    @(136.4200 mm, 85.6350 mm): Pad 3 [VBAT_RAW] of U19 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.0000 mm, 95.9250 mm): Pad 1 [VBAT_RAW] of R59 on B.Cu
+    @(159.6750 mm, 91.0000 mm): Pad 1 [VBAT_RAW] of R74 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.2500 mm, 110.0000 mm): Pad 1 [VBAT_RAW] of D6 on B.Cu
+    @(144.6500 mm, 121.0000 mm): Pad 1 [VBAT_RAW] of R56 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.4050 mm, 107.3000 mm): Pad 8 [VBAT_RAW] of Q11 on F.Cu
+    @(142.2500 mm, 110.0000 mm): Pad 1 [VBAT_RAW] of D6 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.6750 mm, 91.0000 mm): Pad 1 [VBAT_RAW] of R74 on F.Cu
+    @(163.7500 mm, 93.0000 mm): Pad 5 [VBAT_RAW] of U24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.7500 mm, 93.0000 mm): Pad 5 [VBAT_RAW] of U24 on F.Cu
+    @(164.5000 mm, 95.4750 mm): Pad 1 [VBAT_RAW] of C44 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.5000 mm, 95.4750 mm): Pad 1 [VBAT_RAW] of C44 on F.Cu
+    @(192.4200 mm, 105.6350 mm): Pad 3 [VBAT_RAW] of U22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0000 mm, 97.6000 mm): Pad 1 [VBAT_FUSED] of C6 on B.Cu
+    @(184.4125 mm, 98.0750 mm): Pad 18 [VBAT_FUSED] of U3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0000 mm, 97.6000 mm): Pad 1 [VBAT_FUSED] of C6 on B.Cu
+    @(137.5000 mm, 113.7500 mm): Pad 2 [VBAT_FUSED] of F1 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.1500 mm, 99.0500 mm): Pad 17 [VBAT_FUSED] of U3 on B.Cu
+    @(184.4125 mm, 98.0750 mm): Pad 18 [VBAT_FUSED] of U3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(189.5875 mm, 98.0750 mm): Pad 1 [VBAT_FUSED] of U3 on B.Cu
+    @(189.9000 mm, 95.0000 mm): Pad 1 [VBAT_FUSED] of C5 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(189.5875 mm, 98.0750 mm): Pad 1 [VBAT_FUSED] of U3 on B.Cu
+    @(184.4125 mm, 98.0750 mm): Pad 18 [VBAT_FUSED] of U3 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.0000 mm, 114.6500 mm): Pad 2 [CELL_MID] of D5 on B.Cu
+    @(137.0000 mm, 90.3500 mm): Pad 1 [CELL_MID] of R55 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.6000 mm, 82.6000 mm): Pad 2 [CELL_MID] of J17 on F.Cu
+    @(137.0000 mm, 90.3500 mm): Pad 1 [CELL_MID] of R55 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.6000 mm, 125.4000 mm): Pad 1 [CELL_MID] of J28 on F.Cu
+    @(155.4200 mm, 126.1350 mm): Pad 2 [CELL_MID] of U20 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.6000 mm, 125.4000 mm): Pad 1 [CELL_MID] of J28 on F.Cu
+    @(145.0000 mm, 114.6500 mm): Pad 2 [CELL_MID] of D5 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.4200 mm, 126.1350 mm): Pad 2 [CELL_MID] of U20 on B.Cu
+    @(184.9200 mm, 109.6350 mm): Pad 3 [CELL_MID] of U21 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(155.0625 mm, 107.0000 mm): Pad 3 [RADAR_EN] of Q4 on B.Cu
+    @(156.3500 mm, 114.8500 mm): Pad 9 [RADAR_EN] of U6 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(156.3500 mm, 114.8500 mm): Pad 9 [RADAR_EN] of U6 on F.Cu
+    @(161.6750 mm, 119.0000 mm): Pad 2 [RADAR_EN] of R34 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(130.9120 mm, 118.5353 mm): Track [PERIPH_5V] on In2.Cu, length 1.3642 mm
+    @(130.6500 mm, 119.5000 mm): Track [PERIPH_5V] on B.Cu, length 1.2267 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(146.8500 mm, 97.5500 mm): Track [PERIPH_5V] on B.Cu, length 0.2915 mm
+    @(144.7164 mm, 97.4525 mm): Track [PERIPH_5V] on In2.Cu, length 2.6599 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.4000 mm, 92.6000 mm): Track [SLEEP_GPIO] on B.Cu, length 1.6000 mm
+    @(144.4000 mm, 94.6000 mm): Pad 1 [SLEEP_GPIO] of J30 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(150.3652 mm, 99.1652 mm): Track [SLEEP_GPIO] on In2.Cu, length 1.7463 mm
+    @(149.8000 mm, 96.4000 mm): Track [SLEEP_GPIO] on B.Cu, length 0.2828 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.4884 mm, 102.2849 mm): Track [PERIPH_3V3] on In2.Cu, length 6.3413 mm
+    @(140.3984 mm, 86.6780 mm): Track [PERIPH_3V3] on In2.Cu, length 18.3081 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.0000 mm, 85.8000 mm): Track [PERIPH_3V3] on In2.Cu, length 1.0047 mm
+    @(143.0000 mm, 85.8000 mm): Pad 2 [PERIPH_3V3] of J31 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.8718 mm, 123.7102 mm): Track [PERIPH_3V3] on In2.Cu, length 0.9239 mm
+    @(145.2875 mm, 119.4239 mm): Track [PERIPH_3V3] on B.Cu, length 1.1137 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.8718 mm, 123.7102 mm): Track [PERIPH_3V3] on In2.Cu, length 0.9239 mm
+    @(134.0000 mm, 122.3000 mm): Pad 2 [PERIPH_3V3] of J19 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.5000 mm, 123.7102 mm): Track [PERIPH_3V3] on In2.Cu, length 0.6282 mm
+    @(147.0000 mm, 122.2000 mm): Pad 2 [PERIPH_3V3] of J32 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.3140 mm, 106.9546 mm): Track [PERIPH_3V3] on B.Cu, length 0.7149 mm
+    @(145.2875 mm, 116.9590 mm): Track [PERIPH_3V3] on B.Cu, length 2.4649 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.5950 mm, 94.2000 mm): Pad 8 [FC_SW_VBAT] of Q13 on F.Cu
+    @(102.3500 mm, 103.7500 mm): Pad 2 [FC_SW_VBAT] of J29 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.6000 mm, 94.6000 mm): Pad 2 [SLEEP_ACTIVE] of J30 on B.Cu
+    @(133.0625 mm, 102.2000 mm): Pad 1 [SLEEP_ACTIVE] of Q7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.0432 mm, 95.5818 mm): Track [SLEEP_ACTIVE] on B.Cu, length 4.4142 mm
+    @(142.6000 mm, 94.6000 mm): Pad 2 [SLEEP_ACTIVE] of J30 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(165.0500 mm, 90.5625 mm): Pad 1 [SLEEP_ACTIVE] of Q3 on B.Cu
+    @(153.9375 mm, 93.8969 mm): Track [SLEEP_ACTIVE] on B.Cu, length 4.9076 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(129.1287 mm, 83.5031 mm): Track [ASPD_SCL_FC] on F.Cu, length 1.1578 mm
+    @(124.8250 mm, 88.5000 mm): Pad 2 [ASPD_SCL_FC] of R8 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(172.8798 mm, 85.0244 mm): Track [ASPD_SCL_FC] on In2.Cu, length 2.6152 mm
+    @(129.1287 mm, 83.5031 mm): Track [ASPD_SCL_FC] on F.Cu, length 1.1578 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(195.2767 mm, 110.7780 mm): Track [OP_5V_SENSED] on F.Cu, length 0.5572 mm
+    @(196.6300 mm, 111.2100 mm): Pad 2 [OP_5V_SENSED] of J4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.3500 mm, 119.5000 mm): Track [GIMBAL_V] on In2.Cu, length 3.9598 mm
+    @(133.3500 mm, 119.5000 mm): Pad 2 [GIMBAL_V] of R54 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.5000 mm, 122.3000 mm): Pad 4 [GIMBAL_V] of J24 on F.Cu
+    @(133.3500 mm, 119.5000 mm): Pad 2 [GIMBAL_V] of R54 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.0000 mm, 85.8000 mm): Pad 3 [OP_UART0_TX] of J31 on B.Cu
+    @(146.6494 mm, 89.7885 mm): Track [OP_UART0_TX] on B.Cu, length 0.9365 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.1539 mm, 89.7885 mm): Track [OP_UART0_TX] on In2.Cu, length 0.5680 mm
+    @(146.6494 mm, 89.7885 mm): Track [OP_UART0_TX] on B.Cu, length 0.9365 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(189.0100 mm, 109.4083 mm): Track [OP_UART0_TX] on B.Cu, length 0.9202 mm
+    @(178.0201 mm, 108.1864 mm): Via [OP_UART0_TX] on F.Cu - B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(149.1091 mm, 89.7723 mm): Track [OP_UART0_RX] on In2.Cu, length 3.3600 mm
+    @(145.0000 mm, 85.8000 mm): Pad 4 [OP_UART0_RX] of J31 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.4917 mm, 109.5894 mm): Track [OP_UART0_RX] on In2.Cu, length 3.8948 mm
+    @(182.3105 mm, 109.4082 mm): Track [OP_UART0_RX] on B.Cu, length 0.2563 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(182.4917 mm, 109.5894 mm): Track [OP_UART0_RX] on In2.Cu, length 3.8948 mm
+    @(186.4700 mm, 109.5059 mm): Track [OP_UART0_RX] on B.Cu, length 0.1181 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.5000 mm, 119.2500 mm): Pad 1 [VBAT_PROTECTED] of F1 on B.Cu
+    @(137.0000 mm, 119.7500 mm): Pad 1 [VBAT_PROTECTED] of D7 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.5000 mm, 119.2500 mm): Pad 1 [VBAT_PROTECTED] of F1 on B.Cu
+    @(136.0000 mm, 113.0000 mm): Pad 6 [VBAT_PROTECTED] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.5000 mm, 119.2500 mm): Pad 1 [VBAT_PROTECTED] of F1 on B.Cu
+    @(181.6500 mm, 112.0000 mm): Pad 1 [VBAT_PROTECTED] of R65 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.6500 mm, 112.0000 mm): Pad 1 [VBAT_PROTECTED] of R65 on F.Cu
+    @(188.0000 mm, 110.3500 mm): Pad 1 [VBAT_PROTECTED] of R66 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.0000 mm, 110.3500 mm): Pad 1 [VBAT_PROTECTED] of R66 on F.Cu
+    @(191.6500 mm, 94.0000 mm): Pad 2 [VBAT_PROTECTED] of D3 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.6750 mm, 96.5000 mm): Pad 1 [BQ_TOP_ISOLATED] of R49 on F.Cu
+    @(192.4200 mm, 104.3650 mm): Pad 4 [BQ_TOP_ISOLATED] of U22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(184.9200 mm, 108.3650 mm): Pad 4 [BQ_MID_ISOLATED] of U21 on F.Cu
+    @(185.5000 mm, 99.3250 mm): Pad 1 [BQ_MID_ISOLATED] of R48 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.8000 mm, 101.2250 mm): Pad 8 [PACK_FET_SRC] of U18 on B.Cu
+    @(139.8650 mm, 99.7600 mm): Pad 2 [PACK_FET_SRC] of Q13 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.8650 mm, 101.7400 mm): Pad 3 [PACK_FET_SRC] of Q11 on F.Cu
+    @(139.8000 mm, 101.2250 mm): Pad 8 [PACK_FET_SRC] of U18 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.3500 mm, 101.7500 mm): Pad 2 [PACK_FET_SRC] of D1 on B.Cu
+    @(141.1350 mm, 101.7400 mm): Pad 2 [PACK_FET_SRC] of Q11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.6000 mm, 101.8250 mm): Pad 2 [PACK_G_Q11] of R61 on F.Cu
+    @(138.5950 mm, 101.9375 mm): Pad 4 [PACK_G_Q11] of Q11 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.4050 mm, 99.5625 mm): Pad 4 [PACK_G_Q13] of Q13 on F.Cu
+    @(142.4250 mm, 99.5000 mm): Pad 2 [PACK_G_Q13] of R63 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.9375 mm, 101.2500 mm): Pad 3 [PACK_EN] of Q7 on B.Cu
+    @(136.0000 mm, 103.9250 mm): Pad 2 [PACK_EN] of R57 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.0000 mm, 98.5750 mm): Pad 1 [PACK_EN] of R58 on B.Cu
+    @(134.9375 mm, 101.2500 mm): Pad 3 [PACK_EN] of Q7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.2000 mm, 101.2250 mm): Pad 1 [PACK_EN] of U18 on B.Cu
+    @(134.9375 mm, 101.2500 mm): Pad 3 [PACK_EN] of Q7 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.2000 mm, 99.2750 mm): Pad 4 [PACK_VCAP] of U18 on B.Cu
+    @(137.7250 mm, 97.5000 mm): Pad 1 [PACK_VCAP] of C40 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(139.8000 mm, 99.9250 mm): Pad 6 [PACK_GATE] of U18 on B.Cu
+    @(136.6000 mm, 100.1750 mm): Pad 1 [PACK_GATE] of R61 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.0750 mm, 99.5000 mm): Pad 1 [PACK_GATE] of R63 on B.Cu
+    @(139.8000 mm, 99.9250 mm): Pad 6 [PACK_GATE] of U18 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(144.6500 mm, 101.7500 mm): Pad 1 [PACK_GATE] of D1 on B.Cu
+    @(144.0750 mm, 99.5000 mm): Pad 1 [PACK_GATE] of R63 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(141.0000 mm, 97.5750 mm): Pad 2 [PACK_OV] of R59 on B.Cu
+    @(139.8000 mm, 100.5750 mm): Pad 7 [PACK_OV] of U18 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.6750 mm, 97.2500 mm): Pad 1 [PACK_OV] of R60 on B.Cu
+    @(141.0000 mm, 97.5750 mm): Pad 2 [PACK_OV] of R59 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.0000 mm, 87.6500 mm): Pad 2 [CELL1_POL_LED] of R55 on F.Cu
+    @(132.5800 mm, 84.3650 mm): Pad 1 [CELL1_POL_LED] of U19 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(137.0000 mm, 89.3500 mm): Pad 1 [CELL1_POL_LED] of D4 on B.Cu
+    @(137.0000 mm, 87.6500 mm): Pad 2 [CELL1_POL_LED] of R55 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.4200 mm, 84.3650 mm): Pad 4 [CELL_OK_CHAIN] of U19 on F.Cu
+    @(151.5800 mm, 126.1350 mm): Pad 3 [CELL_OK_CHAIN] of U20 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.0000 mm, 111.3500 mm): Pad 1 [CELL2_POL_LED] of D5 on B.Cu
+    @(147.3500 mm, 121.0000 mm): Pad 2 [CELL2_POL_LED] of R56 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(147.3500 mm, 121.0000 mm): Pad 2 [CELL2_POL_LED] of R56 on F.Cu
+    @(155.4200 mm, 124.8650 mm): Pad 1 [CELL2_POL_LED] of U20 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.1750 mm, 107.7500 mm): Pad 1 [PACK_VALID] of R67 on F.Cu
+    @(151.5800 mm, 124.8650 mm): Pad 4 [PACK_VALID] of U20 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.0000 mm, 105.5750 mm): Pad 1 [PACK_VALID] of R57 on B.Cu
+    @(135.1750 mm, 107.7500 mm): Pad 1 [PACK_VALID] of R67 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(159.6750 mm, 93.0000 mm): Pad 1 [PACK_VALID] of R72 on F.Cu
+    @(136.0000 mm, 105.5750 mm): Pad 1 [PACK_VALID] of R57 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(181.0800 mm, 108.3650 mm): Pad 1 [BQ_MID_RELAY_LED] of U21 on F.Cu
+    @(184.3500 mm, 112.0000 mm): Pad 2 [BQ_MID_RELAY_LED] of R65 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(188.0000 mm, 107.6500 mm): Pad 2 [BQ_TOP_RELAY_LED] of R66 on F.Cu
+    @(188.5800 mm, 104.3650 mm): Pad 1 [BQ_TOP_RELAY_LED] of U22 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.6750 mm, 92.8000 mm): Pad 1 [VBAT_SERVO_PROTECTED] of R33 on B.Cu
+    @(164.2500 mm, 93.0000 mm): Pad 6 [VBAT_SERVO_PROTECTED] of U24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.9000 mm, 95.5000 mm): Pad 1 [VBAT_SERVO_PROTECTED] of C12 on B.Cu
+    @(166.4125 mm, 95.0750 mm): Pad 18 [VBAT_SERVO_PROTECTED] of U4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.2500 mm, 93.0000 mm): Pad 6 [VBAT_SERVO_PROTECTED] of U24 on F.Cu
+    @(163.9000 mm, 95.5000 mm): Pad 1 [VBAT_SERVO_PROTECTED] of C12 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.5875 mm, 95.0750 mm): Pad 1 [VBAT_SERVO_PROTECTED] of U4 on B.Cu
+    @(171.9000 mm, 92.0000 mm): Pad 1 [VBAT_SERVO_PROTECTED] of C11 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(171.5875 mm, 95.0750 mm): Pad 1 [VBAT_SERVO_PROTECTED] of U4 on B.Cu
+    @(166.4125 mm, 95.0750 mm): Pad 18 [VBAT_SERVO_PROTECTED] of U4 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(135.8250 mm, 111.2500 mm): Pad 1 [AUX_EF_EN] of R68 on B.Cu
+    @(136.7000 mm, 111.8500 mm): Pad 1 [AUX_EF_EN] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.8250 mm, 107.7500 mm): Pad 2 [AUX_EF_EN] of R67 on F.Cu
+    @(135.8250 mm, 111.2500 mm): Pad 1 [AUX_EF_EN] of R68 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(133.8250 mm, 119.2500 mm): Pad 1 [AUX_EF_OV] of R70 on F.Cu
+    @(136.2250 mm, 111.8500 mm): Pad 2 [AUX_EF_OV] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(136.2250 mm, 111.8500 mm): Pad 2 [AUX_EF_OV] of U23 on F.Cu
+    @(136.8250 mm, 105.7500 mm): Pad 2 [AUX_EF_OV] of R69 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(134.5000 mm, 113.4250 mm): Pad 1 [AUX_EF_ILM] of R71 on B.Cu
+    @(136.2250 mm, 113.6500 mm): Pad 9 [AUX_EF_ILM] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(138.7250 mm, 109.7500 mm): Pad 1 [AUX_EF_DVDT] of C43 on F.Cu
+    @(135.1250 mm, 113.4750 mm): Pad 7 [AUX_EF_DVDT] of U23 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.3250 mm, 93.0000 mm): Pad 2 [SERVO_EF_EN] of R72 on F.Cu
+    @(163.1000 mm, 92.3000 mm): Pad 1 [SERVO_EF_EN] of U24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.3250 mm, 93.0000 mm): Pad 2 [SERVO_EF_EN] of R72 on F.Cu
+    @(159.0000 mm, 94.1750 mm): Pad 1 [SERVO_EF_EN] of R73 on B.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(161.3250 mm, 91.0000 mm): Pad 2 [SERVO_EF_OV] of R74 on F.Cu
+    @(163.1000 mm, 92.7750 mm): Pad 2 [SERVO_EF_OV] of U24 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(163.1750 mm, 90.0000 mm): Pad 1 [SERVO_EF_OV] of R75 on F.Cu
+    @(161.3250 mm, 91.0000 mm): Pad 2 [SERVO_EF_OV] of R74 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.9000 mm, 92.7750 mm): Pad 9 [SERVO_EF_ILM] of U24 on F.Cu
+    @(167.0000 mm, 93.8250 mm): Pad 1 [SERVO_EF_ILM] of R76 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(164.7250 mm, 93.8750 mm): Pad 7 [SERVO_EF_DVDT] of U24 on F.Cu
+    @(167.0000 mm, 97.2750 mm): Pad 1 [SERVO_EF_DVDT] of C45 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.0000 mm, 125.0000 mm): PTH pad 1 [CHASSIS_GND] of H2
+    @(142.0000 mm, 117.5000 mm): PTH pad 1 [CHASSIS_GND] of H6
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(140.6500 mm, 86.5000 mm): Pad 1 [CHASSIS_GND] of R77 on F.Cu
+    @(103.0000 mm, 83.0000 mm): PTH pad 1 [CHASSIS_GND] of H1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0000 mm, 90.5000 mm): PTH pad 1 [CHASSIS_GND] of H5
+    @(140.6500 mm, 86.5000 mm): Pad 1 [CHASSIS_GND] of R77 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0000 mm, 90.5000 mm): PTH pad 1 [CHASSIS_GND] of H5
+    @(142.0000 mm, 117.5000 mm): PTH pad 1 [CHASSIS_GND] of H6
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(142.0000 mm, 117.5000 mm): PTH pad 1 [CHASSIS_GND] of H6
+    @(210.0000 mm, 111.0000 mm): PTH pad 1 [CHASSIS_GND] of H7
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(210.0000 mm, 111.0000 mm): PTH pad 1 [CHASSIS_GND] of H7
+    @(210.0000 mm, 83.0000 mm): PTH pad 1 [CHASSIS_GND] of H3
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(210.0000 mm, 125.0000 mm): PTH pad 1 [CHASSIS_GND] of H4
+    @(210.0000 mm, 111.0000 mm): PTH pad 1 [CHASSIS_GND] of H7
+
+** Found 10 Footprint errors **
+[net_conflict]: Pad missing net given by schematic (unconnected-(U23-AUXOFF-Pad3)).
+    Local override; warning
+    @(135.7750 mm, 111.8500 mm): Pad 3 [<no net>] of U23 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U23-FLT-Pad4)).
+    Local override; warning
+    @(135.3000 mm, 111.8500 mm): Pad 4 [<no net>] of U23 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U23-FLT-Pad4)).
+    Local override; warning
+    @(135.1250 mm, 112.0250 mm): Pad 4 [<no net>] of U23 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U23-ITIMER-Pad10)).
+    Local override; warning
+    @(136.7000 mm, 113.6500 mm): Pad 10 [<no net>] of U23 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U23-ITIMER-Pad10)).
+    Local override; warning
+    @(136.8750 mm, 113.4750 mm): Pad 10 [<no net>] of U23 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U24-AUXOFF-Pad3)).
+    Local override; warning
+    @(163.1000 mm, 93.2250 mm): Pad 3 [<no net>] of U24 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U24-FLT-Pad4)).
+    Local override; warning
+    @(163.1000 mm, 93.7000 mm): Pad 4 [<no net>] of U24 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U24-FLT-Pad4)).
+    Local override; warning
+    @(163.2750 mm, 93.8750 mm): Pad 4 [<no net>] of U24 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U24-ITIMER-Pad10)).
+    Local override; warning
+    @(164.9000 mm, 92.3000 mm): Pad 10 [<no net>] of U24 on F.Cu
+[net_conflict]: Pad missing net given by schematic (unconnected-(U24-ITIMER-Pad10)).
+    Local override; warning
+    @(164.7250 mm, 92.1250 mm): Pad 10 [<no net>] of U24 on F.Cu
+
+** End of Report **

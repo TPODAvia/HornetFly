@@ -1,0 +1,122 @@
+(footprint "Standby_SOT23_6_Board2"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 2.4 180)
+		(layer "F.SilkS")
+		(uuid "e7d4d9c8-eb67-465d-a7b8-f0d32b449935")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Standby_SOT23_6_Board2"
+		(at 0 -2.4 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f78d3768-716f-4cbe-b7ae-1f9309f97215")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "d39b3a2e-56b5-4e49-8d9c-317bef17d847")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "62a22615-65ea-4ed0-bfee-ce61b332d0af")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd dnp)
+	(fp_rect
+		(start 2 1.6)
+		(end -2 -1.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "849c9e11-ee7c-483d-8a25-56cdc0b9d9b6")
+	)
+	(pad "1" smd roundrect
+		(at 1.15 0.95)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "35e034d8-3d06-438a-87b5-29410482c3e6")
+	)
+	(pad "2" smd roundrect
+		(at 1.15 0)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(zone_connect 2)
+		(uuid "303f680e-4685-4f93-8e20-09806aa386db")
+	)
+	(pad "3" smd roundrect
+		(at 1.15 -0.95)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "8b69c228-5cf8-4985-a1e4-f707b4a75da1")
+	)
+	(pad "4" smd roundrect
+		(at -1.15 -0.95)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "c0b05bc8-f557-4402-b221-73712a96b12e")
+	)
+	(pad "5" smd roundrect
+		(at -1.15 0)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "14c24eea-8f81-4782-9546-dccc3cb5746a")
+	)
+	(pad "6" smd roundrect
+		(at -1.15 0.95)
+		(size 1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "aa333bb6-8b7a-4518-a464-bbce748edff8")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/Standby_SOT23_6_REF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

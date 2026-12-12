@@ -1,0 +1,104 @@
+(footprint "Rev48_SMB_DO214AA_REVIEW_Board1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 2.85 180)
+		(layer "F.Fab")
+		(uuid "1bea40de-c119-4ffe-9798-d6b8b51abb0f")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Rev48_SMB_DO214AA_REVIEW_Board1"
+		(at 0 -2.85 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d1fa2300-98c4-4df3-9997-d691900fc33e")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "e5204bfd-8d57-4e1f-9830-2390dd45b94f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "79dd7234-6ff9-45f2-9a5b-17952a4a4c4e")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd dnp)
+	(fp_rect
+		(start 3.05 2.05)
+		(end -3.05 -2.05)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "07ea3e51-2fa2-4fbd-9d25-d2fb1c0a85e9")
+	)
+	(fp_rect
+		(start 2.15 1.8)
+		(end -2.15 -1.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "344cc108-07e1-4305-b4d4-c5137b951f1a")
+	)
+	(pad "1" smd roundrect
+		(at 2.25 0)
+		(size 1.5 2.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "d91699cb-96a5-4cf6-8054-af7044f014a7")
+	)
+	(pad "2" smd roundrect
+		(at -2.25 0)
+		(size 1.5 2.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "3a678f9c-8c88-4dfd-b5ef-51dfd107c90a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/Rev48_SMB_REF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

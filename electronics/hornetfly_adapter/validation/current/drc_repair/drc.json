@@ -1,0 +1,84 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-12T20:18:57+0300",
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "9.0.8",
+    "schematic_parity": [],
+    "source": "HornetFly_Adapter.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint F1",
+                    "pos": {
+                        "x": 137.5,
+                        "y": 116.5
+                    },
+                    "uuid": "8541ca6e-f362-41e7-9be9-3ae63c291c00"
+                },
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 117.5
+                    },
+                    "uuid": "c12cf9be-896c-4381-b240-3e0e2f060c72"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint D7",
+                    "pos": {
+                        "x": 137.0,
+                        "y": 117.5
+                    },
+                    "uuid": "ad9490b8-b31a-44a4-bc1d-84955e54e130"
+                },
+                {
+                    "description": "Footprint H6",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 117.5
+                    },
+                    "uuid": "c12cf9be-896c-4381-b240-3e0e2f060c72"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        },
+        {
+            "description": "Courtyards overlap",
+            "items": [
+                {
+                    "description": "Footprint U11",
+                    "pos": {
+                        "x": 205.35,
+                        "y": 96.0
+                    },
+                    "uuid": "f9aa71d3-1d9c-48da-9de8-5bb12f86f5eb"
+                },
+                {
+                    "description": "Footprint H7",
+                    "pos": {
+                        "x": 210.0,
+                        "y": 111.0
+                    },
+                    "uuid": "f9cd90b6-01a5-4b9f-9f42-92afe7cc97d9"
+                }
+            ],
+            "severity": "error",
+            "type": "courtyards_overlap"
+        }
+    ]
+}

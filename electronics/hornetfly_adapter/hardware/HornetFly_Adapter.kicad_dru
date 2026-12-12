@@ -1,0 +1,120 @@
+(version 1)
+
+(rule "L2 common ground and selected signal routes"
+  (condition "A.Type == 'Track' && A.Layer == 'In1.Cu' && A.NetName != 'CELL_OK_CHAIN' && A.NetName != 'LTE_RTS' && A.NetName != 'LTE_CTS' && A.NetName != 'LIDAR_CS4' && A.NetName != 'OP_GPIO29_UART1_TX' && A.NetName != 'ASPD_SCL_FC' && A.NetName != 'ASPD_SDA_FC' && A.NetName != 'AUX_EF_EN' && A.NetName != 'AUX_EF_OV' && A.NetName != 'CELL2_POL_LED' && A.NetName != 'FAN_TACH_OUT' && A.NetName != 'FC_LED_PWM11' && A.NetName != 'FC_PWM5' && A.NetName != 'FC_PWM6' && A.NetName != 'FC_PWM8' && A.NetName != 'FC_TX5' && A.NetName != 'LTE_RESET' && A.NetName != 'LTE_STATUS' && A.NetName != 'OP_I2C0_SDA' && A.NetName != 'OP_UART2_RX' && A.NetName != 'OP_UART2_TX' && A.NetName != 'PACK_OV' && A.NetName != 'SENSOR_FB' && A.NetName != 'SERVO_FB' && !((A.NetName == 'LTE_CTS' || A.NetName == 'LTE_STATUS') && A.enclosedByArea('LTE connector signal crossover'))")
+  (constraint disallow track))
+
+(rule "Battery Power outer review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Battery Power') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 1.30mm)))
+
+(rule "Battery Power inner review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Battery Power') && ((A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu'))")
+  (constraint track_width (min 2.60mm)))
+
+(rule "Main Power outer review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Main Power') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 0.75mm)))
+
+(rule "Main Power inner review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Main Power') && ((A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu'))")
+  (constraint track_width (min 1.50mm)))
+
+(rule "Servo Power outer review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Servo Power') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 0.35mm)))
+
+(rule "Servo Power inner review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Servo Power') && ((A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu'))")
+  (constraint track_width (min 0.70mm)))
+
+(rule "LTE Power outer review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('LTE Power') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 0.35mm)))
+
+(rule "LTE Power inner review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('LTE Power') && ((A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu'))")
+  (constraint track_width (min 0.70mm)))
+
+(rule "Orange Pi Power outer review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Orange Pi Power') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 0.40mm)))
+
+(rule "Orange Pi Power inner review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Orange Pi Power') && ((A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu'))")
+  (constraint track_width (min 0.75mm)))
+
+(rule "Sensor Power outer review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Sensor Power') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 0.25mm)))
+
+(rule "Sensor Power inner review width"
+  (condition "A.Type == 'Track' && A.hasNetclass('Sensor Power') && ((A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu'))")
+  (constraint track_width (min 0.25mm)))
+
+
+# Rev34 review only: no propulsion-current qualification yet.
+(rule "Propulsion copper review outer"
+  (condition "A.Type == 'Track' && A.hasNetclass('Propulsion Review') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 4.0mm)))
+(rule "Propulsion copper review inner"
+  (condition "A.Type == 'Track' && A.hasNetclass('Propulsion Review') && (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')")
+  (constraint track_width (min 8.0mm)))
+(rule "Switched 5V outer review"
+  (condition "A.Type == 'Track' && A.hasNetclass('Switched 5V') && (A.Layer == 'F.Cu' || A.Layer == 'B.Cu')")
+  (constraint track_width (min 0.75mm)))
+(rule "Switched 5V inner review"
+  (condition "A.Type == 'Track' && A.hasNetclass('Switched 5V') && (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')")
+  (constraint track_width (min 1.50mm)))
+(rule "Switched 3V3 review"
+  (condition "A.Type == 'Track' && A.hasNetclass('Switched 3V3')")
+  (constraint track_width (min 0.30mm)))
+
+(rule "Airspeed supply copper"
+  (condition "A.Type == 'Track' && A.hasNetclass('Airspeed Power')")
+  (constraint track_width (min 0.25mm)))
+
+(rule "Airspeed supply internal copper"
+  (condition "A.Type == 'Track' && A.hasNetclass('Airspeed Power') && (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')")
+  (constraint track_width (min 0.40mm)))
+
+# Rev52–Rev64: Keep all tracks outside the isolated mounting rings.
+(rule "H1 internal hardware clearance"
+  (condition "A.Type == 'Track' && (A.Layer == 'In1.Cu' || (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')) && A.intersectsArea('H1 inner hardware keepout')")
+  (constraint disallow track))
+(rule "H2 internal hardware clearance"
+  (condition "A.Type == 'Track' && (A.Layer == 'In1.Cu' || (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')) && A.intersectsArea('H2 inner hardware keepout')")
+  (constraint disallow track))
+(rule "H3 internal hardware clearance"
+  (condition "A.Type == 'Track' && (A.Layer == 'In1.Cu' || (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')) && A.intersectsArea('H3 inner hardware keepout')")
+  (constraint disallow track))
+(rule "H4 internal hardware clearance"
+  (condition "A.Type == 'Track' && (A.Layer == 'In1.Cu' || (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')) && A.intersectsArea('H4 inner hardware keepout')")
+  (constraint disallow track))
+(rule "H5 internal hardware clearance"
+  (condition "A.Type == 'Track' && (A.Layer == 'In1.Cu' || (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')) && A.intersectsArea('H5 inner hardware keepout')")
+  (constraint disallow track))
+(rule "H6 internal hardware clearance"
+  (condition "A.Type == 'Track' && (A.Layer == 'In1.Cu' || (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')) && A.intersectsArea('H6 inner hardware keepout')")
+  (constraint disallow track))
+
+(rule "H7 internal hardware clearance"
+  (condition "A.Type == 'Track' && (A.Layer == 'In1.Cu' || (A.Layer == 'In2.Cu' || A.Layer == 'In3.Cu' || A.Layer == 'In4.Cu')) && A.intersectsArea('H7 inner hardware keepout')")
+  (constraint disallow track))
+
+(rule "L2 signal minimum width"
+  (condition "A.Type == 'Track' && A.Layer == 'In1.Cu'")
+  (constraint track_width (min 0.20mm)))
+
+(rule "L5 ground with selected input stage connections"
+ (condition "A.Type == 'Track' && A.Layer == 'In4.Cu' && A.NetName != 'SLEEP_ACTIVE' && A.NetName != 'VBAT_RAW' && A.NetName != 'CELL_MID'")
+ (constraint disallow track))
+
+# Dedicated source-reference and clamp drop. The MOSFET power path stays on the front plane.
+(rule "Driver source reference U18 and D1"
+ (condition "A.Type == 'Track' && A.NetName == 'PACK_FET_SRC' && A.Layer == 'B.Cu' && A.memberOfGroup('Driver reference')")
+ (constraint track_width (min 0.25mm)))
+# Named low-current taps only. Excludes both eFuse inputs and the propulsion distribution.
+(rule "Cell sensing, polarity and driver bias taps"
+ (condition "A.Type == 'Track' && (A.NetName == 'VBAT_RAW' || A.NetName == 'CELL_MID') && A.memberOfGroup('Monitor taps')")
+ (constraint track_width (min 0.20mm)))

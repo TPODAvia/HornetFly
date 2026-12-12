@@ -1,0 +1,93 @@
+(footprint "Standby_R0603_Board1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 2.625 180)
+		(layer "F.SilkS")
+		(uuid "ce9590ba-e409-434d-b678-6974d793be66")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Standby_R0603_Board1"
+		(at 0 -1.625 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1807de32-49c0-49a5-b679-f7dcead8b0d0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "1806a82d-fb66-4574-9c8a-55e6c2a232a0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "eab40422-2871-407a-90b9-94b227057ea6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd dnp)
+	(fp_rect
+		(start 1.575 0.825)
+		(end -1.575 -0.825)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "b5643399-d142-484b-881f-e4cd6782f578")
+	)
+	(pad "1" smd roundrect
+		(at 0.825 0)
+		(size 0.8 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "124707ce-1280-441f-abde-d5d2b0a5fd13")
+	)
+	(pad "2" smd roundrect
+		(at -0.825 0)
+		(size 0.8 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "6202f65b-f344-488b-8ae3-8995a27fbc3b")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/kicad-9.0.7/R_0603_1608Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,1 @@
+Opens reduced {'FAN_TACH_OUT': 1, 'OP_UART2_TX': 1, 'OP_UART2_RX': 1, 'FC_TX5': 1, 'SERVO_FB': 1, 'ASPD_SCL_FC': 1, 'ASPD_SDA_FC': 1} increased {} DRC increase {} DRC decrease {} Warnings 58 58

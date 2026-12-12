@@ -1,0 +1,115 @@
+(footprint "Telemetry_Shunt_2512_Board1"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 2.55 180)
+		(layer "F.Fab")
+		(uuid "fbd109fb-f33b-499a-99ce-0cd40b2328ac")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Telemetry_Shunt_2512_Board1"
+		(at 0 -2.55 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f31ef7e9-24e9-4989-af72-4cc017582f17")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "dd9d2430-78a5-4e35-9bd3-abf460e36e80")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "B.Fab")
+		(hide yes)
+		(uuid "1e2794e2-1311-41a5-bee3-5e806af27606")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start 4 1.95)
+		(end -4 -1.95)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "2e4e9ae6-4f6f-4979-836b-27803a4b2185")
+	)
+	(fp_rect
+		(start 3.175 1.6)
+		(end -3.175 -1.6)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "c1a5b871-10a6-451b-a0f9-43cebcd34d79")
+	)
+	(fp_circle
+		(center 2.925 1.35)
+		(end 2.775 1.35)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "7a4abeb4-528b-4f9d-9526-1f355fb966ac")
+	)
+	(pad "1" smd roundrect
+		(at 2.75 0 270)
+		(size 2 3.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "af7877db-07e8-4e55-8d30-fed02e2d4438")
+	)
+	(pad "2" smd roundrect
+		(at -2.75 0 270)
+		(size 2 3.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "90069f5e-c4d3-4d0a-9284-dc2c5639368a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/Telemetry_Shunt_2512_REF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

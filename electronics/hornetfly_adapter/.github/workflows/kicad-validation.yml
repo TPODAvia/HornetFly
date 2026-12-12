@@ -1,0 +1,14 @@
+name: Native KiCad review (manual)
+on: workflow_dispatch
+jobs:
+  native-review:
+    # Configure a self-hosted runner with KiCad 9 and its standard libraries.
+    runs-on: [self-hosted, kicad9]
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash validation/scripts/run_native_checks.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-check-reports
+          path: validation/native-output/

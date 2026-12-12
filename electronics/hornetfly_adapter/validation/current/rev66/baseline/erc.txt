@@ -1,0 +1,30 @@
+ERC report (2026-12-12T13:11:00+0300, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+
+***** Sheet /Orange Pi and flight-controller interfaces/
+
+***** Sheet /Servo and buzzer interfaces/
+
+***** Sheet /LiDAR and LTE interfaces/
+
+***** Sheet /Regulated power distribution/
+
+***** Sheet /External expansion and service connectors/
+
+***** Sheet /Blower control and tachometer/
+
+***** Sheet /Integrated airspeed sensor/
+
+***** Sheet /XM125 radar and debug/
+
+***** Sheet /Deep Sleep and switched peripheral supplies/
+
+***** Sheet /Battery, current and temperature monitoring/
+
+***** Sheet /Battery input and propulsion protection/
+
+***** Sheet /Chassis and mounting hardware/
+
+ ** ERC messages: 0  Errors 0  Warnings 0

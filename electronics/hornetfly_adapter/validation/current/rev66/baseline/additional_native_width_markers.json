@@ -1,0 +1,332 @@
+[
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 0.4398 mm",
+        "pos": {
+          "x": 134.618,
+          "y": 113.727
+        },
+        "uuid": "a7274ce7-8f4b-4e6f-8a5a-68d6b5a36335"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 0.9991 mm",
+        "pos": {
+          "x": 133.912,
+          "y": 115.142
+        },
+        "uuid": "b4087fca-ccf5-41ac-8420-cff319c37742"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 0.6809 mm",
+        "pos": {
+          "x": 135.946,
+          "y": 112.358
+        },
+        "uuid": "b9cf913d-3531-43eb-9999-fcc4e26a5c81"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 4.1100 mm",
+        "pos": {
+          "x": 135.033,
+          "y": 108.081
+        },
+        "uuid": "c679ad47-4f17-4960-885e-63b31885294c"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 6.1360 mm",
+        "pos": {
+          "x": 150.852,
+          "y": 97.4525
+        },
+        "uuid": "caacd2b3-a123-4be4-b9fb-ed1f70223ec8"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 1.3120 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 0.0010 mm",
+        "pos": {
+          "x": 134.929,
+          "y": 113.416
+        },
+        "uuid": "d74b59cb-d7f0-49ae-98ae-bf8c95704449"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 0.7080 mm",
+        "pos": {
+          "x": 134.618,
+          "y": 114.435
+        },
+        "uuid": "d9d3f515-fd52-40cf-b952-2818a2ef2cbc"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 2.7130 mm",
+        "pos": {
+          "x": 138.25,
+          "y": 95.7451
+        },
+        "uuid": "da269e59-d797-443a-b36c-a20cee236e1a"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 1.5000 mm; actual 0.7500 mm)",
+    "items": [
+      {
+        "description": "Track [PERIPH_5V] on In2.Cu, length 1.3403 mm",
+        "pos": {
+          "x": 151.8,
+          "y": 98.4
+        },
+        "uuid": "e69eed40-fc46-4d6c-a304-fd5e1c3da716"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)",
+    "items": [
+      {
+        "description": "Track [SLEEP_ACTIVE] on B.Cu, length 0.0250 mm",
+        "pos": {
+          "x": 148.477,
+          "y": 101.548
+        },
+        "uuid": "21704dad-8f64-4ab0-a5da-69897769bbdd"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.2000 mm; actual 0.1500 mm)",
+    "items": [
+      {
+        "description": "Track [SLEEP_ACTIVE] on B.Cu, length 0.1117 mm",
+        "pos": {
+          "x": 148.477,
+          "y": 101.573
+        },
+        "uuid": "e43254a6-e6ee-47a2-9fe6-bb3988314a38"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)",
+    "items": [
+      {
+        "description": "Track [ASPD_3V3] on B.Cu, length 2.5050 mm",
+        "pos": {
+          "x": 207.084,
+          "y": 105.686
+        },
+        "uuid": "5fe31406-0e84-4d21-9198-4fe5c64c3468"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.2500 mm; actual 0.2130 mm)",
+    "items": [
+      {
+        "description": "Track [ASPD_3V3] on B.Cu, length 1.7990 mm",
+        "pos": {
+          "x": 207.434,
+          "y": 100.8
+        },
+        "uuid": "c9e4d772-705d-4457-8da5-dba013d5650d"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.4000 mm; actual 0.2800 mm)",
+    "items": [
+      {
+        "description": "Track [OP_5V_SENSED] on F.Cu, length 0.2500 mm",
+        "pos": {
+          "x": 199.2,
+          "y": 107.75
+        },
+        "uuid": "2654aeff-f163-44ef-a84f-054e12c5c944"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.4000 mm; actual 0.2800 mm)",
+    "items": [
+      {
+        "description": "Track [OP_5V_SENSED] on F.Cu, length 0.2500 mm",
+        "pos": {
+          "x": 199.2,
+          "y": 108.0
+        },
+        "uuid": "fe0baab9-a6f1-4420-af82-147731d7d5ae"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.3500 mm; actual 0.2840 mm)",
+    "items": [
+      {
+        "description": "Track [V_LTE_SENSED] on F.Cu, length 0.5000 mm",
+        "pos": {
+          "x": 182.0,
+          "y": 93.8
+        },
+        "uuid": "a8f48f4b-546c-4f40-8976-20560378acd2"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.7000 mm; actual 0.3500 mm)",
+    "items": [
+      {
+        "description": "Track [V_LTE_SENSED] on In2.Cu, length 2.4621 mm",
+        "pos": {
+          "x": 180.927,
+          "y": 101.249
+        },
+        "uuid": "7315e3ad-d31d-4325-bf9a-a1c980308146"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.7000 mm; actual 0.5250 mm)",
+    "items": [
+      {
+        "description": "Track [V_LTE_SENSED] on In2.Cu, length 0.5230 mm",
+        "pos": {
+          "x": 180.927,
+          "y": 101.772
+        },
+        "uuid": "bb39430c-73a0-4e85-a321-ce9f0b3c9e26"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.7500 mm; actual 0.2000 mm)",
+    "items": [
+      {
+        "description": "Track [GIMBAL_V] on F.Cu, length 0.9160 mm",
+        "pos": {
+          "x": 133.5,
+          "y": 121.384
+        },
+        "uuid": "31815b59-181a-4ed5-b4de-20cab0d6c4d4"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.7500 mm; actual 0.2000 mm)",
+    "items": [
+      {
+        "description": "Track [GIMBAL_V] on F.Cu, length 0.9256 mm",
+        "pos": {
+          "x": 132.846,
+          "y": 120.729
+        },
+        "uuid": "37b25ab1-b29c-47bf-9b66-43e003aa3c18"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.7500 mm; actual 0.2000 mm)",
+    "items": [
+      {
+        "description": "Track [GIMBAL_V] on B.Cu, length 1.2020 mm",
+        "pos": {
+          "x": 133.35,
+          "y": 119.5
+        },
+        "uuid": "4e95c6c0-a4d5-4078-be97-600f55455229"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  },
+  {
+    "description": "Track width (board setup constraints min width 0.7500 mm; actual 0.2000 mm)",
+    "items": [
+      {
+        "description": "Track [GIMBAL_V] on B.Cu, length 0.4770 mm",
+        "pos": {
+          "x": 133.35,
+          "y": 120.702
+        },
+        "uuid": "72ea7738-51a6-45a3-b2b5-61009145ca7e"
+      }
+    ],
+    "severity": "error",
+    "type": "track_width"
+  }
+]

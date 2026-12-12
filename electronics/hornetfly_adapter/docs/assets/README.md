@@ -1,0 +1,3 @@
+# Visual asset provenance
+
+The five product views are rendered from the supplied Rev62 STEP using CadQuery/OpenCascade tessellation and VTK. The CAD geometry is unchanged; housing display colors and camera/background are presentation choices. DNP and reference models remain included, and the exploded view uses illustrative offsets. No photographic prototype, CFD or measured thermal result is represented. The SVG architecture and airflow diagrams are conceptual; mounting dimensions are nominal native-PCB coordinates. The [social preview](renders/social_preview.png) is a presentation card using the hero render. See [render script](render_cad.py).

@@ -1,0 +1,1641 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(uuid "a314f2d2-a52d-51bf-a811-f8d695770434")
+	(paper "A3")
+	(title_block
+		(title "HornetFly Rev50 — Servo and buzzer interfaces")
+		(rev "50")
+		(date "2026-12-09")
+		(company "HornetFly | Engineering prototype")
+	)
+	(lib_symbols
+		(symbol "HF_Compact:Conn_J10_3"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 6.54 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Value" "Servo 1"
+				(at 0 4.74 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "External rated servo rail; validate stall current and PWM logic. Adapter-side solder pad order, not servo plug pinout."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_J10_3_0_1"
+				(rectangle
+					(start -3.81 5.08)
+					(end 2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 3.1115)
+					(end -2.286 1.9685)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 0.5715)
+					(end -2.286 -0.5715)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 -1.9685)
+					(end -2.286 -3.1115)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_J10_3_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name "P1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "P2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name "P3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Conn_J11_3"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 6.54 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Value" "Servo 2"
+				(at 0 4.74 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "External rated servo rail; validate stall current and PWM logic. Adapter-side solder pad order, not servo plug pinout."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_J11_3_0_1"
+				(rectangle
+					(start -3.81 5.08)
+					(end 2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 3.1115)
+					(end -2.286 1.9685)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 0.5715)
+					(end -2.286 -0.5715)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 -1.9685)
+					(end -2.286 -3.1115)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_J11_3_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name "P1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "P2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name "P3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Conn_J12_3"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 6.54 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Value" "Servo 3"
+				(at 0 4.74 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "External rated servo rail; validate stall current and PWM logic. Adapter-side solder pad order, not servo plug pinout."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_J12_3_0_1"
+				(rectangle
+					(start -3.81 5.08)
+					(end 2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 3.1115)
+					(end -2.286 1.9685)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 0.5715)
+					(end -2.286 -0.5715)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 -1.9685)
+					(end -2.286 -3.1115)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_J12_3_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name "P1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "P2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name "P3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Conn_J13_3"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 6.54 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Value" "Servo 4"
+				(at 0 4.74 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "External rated servo rail; validate stall current and PWM logic. Adapter-side solder pad order, not servo plug pinout."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_J13_3_0_1"
+				(rectangle
+					(start -3.81 5.08)
+					(end 2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 3.1115)
+					(end -2.286 1.9685)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 0.5715)
+					(end -2.286 -0.5715)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 -1.9685)
+					(end -2.286 -3.1115)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_J13_3_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name "P1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "P2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name "P3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "HF_Compact:Conn_J16_3"
+			(pin_names
+				(offset 0.508)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 6.54 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Value" "Finder 2"
+				(at 0 4.74 0)
+				(effects
+					(font
+						(size 1.1 1.1)
+					)
+				)
+			)
+			(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Verify buzzer polarity and voltage, charge current, harness pinout."
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1 1)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_J16_3_0_1"
+				(rectangle
+					(start -3.81 5.08)
+					(end 2.54 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 3.1115)
+					(end -2.286 1.9685)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 0.5715)
+					(end -2.286 -0.5715)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -3.683 -1.9685)
+					(end -2.286 -3.1115)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Conn_J16_3_1_1"
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 3.81)
+					(name "P1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "P2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 -2.54 0)
+					(length 3.81)
+					(name "P3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.9 0.9)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "power:GND"
+		(power)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(text "SERVO AND BUZZER INTERFACES"
+		(at 15.24 12.7 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "156bf48d-93c3-4e72-95ca-e4047e651700")
+	)
+	(text "REV 50  |  Same electrical design as Rev49  |  DNP and qualification status unchanged"
+		(at 15.24 20.32 0)
+		(effects
+			(font
+				(size 1.25 1.25)
+			)
+			(justify left)
+		)
+		(uuid "4092211a-655f-40da-8619-63bcab3279a7")
+	)
+	(text "01  /  Servo interfaces"
+		(at 19.05 34.29 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f3c3da52-3efc-480b-bebb-461bf58c6c44")
+	)
+	(polyline
+		(pts
+			(xy 15.24 30.48)
+			(xy 401.32 30.48)
+			(xy 401.32 149.86)
+			(xy 15.24 149.86)
+			(xy 15.24 30.48)
+		)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(uuid "86f3736d-5ed5-421a-9d10-7063c306db72")
+	)
+	(symbol
+		(lib_id "HF_Compact:Conn_J10_3")
+		(at 97.79 66.04 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "13f747ca-4cf9-570a-9880-44d0f300793e")
+		(property "Reference" "J10"
+			(at 97.79 57.15 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "Servo 1"
+			(at 97.79 59.563 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+			(at 97.79 66.04 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f05aee3c-866b-5948-b3cd-8a17c52d69ee")
+		)
+		(pin "2"
+			(uuid "88ac823d-c10c-5563-b156-ef2d29ce70ae")
+		)
+		(pin "3"
+			(uuid "a631deb7-3e5d-5e98-a6f6-3b38d777202e")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/b50edab2-3736-5230-9d0c-62d306c40ee9"
+					(reference "J10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Conn_J11_3")
+		(at 191.77 66.04 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4008dfe1-4dd6-5a68-a514-8c73775b78fc")
+		(property "Reference" "J11"
+			(at 191.77 57.15 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "Servo 2"
+			(at 191.77 59.563 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+			(at 191.77 66.04 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c1b2926a-733a-5456-b47b-b4456bb99bb4")
+		)
+		(pin "2"
+			(uuid "47a40d6c-adae-56e1-a316-3b8b1b24b159")
+		)
+		(pin "3"
+			(uuid "d1f6bd09-5573-538b-979e-d8ab9dbbd314")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/b50edab2-3736-5230-9d0c-62d306c40ee9"
+					(reference "J11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Conn_J12_3")
+		(at 285.75 66.04 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bcf0c4b7-c736-521a-ad39-7f88b80b4813")
+		(property "Reference" "J12"
+			(at 285.75 57.15 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "Servo 3"
+			(at 285.75 59.563 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+			(at 285.75 66.04 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "ded1084c-fd4d-5d22-afb0-3ba83b1a909c")
+		)
+		(pin "2"
+			(uuid "2be13d61-9b4e-57de-9f1b-e38f2aa52453")
+		)
+		(pin "3"
+			(uuid "8372a845-9aa4-5fa9-be3a-4b043af9d028")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/b50edab2-3736-5230-9d0c-62d306c40ee9"
+					(reference "J12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "HF_Compact:Conn_J13_3")
+		(at 379.73 66.04 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "269ee3e8-eb4b-5acf-ae5f-fd84dcd4f3fc")
+		(property "Reference" "J13"
+			(at 379.73 57.15 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "Servo 4"
+			(at 379.73 59.563 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+			(at 379.73 66.04 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "bd78bbf4-0f24-585e-ad45-70cc9dda79d2")
+		)
+		(pin "2"
+			(uuid "d5531617-5e3e-5191-8e68-942338600d2b")
+		)
+		(pin "3"
+			(uuid "f2e2d317-b5bd-5417-acca-31189fd05f91")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/b50edab2-3736-5230-9d0c-62d306c40ee9"
+					(reference "J13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 90.17 63.5)
+			(xy 86.36 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9da8eab0-1964-4612-bc3c-f9333ce34873")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 86.36 63.5 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "0f8d6fd3-c146-490d-9a6b-261a0c285615")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 86.36 63.5 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 90.17 66.04)
+			(xy 86.36 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecfe9d5b-d8f3-4ff7-a56e-bd4d4bdcf0b3")
+	)
+	(hierarchical_label "V_SERVO"
+		(shape passive)
+		(at 86.36 66.04 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "e1fae5b4-3f99-481e-ab14-4df730ce9a2b")
+	)
+	(wire
+		(pts
+			(xy 90.17 68.58)
+			(xy 86.36 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d40b067-c5bc-4c10-b376-2fa19caecec5")
+	)
+	(hierarchical_label "FC_PWM5"
+		(shape passive)
+		(at 86.36 68.58 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "7ea6dbe1-57d2-4c69-942e-e157d9a2434a")
+	)
+	(wire
+		(pts
+			(xy 184.15 63.5)
+			(xy 180.34 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9a4251e6-558a-4288-8e21-83bb9099b7cb")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 180.34 63.5 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "7aaa44af-dd20-451d-b9f6-d30eeb8b1c9c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 63.5 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 184.15 66.04)
+			(xy 180.34 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3cd33018-1470-4068-9dd1-8b3adb27f9fc")
+	)
+	(global_label "V_SERVO"
+		(shape passive)
+		(at 180.34 66.04 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "a215c766-505d-4d93-ab7b-b3105e892f77")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 180.34 66.04 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 184.15 68.58)
+			(xy 180.34 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f40789-be4d-49c9-beec-04b35cbcc385")
+	)
+	(hierarchical_label "FC_PWM6"
+		(shape passive)
+		(at 180.34 68.58 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "6f113f9f-216e-41ff-8ab0-51968ba4e402")
+	)
+	(wire
+		(pts
+			(xy 278.13 63.5)
+			(xy 274.32 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7c53bd1b-f98e-4db5-936d-cc8cc89c6185")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 274.32 63.5 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "3ee8ee06-92a7-4bdd-8454-157c6837536f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 63.5 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 278.13 66.04)
+			(xy 274.32 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1d415b70-5be4-4061-ad69-38c2bcdadddc")
+	)
+	(global_label "V_SERVO"
+		(shape passive)
+		(at 274.32 66.04 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "73976fe1-fc14-4a53-820e-c3f2e2ea5c68")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 274.32 66.04 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 278.13 68.58)
+			(xy 274.32 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63901df0-85e9-4ca4-836f-6a5cd02f8b41")
+	)
+	(hierarchical_label "FC_PWM7"
+		(shape passive)
+		(at 274.32 68.58 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "e545b8e9-a140-4397-817d-5bedeee46953")
+	)
+	(wire
+		(pts
+			(xy 372.11 63.5)
+			(xy 368.3 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "021965e4-b633-4949-957c-bde7d6511ab8")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 368.3 63.5 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "0afed442-a4e4-4130-b538-2a74bf8d497b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 63.5 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 372.11 66.04)
+			(xy 368.3 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "368b8fee-a036-4dbb-80a5-cdd2403da59d")
+	)
+	(global_label "V_SERVO"
+		(shape passive)
+		(at 368.3 66.04 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "eadb3d38-859f-4fc3-a8eb-fc7821781b87")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 368.3 66.04 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 372.11 68.58)
+			(xy 368.3 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa887158-3877-4388-9593-417027f6ff16")
+	)
+	(hierarchical_label "FC_PWM8"
+		(shape passive)
+		(at 368.3 68.58 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "e506fe4d-aa68-4d11-8f02-97efb919fedb")
+	)
+	(text "02  /  Finder / buzzer interface"
+		(at 19.05 163.83 0)
+		(effects
+			(font
+				(size 1.9 1.9)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "b688bc23-a79a-43af-a3b2-856c4de578ce")
+	)
+	(polyline
+		(pts
+			(xy 15.24 160.02)
+			(xy 401.32 160.02)
+			(xy 401.32 240.03)
+			(xy 15.24 240.03)
+			(xy 15.24 160.02)
+		)
+		(stroke
+			(width 0.18)
+			(type default)
+		)
+		(uuid "41c5ff08-6cee-42b8-b750-2117b86c0fb4")
+	)
+	(symbol
+		(lib_id "HF_Compact:Conn_J16_3")
+		(at 142.24 193.04 0)
+		(unit 1)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "96dedc07-aeb4-52e9-b4d4-5aee273e9bf1")
+		(property "Reference" "J16"
+			(at 142.24 184.15 0)
+			(effects
+				(font
+					(size 1.15 1.15)
+					(bold yes)
+				)
+			)
+		)
+		(property "Value" "Finder 2"
+			(at 142.24 186.563 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
+			(at 142.24 193.04 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "c06e0c9e-1702-5c08-a598-9e51a21ceea7")
+		)
+		(pin "2"
+			(uuid "d697c313-dc50-5af3-afd6-244569bef046")
+		)
+		(pin "3"
+			(uuid "9a7ca07d-b34c-5575-9a02-f0dde63ef22e")
+		)
+		(instances
+			(project "HornetFly_Adapter"
+				(path "/e35f5766-739e-5d43-b234-238578f94604/b50edab2-3736-5230-9d0c-62d306c40ee9"
+					(reference "J16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 190.5)
+			(xy 130.81 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b870700-26d7-4101-a225-2dfcb7245594")
+	)
+	(global_label "FC_5V"
+		(shape passive)
+		(at 130.81 190.5 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "d1588932-5186-4a95-a91f-68211f80f4ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 190.5 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 193.04)
+			(xy 130.81 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7af8214-740d-4511-bde4-5ce2340963ae")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 130.81 193.04 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "a048d428-a158-497c-b19f-e6887855ed4a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 193.04 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 134.62 195.58)
+			(xy 130.81 195.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "586a7e4f-18eb-4ae0-b928-ac82a3465a5c")
+	)
+	(global_label "FC_BEEP_N"
+		(shape passive)
+		(at 130.81 195.58 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "29f34d32-6b26-4aa6-b0c2-46178abd2877")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.81 195.58 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+				(hide yes)
+			)
+		)
+	)
+)

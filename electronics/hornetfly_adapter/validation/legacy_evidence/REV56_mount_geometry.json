@@ -1,0 +1,662 @@
+{
+  "baseline": "Rev55",
+  "revision": 56,
+  "mounts": [
+    {
+      "reference": "H1",
+      "center": [
+        103.0,
+        83.0
+      ],
+      "drill_mm": 3.2,
+      "copper_land_mm": 5.0,
+      "reserve_mm": 6,
+      "nearest_other_pad": "J22:MP",
+      "land_to_pad_mm": 1.6256,
+      "reserve_to_pad_mm": 1.1256
+    },
+    {
+      "reference": "H2",
+      "center": [
+        103.0,
+        125.0
+      ],
+      "drill_mm": 3.2,
+      "copper_land_mm": 5.0,
+      "reserve_mm": 6,
+      "nearest_other_pad": "J16:MP",
+      "land_to_pad_mm": 2.123,
+      "reserve_to_pad_mm": 1.623
+    },
+    {
+      "reference": "H3",
+      "center": [
+        210.0,
+        83.0
+      ],
+      "drill_mm": 3.2,
+      "copper_land_mm": 5.0,
+      "reserve_mm": 6,
+      "nearest_other_pad": "R43:1",
+      "land_to_pad_mm": 4.6599,
+      "reserve_to_pad_mm": 4.1599
+    },
+    {
+      "reference": "H4",
+      "center": [
+        210.0,
+        125.0
+      ],
+      "drill_mm": 3.2,
+      "copper_land_mm": 5.0,
+      "reserve_mm": 6,
+      "nearest_other_pad": "D2:2",
+      "land_to_pad_mm": 5.2331,
+      "reserve_to_pad_mm": 4.7331
+    },
+    {
+      "reference": "H5",
+      "center": [
+        142.0,
+        90.5
+      ],
+      "drill_mm": 3.2,
+      "copper_land_mm": 5.0,
+      "reserve_mm": 6,
+      "nearest_other_pad": "R77:1",
+      "land_to_pad_mm": 0.678,
+      "reserve_to_pad_mm": 0.178
+    },
+    {
+      "reference": "H6",
+      "center": [
+        142.0,
+        117.5
+      ],
+      "drill_mm": 3.2,
+      "copper_land_mm": 5.0,
+      "reserve_mm": 6,
+      "nearest_other_pad": "F1:1",
+      "land_to_pad_mm": 0.5806,
+      "reserve_to_pad_mm": 0.0806
+    }
+  ],
+  "all_mount_centers_preserved": true,
+  "J30_old_xy": [
+    143.5,
+    94
+  ],
+  "J30_new_xy": [
+    143.5,
+    94.6
+  ],
+  "removed_copper": [
+    {
+      "kind": "segment",
+      "net": "OP_3V3",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          142.9993,
+          120.4858
+        ],
+        [
+          140.9358,
+          120.4858
+        ]
+      ],
+      "width_or_size": 0.25,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "9b6f45f2-69e9-494f-bbe6-6ae58855e692"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          140.2,
+          88.2
+        ],
+        [
+          140.0,
+          88.2
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "224f5c5e-a7d0-47b1-8abf-aa8142226335"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          139.2,
+          89.8
+        ],
+        [
+          139.0,
+          90.0
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "322a9563-7f43-4539-8e71-be069d299bd2"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          139.0,
+          91.0
+        ],
+        [
+          139.2,
+          91.2
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "407b247b-4963-41b0-a44f-87a310401e3e"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          155.6,
+          100.0477
+        ],
+        [
+          143.1622,
+          87.6099
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "416038de-57a5-4a61-9c17-08b144246d73"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          141.0,
+          87.6
+        ],
+        [
+          140.8,
+          87.8
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "7aa286fd-8fdc-4c7b-8827-8f72cfc0a52a"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          143.1622,
+          87.6099
+        ],
+        [
+          140.9901,
+          87.6099
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "7f0d44f1-1a8a-430e-ba62-5b5eced8d491"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          140.8,
+          87.8
+        ],
+        [
+          140.6,
+          87.8
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "8e4dc2dd-fccb-48b7-b738-64f5b2446619"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          140.0,
+          88.2
+        ],
+        [
+          139.2,
+          89.0
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "d4fe15fa-786c-4abd-98fc-66a9383550bf"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          139.2,
+          89.0
+        ],
+        [
+          139.2,
+          89.8
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "f2eada33-46da-4f8c-baf9-5f82e7a3a05e"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          140.6,
+          87.8
+        ],
+        [
+          140.2,
+          88.2
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "f87a061d-a02d-4cab-8918-c72c1044104b"
+    },
+    {
+      "kind": "segment",
+      "net": "OP_GPIO12_I2S_BCLK",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          139.0,
+          90.0
+        ],
+        [
+          139.0,
+          91.0
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "ff1bd8cb-16ad-40e7-b3b7-d618a44acf13"
+    },
+    {
+      "kind": "segment",
+      "net": "SPI3_SCLK",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          144.818,
+          118.698
+        ],
+        [
+          144.8,
+          118.8
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "4276a134-56eb-4ba2-bb33-5778536adee2"
+    },
+    {
+      "kind": "segment",
+      "net": "SPI3_SCLK",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          141.5,
+          120.919
+        ],
+        [
+          142.051,
+          120.368
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "45fbc377-ba89-4e04-8078-761ec4efad97"
+    },
+    {
+      "kind": "segment",
+      "net": "SPI3_SCLK",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          143.148,
+          120.368
+        ],
+        [
+          144.818,
+          118.698
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "7029cf71-37f5-49ae-b376-0acd2dd2a0c2"
+    },
+    {
+      "kind": "segment",
+      "net": "SPI3_SCLK",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          142.051,
+          120.368
+        ],
+        [
+          143.148,
+          120.368
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "c8f70b2f-3692-4bec-93cb-4f4006977e7d"
+    },
+    {
+      "kind": "segment",
+      "net": "SPI3_SCLK",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          144.8,
+          118.8
+        ],
+        [
+          144.8,
+          119.0
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "f773bdec-8278-47d0-87a5-5791470a1626"
+    },
+    {
+      "kind": "segment",
+      "net": "SPI3_CS1",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          140.7003,
+          120.3777
+        ],
+        [
+          143.8374,
+          120.3777
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "90aea4b0-df1f-446f-8b66-e79e76f05165"
+    },
+    {
+      "kind": "segment",
+      "net": "V_RADAR",
+      "layer": "In2.Cu",
+      "coords": [
+        [
+          143.6888,
+          114.793
+        ],
+        [
+          145.1958,
+          116.3
+        ]
+      ],
+      "width_or_size": 0.25,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "77f0161b-f5b2-405b-a1e9-7c6fd18eea1f"
+    },
+    {
+      "kind": "segment",
+      "net": "RADAR_1V8",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          145.675,
+          118.5
+        ],
+        [
+          144.9483,
+          118.5
+        ]
+      ],
+      "width_or_size": 0.25,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "c283c348-737d-4ee4-9d1f-691dffd76b2b"
+    },
+    {
+      "kind": "segment",
+      "net": "RADAR_1V8",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          144.8983,
+          118.45
+        ],
+        [
+          144.8983,
+          115.2284
+        ]
+      ],
+      "width_or_size": 0.25,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "dad4dedb-a860-419e-b741-b9f55a0b8105"
+    },
+    {
+      "kind": "segment",
+      "net": "RADAR_1V8",
+      "layer": "F.Cu",
+      "coords": [
+        [
+          144.9483,
+          118.5
+        ],
+        [
+          144.8983,
+          118.45
+        ]
+      ],
+      "width_or_size": 0.25,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "dbdb3c02-9798-40f7-985a-f98d2f35f407"
+    },
+    {
+      "kind": "segment",
+      "net": "SLEEP_GPIO",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          143.9979,
+          94.4021
+        ],
+        [
+          144.4,
+          94.0
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "former J30 pad 1",
+        "new J30 pad 1 clearance"
+      ],
+      "uuid": "551c79cd-4894-4871-9894-fd6b4fc79115"
+    },
+    {
+      "kind": "segment",
+      "net": "SLEEP_GPIO",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          145.8,
+          92.6
+        ],
+        [
+          144.4,
+          94.0
+        ]
+      ],
+      "width_or_size": 0.2,
+      "reason": [
+        "former J30 pad 1",
+        "new J30 pad 1 clearance"
+      ],
+      "uuid": "bbeaa892-3e14-4075-a067-8c3699c8ff51"
+    },
+    {
+      "kind": "segment",
+      "net": "PERIPH_3V3",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          144.8983,
+          115.8367
+        ],
+        [
+          144.8983,
+          116.5698
+        ]
+      ],
+      "width_or_size": 0.3,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "4294a0fe-9ae1-4f11-9bff-7b398f03f9cd"
+    },
+    {
+      "kind": "segment",
+      "net": "PERIPH_3V3",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          140.7536,
+          87.6462
+        ],
+        [
+          139.1328,
+          89.267
+        ]
+      ],
+      "width_or_size": 0.3,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "66b175e6-0fc7-49c3-bc2d-dbb2f8f3388f"
+    },
+    {
+      "kind": "segment",
+      "net": "PERIPH_3V3",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          141.6861,
+          87.6462
+        ],
+        [
+          140.7536,
+          87.6462
+        ]
+      ],
+      "width_or_size": 0.3,
+      "reason": [
+        "mount reserve H5"
+      ],
+      "uuid": "678612a9-c424-4164-9271-3cc20e855f6d"
+    },
+    {
+      "kind": "segment",
+      "net": "PERIPH_3V3",
+      "layer": "B.Cu",
+      "coords": [
+        [
+          144.8983,
+          116.5698
+        ],
+        [
+          145.2875,
+          116.959
+        ]
+      ],
+      "width_or_size": 0.3,
+      "reason": [
+        "mount reserve H6"
+      ],
+      "uuid": "6c2cd6b7-4a6d-43ae-ab05-4b53873e4ec4"
+    }
+  ],
+  "segments_remaining": 2391,
+  "vias_remaining": 310,
+  "zone_count": 18,
+  "native_drc": "not run; KiCad CLI unavailable",
+  "pad_screen": "conservative 2D shape screen, not native DRC; hardware body/courtyard and full assembly fit still to verify"
+}

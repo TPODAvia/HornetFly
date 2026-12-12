@@ -1,0 +1,29 @@
+(footprint "Orange_Pi_Zero_3W_A733_V12_R24_REF"
+  (version 20241229)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (descr "Mechanical reference only; not electrical land pattern.")
+  (fp_rect
+    (start -32.5 -16)
+    (end 32.5 16)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (fill none)
+    (layer "User.2")
+    (uuid "93f4e643-e391-50ee-8622-3cd3bb444c27")
+  )
+  (model "${KIPRJMOD}/3d/Orange_Pi_Zero_3W_A733_V12_R24_REF.step"
+    (offset
+      (xyz 0 0 -4.51)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)

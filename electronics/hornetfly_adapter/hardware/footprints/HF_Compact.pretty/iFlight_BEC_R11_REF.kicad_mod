@@ -1,0 +1,28 @@
+(footprint "iFlight_BEC_R11_REF"
+  (version 20241229)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (descr "Mechanical reference only; not electrical land pattern.")
+  (fp_rect
+    (start -7.5 -7)
+    (end 7.5 7)
+    (stroke
+      (width 0.05)
+      (type default)
+    )
+    (fill none)
+    (layer "User.2")
+  )
+  (model "${KIPRJMOD}/3d/iFlight_BEC_R11_REF.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+)
