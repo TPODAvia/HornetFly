@@ -1,5 +1,0 @@
-Please quote five bare six-layer HornetFly carrier PCBs, the loose components and JST housings listed in the main BOM, one front frameless stainless stencil and one rear frameless stainless stencil. No soldering or assembly service.
-
-Quote 565 JST crimp contacts as a separate line. List evaluation samples separately. Provide exact manufacturer part numbers, available stock, order minimums, lead time and any substitutions for review. Do not substitute or populate parts without approval.
-
-The PCB fabrication and stencil inputs are in separate folders. These files are for quotation and DFM review. Please wait for release before fabricating.

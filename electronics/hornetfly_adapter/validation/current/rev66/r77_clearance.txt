@@ -1,4 +1,0 @@
-Nominal R77 STEP check. Columns: neighboring solid, original intersection (mm³), moved intersection (mm³), moved separation (mm).
-H5 0 0 0.524786
-REV47_Power_Solder_Stubs_REF 0 0 2.68
-=>[0:1:1:64] 0 0 0.12

@@ -1,2 +1,0 @@
-Reference,Old X,Old Y,Old angle,Old layer,New X,New Y,New angle,New layer,Reason,Validation
-C4,146.5,118.5,0.0,F.Cu,146.75,118.6,0.0,F.Cu,Clear H6 mounting courtyard while retaining the radar LDO output capacitor connection,Native DRC and modeled solid clearance comparison

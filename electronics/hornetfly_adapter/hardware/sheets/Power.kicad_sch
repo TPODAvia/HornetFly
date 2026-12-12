@@ -2500,6 +2500,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 201.93 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 201.93 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 201.93 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 201.93 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 201.93 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 201.93 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_C1210")
@@ -2551,6 +2575,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 236.22 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 236.22 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 236.22 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 236.22 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 236.22 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 236.22 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_C1210")
@@ -2601,6 +2649,30 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 267.97 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 267.97 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 267.97 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 267.97 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 267.97 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 267.97 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(symbol
@@ -4457,6 +4529,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 488.95 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 488.95 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 488.95 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 488.95 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 488.95 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 488.95 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_C1210")
@@ -4508,6 +4604,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 523.24 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 523.24 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 523.24 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 523.24 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 523.24 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 523.24 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_C1210")
@@ -4558,6 +4678,30 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 554.99 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 554.99 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 554.99 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 554.99 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 554.99 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 554.99 113.03 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(symbol
@@ -6261,6 +6405,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 205.74 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 205.74 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 205.74 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 205.74 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 205.74 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 205.74 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_C1210")
@@ -6312,6 +6480,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 246.38 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 246.38 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 246.38 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 246.38 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 246.38 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 246.38 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_R0603")
@@ -6331,7 +6523,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.32M"
+		(property "Value" "1.33M"
 			(at 209.169 299.847 0)
 			(effects
 				(font
@@ -6363,7 +6555,27 @@
 				)
 			)
 		)
-		(property "Sourcing_Status" "Retain 1.32M | 1.33M C482628 is a separate RFQ sample"
+		(property "Sourcing_Status" "DNP | Revised feedback divider candidate; bench qualification mandatory"
+			(at 205.74 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 205.74 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "RC0603FR-071M33L"
+			(at 205.74 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C482628"
+			(at 205.74 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C482628.html"
+			(at 205.74 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf"
 			(at 205.74 298.45 0)
 			(effects (font (size 1 1)) (hide yes))
 		)
@@ -6417,6 +6629,30 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 205.74 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "RT0603BRD07200KL"
+			(at 205.74 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C728585"
+			(at 205.74 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C728585.html"
+			(at 205.74 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C728585.html"
+			(at 205.74 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Revised feedback divider candidate; bench qualification mandatory"
+			(at 205.74 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(no_connect
@@ -7363,6 +7599,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 492.76 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 492.76 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 492.76 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 492.76 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 492.76 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 492.76 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_C1210")
@@ -7414,6 +7674,30 @@
 				)
 			)
 		)
+		(property "Manufacturer" "Murata"
+			(at 533.4 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 533.4 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C3909083"
+			(at 533.4 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 533.4 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 533.4 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 533.4 265.43 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
 	)
 	(symbol
 		(lib_id "HF_Compact:R20_R0603")
@@ -7433,7 +7717,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.12M"
+		(property "Value" "1.13M"
 			(at 496.189 299.847 0)
 			(effects
 				(font
@@ -7465,7 +7749,27 @@
 				)
 			)
 		)
-		(property "Sourcing_Status" "Retain 1.12M | 1.13M C482614 is a separate RFQ sample"
+		(property "Sourcing_Status" "DNP | Revised feedback divider candidate; bench qualification mandatory"
+			(at 492.76 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 492.76 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "RC0603FR-071M13L"
+			(at 492.76 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C482614"
+			(at 492.76 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C482614.html"
+			(at 492.76 298.45 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf"
 			(at 492.76 298.45 0)
 			(effects (font (size 1 1)) (hide yes))
 		)
@@ -7488,7 +7792,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "200k"
+		(property "Value" "210k"
 			(at 496.189 327.787 0)
 			(effects
 				(font
@@ -7519,6 +7823,30 @@
 					(unit 1)
 				)
 			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 492.76 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "MPN" "RT0603BRD07210KL"
+			(at 492.76 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC" "C861223"
+			(at 492.76 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C861223.html"
+			(at 492.76 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C861223.html"
+			(at 492.76 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
+		)
+		(property "Sourcing_Status" "DNP | Revised feedback divider candidate; bench qualification mandatory"
+			(at 492.76 326.39 0)
+			(effects (font (size 1 1)) (hide yes))
 		)
 	)
 	(symbol

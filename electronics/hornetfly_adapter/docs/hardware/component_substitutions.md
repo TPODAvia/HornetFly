@@ -1,3 +1,5 @@
+> **LCSC-only follow-up:** [Current revision and unresolved blockers](lcsc_only_review.md). Earlier sourcing figures, retained resistor values and native validation below describe the preceding revision; they are historical where superseded. No non-LCSC procurement is authorized. Fresh native KiCad validation is pending.
+
 # Component substitutions
 
 ## Capacitors
@@ -6,7 +8,7 @@ C10/C16 replace the earlier Murata purchasing candidate GRM1885C1H220JA01D with 
 
 C23/C24 replace GRM188R71A105KA61D with Samsung CL10B105KP8NNNC at 1 µF, X7R, 10 V, ±10%. [Samsung’s characteristic data](https://product.samsungsem.com/mlcc/CL10B105KP8NNN.do) gives typical capacitance changes of −16.45% at 5 V and −8.06% at 3.3 V. That is approximately 0.835 µF at C23 on BEC_5V and 0.919 µF at C24 on OP_3V3 at 25 °C before tolerance, temperature, aging and measurement variation. The parts match the existing 0603 lands. Check load switch turn-on droop and effective minimum capacitance on hardware. DNP is preserved.
 
-## Feedback dividers
+## Feedback dividers (historical comparison, superseded by LCSC-only review)
 
 Native U5 and U6 are TPSM828303ARDSR. The board nets verify R25/R26 on V_LTE and R27/R28 on V_RADAR, each with a 200 kΩ low side. The [TI data sheet](https://www.ti.com/lit/ds/symlink/tpsm828303.pdf) specifies 495–505 mV PWM feedback, up to 510 mV in PFM under the stated output-capacitance condition, and up to 70 nA FB leakage. The screening bounds use ±1% resistors, 495–510 mV reference and a conservative ±70 nA contribution multiplied by the high-side resistor. Dynamic effects and sense drop are outside this calculation.
 

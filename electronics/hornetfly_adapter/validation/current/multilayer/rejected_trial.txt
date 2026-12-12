@@ -1,3 +1,0 @@
-resolved Counter({'PERIPH3_EN': 2, 'FC_LED_PWM11': 1, 'FC_PWM6': 1, 'CELL1_POL_LED': 1, 'PACK_VALID': 1, 'AUX_EF_OV': 1, 'SERVO_EF_OV': 1}) new Counter({'GND': 3, 'CELL_MID': 1, 'FC_SW_VBAT': 1, 'VBAT_PROTECTED': 1})
-resolved Counter() new Counter({'via_dangling': 1})
-via_dangling [('Via [GND] on F.Cu - B.Cu', (129.8, 112.2))]

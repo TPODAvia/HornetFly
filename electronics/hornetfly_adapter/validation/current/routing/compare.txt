@@ -1,1 +1,0 @@
-Opens reduced {'OP_I2C0_SDA': 1, 'OP_I2C0_SCL': 1, 'FC_PWM5': 1, 'FC_PWM8': 1, 'LTE_RESET': 1, 'LTE_STATUS': 1, 'SERVO_FB': 1, 'LTE_FB': 1, 'SENSOR_FB': 1, 'PACK_OV': 1, 'CELL2_POL_LED': 1, 'AUX_EF_OV': 1, 'SERVO_EF_ILM': 1} increased {} DRC increase {} DRC decrease {} Warnings 58 58

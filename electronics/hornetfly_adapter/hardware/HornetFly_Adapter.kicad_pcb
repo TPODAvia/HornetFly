@@ -1464,7 +1464,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -1537,6 +1537,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10934953-d93a-540d-b53f-e69b17a16210")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a3960b6-83b4-5891-af7f-7d828818c020")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e439b1d-f403-549e-8640-68c40e0f73c6")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad4c82a7-b786-5846-a525-b1048c40b632")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57445841-1611-5278-83b5-c37385827565")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:MicoAir743v2_AIO_35A_R11_REF"
@@ -1657,7 +1692,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C728585.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1730,6 +1765,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f89c841c-e172-578f-8843-eebf58619295")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "RT0603BRD07200KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02eb4deb-3e73-585f-89f2-6449fda83234")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C728585"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fac925a3-76e4-591e-b31c-af1fad4dc00e")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C728585.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "344891e9-340c-546d-a4c1-28f678ef2d3e")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Revised feedback divider candidate; bench qualification mandatory"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8eb10b54-2d51-5981-9ff2-1e046fb16cfc")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:Standby_R0603_Board8"
@@ -2119,7 +2189,7 @@
 				)
 			)
 		)
-		(property "Value" "1.12M"
+		(property "Value" "1.13M"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2131,7 +2201,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -2155,7 +2225,7 @@
 				)
 			)
 		)
-		(property "Sourcing_Status" "Retain 1.12M | 1.13M C482614 is a separate RFQ sample"
+		(property "Sourcing_Status" "DNP | Revised feedback divider candidate; bench qualification mandatory"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2216,6 +2286,34 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc63db91-af22-59b6-9104-1b72fa16485b")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "RC0603FR-071M13L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7310018a-7056-514c-85dd-3072ee24e4d9")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C482614"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "570578b1-494e-5f34-b1e4-2d163a0564fd")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C482614.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2e9f1a84-abf2-52ed-bdc3-11c94ed3e944")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "Package_TO_SOT_SMD:SOT-23"
@@ -3469,7 +3567,7 @@
 				)
 			)
 		)
-		(property "Value" "1.32M"
+		(property "Value" "1.33M"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3481,7 +3579,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/b426be3ce22c6de3e0c3a2248e49159e.pdf"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3505,7 +3603,7 @@
 				)
 			)
 		)
-		(property "Sourcing_Status" "Retain 1.32M | 1.33M C482628 is a separate RFQ sample"
+		(property "Sourcing_Status" "DNP | Revised feedback divider candidate; bench qualification mandatory"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -3566,6 +3664,34 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "YAGEO"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc5e2b7d-45fc-54b1-8adc-9a70570e354b")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "RC0603FR-071M33L"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "040c68fd-d9d1-5d64-b3a6-f60eeea8aff9")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C482628"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8ee7b03e-61fa-5d3e-8ae9-3692c258d486")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C482628.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0122622-c3d0-5bf3-8f63-967f471bf906")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
@@ -4360,7 +4486,7 @@
 				)
 			)
 		)
-		(property "Value" "200k"
+		(property "Value" "210k"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4372,7 +4498,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C861223.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4445,6 +4571,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "181aca5e-6101-57d4-b3fb-6dda66bd3ccb")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "RT0603BRD07210KL"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fe12084-0b6f-5f1a-9078-92ff581d346b")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C861223"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a103dedb-66ef-5e96-b959-4eafcbc73de7")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C861223.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3ea3717-e82c-5a2c-b3c3-1d935c6a5f35")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Revised feedback divider candidate; bench qualification mandatory"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "84729cba-40be-5bd8-ab98-c5fa023a5c7f")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "Resistor_SMD:R_0603_1608Metric"
@@ -5552,7 +5713,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -5625,6 +5786,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfc3136d-14fe-5e1b-a29a-fa48149a0892")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a6e973a4-1dd3-5cdc-b31c-8e88fd8907a7")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72482836-63ec-5c8d-aba4-6dfbbc2b7391")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f05f8793-bcfc-58a7-af9f-35d424d0a542")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f1caa6b-c149-5b0a-8952-a4d1e6dea604")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:R21_TPSM828303_RDS0009A_REVIEW"
@@ -6367,7 +6563,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6440,6 +6636,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dcd06ef8-bb32-5fd9-8dc8-48d2582e2086")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f07c498b-1014-591b-baff-d75eb944c809")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d36bfa0f-f4c4-54ac-99bd-7946da999708")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b32ae0c7-ab2d-54f9-b238-9cfdba7d412e")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16d840a2-7912-5918-a312-663b22514d5d")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:Standby_C0603"
@@ -11555,7 +11786,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 270)
 			(layer "F.Fab")
 			(hide yes)
@@ -11628,6 +11859,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9ea95017-aa48-5bc6-843a-75e870ff9b23")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "212a9536-393b-5539-a4f5-34df45a65146")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31059035-4af1-5fa9-b9ae-9f81ef1d4714")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f40b7859-d5d8-5455-bc78-0318f7c55b07")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b06d693-52c5-58ae-81b2-442b145ba008")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:Standby_R0603"
@@ -15780,7 +16046,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -15853,6 +16119,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4731a218-af5b-571d-8473-dc1b1469807f")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64c0ec4b-d211-5212-b1c5-c61576cfd947")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9df5c64e-3845-5b34-9539-7cda1c6ca216")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "131306e5-07f6-5a23-878f-7a4ba3ec1e3f")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bde8ae64-9992-591a-8f22-27411e1dd118")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:Standby_Cell2_Pads_Board1"
@@ -17404,7 +17705,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -17478,6 +17779,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b386585d-7f68-56b8-8d3f-06cd39906d3c")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b17c4d1a-bf98-5f40-b166-b09f792defaa")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "69c57f95-a5ab-59ed-9b46-55b32607f26c")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2581b572-c9f4-58af-9355-d820dda84b1a")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2cb72ac1-5bd0-57c4-ae5c-51784afee934")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
@@ -17759,7 +18095,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -17832,6 +18168,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "47cb74de-2e26-5b93-8b6e-ee1e53b576b1")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "db91c574-7aea-54a2-83e9-94adf637b34c")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "086305d2-8304-57af-b8d9-dd11b51e7b6a")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3e5d522b-c660-59c6-adf1-2c83623633d0")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "363e6032-d468-56e5-84d4-50931fea0f38")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:Standby_SOT23_6_Board1"
@@ -20780,7 +21151,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -20853,6 +21224,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "fa99cdf0-99ce-5dd2-a4a3-1af91a435d49")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2940e2bd-e993-5415-a3d3-cc3cd9922c5c")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "666efae4-e798-5270-9e8c-7d8317a8fb34")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b6be6542-0307-5324-a46b-7103cf3d3e53")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3afc8bd0-ef19-5ac7-b90c-e575f4974dd0")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:Standby_R0603_Board7"
@@ -23471,7 +23877,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -23544,6 +23950,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "39e28b0e-bbc0-539a-af21-5e7bc185b13f")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f978dcc9-973d-5411-8552-8d3f91dbdbc5")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "34604d77-8ec5-5e4c-9105-6607fbf05732")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "add06df6-799c-5ea8-b8a4-8dbf6729d4ed")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f6a398e7-fc11-5fbd-b266-586c4516bb71")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal"
@@ -27441,7 +27882,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C3909083.html"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -27514,6 +27955,41 @@
 			(rotate
 				(xyz 0 0 0)
 			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "201e5866-f5f8-5f91-80a2-fd7bee8c53c1")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "MPN" "GRM32ER71A476ME15K"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "526ebcb3-b370-5f98-9ce8-62138d64c771")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC" "C3909083"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "91f29062-3a94-55f8-a14a-45f0e2de9a90")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "LCSC_URL" "https://www.lcsc.com/product-detail/C3909083.html"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "35e46537-4196-5a01-bbeb-b35ab0996d87")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
+		)
+		(property "Sourcing_Status" "DNP | Same-family capacitor candidate; check mounting height and effective capacitance"
+			(at 0 0 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7f150df8-0338-5e8e-884d-cc73287934ab")
+			(effects (font (size 1.27 1.27) (thickness 0.15)))
 		)
 	)
 	(footprint "HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal"

@@ -1,0 +1,12 @@
+QUOTATION REQUEST — HornetFly
+
+Please quote:
+- 5 bare six-layer PCBs (see PCB_Specifications.md).
+- Loose electronic components and JST housings listed in BOM/Purchasing_BOM.csv. All sourcing must be through LCSC only.
+- 1 front and 1 rear frameless stainless-steel solder-paste stencil, using the files in Stencils/.
+- Optional JST crimp contacts: quote separately as marked in the same BOM.
+- Shipping to the destination specified in the email.
+
+No assembly or soldering required. Quote exact MPNs, current availability, MOQ/order multiples, costs and lead time. Report unavailable parts and request approval before any substitution. Quote PCB fabrication, components, stencils, optional contacts and shipping separately. Component_Positions.csv is for DFM reference only, not a purchasing or assembly list.
+
+RFQ/DFM review only. Do not fabricate or purchase until approved.

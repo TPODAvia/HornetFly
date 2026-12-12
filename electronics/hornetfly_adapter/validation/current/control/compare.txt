@@ -1,1 +1,0 @@
-Opens reduced {'FC_GPS_SCL': 1, 'FAN_PWM_IN': 1, 'OP_I2C0_SCL': 1, 'OP_UART7_TX': 1, 'OP_UART7_RX': 1, 'OP_GPIO31_UART1_RX': 1, 'FC_BEEP_N': 1, 'LTE_PWRKEY': 1, 'RADAR_EN': 2, 'SLEEP_ACTIVE': 2, 'PERIPH5_EN': 1, 'BQ_VMID': 1, 'OP_UART0_RX': 1, 'BQ_TOP_ISOLATED': 1, 'PACK_VALID': 1, 'AUX_EF_EN': 1, 'AUX_EF_DVDT': 1} increased {} DRC increase {} DRC decrease {} Warnings 58 58

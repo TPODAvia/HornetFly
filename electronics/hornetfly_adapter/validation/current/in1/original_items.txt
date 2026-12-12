@@ -1,4 +1,0 @@
-All 2250 prior track and via objects unchanged; 150 additional objects
-Local zone connection change U8 2 GND
-Local zone connection change J26 1 GND
-Footprint poses, DNP flags and pad nets unchanged
