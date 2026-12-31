@@ -1,0 +1,200 @@
+Reference,Sheet,Schematic value,KiCad DNP,RFQ manufacturer part number,Manual stencil component tag,Footprint
+C1,Blower control and tachometer,100nF,no,GRM188R71C104KA01D,yes,Capacitor_SMD:C_0603_1608Metric
+C2,Blower control and tachometer,10uF,no,GRM21BR71A106KE51L,yes,Capacitor_SMD:C_0805_2012Metric
+C3,XM125 radar and debug,2.2uF,no,TCC0603X7R225K160CT,yes,HF_Compact:Radar_C_0603
+C4,XM125 radar and debug,2.2uF,no,TCC0603X7R225K160CT,yes,HF_Compact:Radar_C_0603
+C5,Regulated power distribution,10uF 50V,yes,GCM32EC71H106KA03L,yes,HF_Compact:R20_C1210
+C6,Regulated power distribution,10uF 50V,yes,GCM32EC71H106KA03L,yes,HF_Compact:R20_C1210
+C7,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C8,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C9,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C10,Regulated power distribution,22pF,yes,CL10C220JB8NNNC,yes,HF_Compact:R20_C0603
+C11,Regulated power distribution,10uF 50V,yes,GCM32EC71H106KA03L,yes,HF_Compact:R20_C1210
+C12,Regulated power distribution,10uF 50V,yes,GCM32EC71H106KA03L,yes,HF_Compact:R20_C1210
+C13,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C14,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C15,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C16,Regulated power distribution,22pF,yes,CL10C220JB8NNNC,yes,HF_Compact:R20_C0603
+C17,Regulated power distribution,10uF,yes,GRM21BR71A106KE51L,yes,HF_Compact:R20_C0805
+C18,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C19,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C20,Regulated power distribution,10uF,yes,GRM21BR71A106KE51L,yes,HF_Compact:R20_C0805
+C21,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C22,Regulated power distribution,47uF 10V,yes,GRM32ER71A476ME15K,yes,HF_Compact:R20_C1210
+C23,Deep Sleep and switched peripheral supplies,1uF 10V X7R,yes,CL10B105KP8NNNC,yes,HF_Compact:Standby_C0603_Board1
+C24,Deep Sleep and switched peripheral supplies,1uF 10V X7R,yes,CL10B105KP8NNNC,yes,HF_Compact:Standby_C0603_Board2
+C27,Integrated airspeed sensor,100nF 16V X7R,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603_Board3
+C28,Integrated airspeed sensor,2.2uF 16V X7R,yes,TCC0603X7R225K160CT,yes,HF_Compact:Standby_C0603_Board4
+C29,Integrated airspeed sensor,2.2uF 16V X7R,yes,TCC0603X7R225K160CT,yes,HF_Compact:Standby_C0603_Board4
+C30,Integrated airspeed sensor,100nF 16V X7R,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603_Board4
+C31,Integrated airspeed sensor,100nF 16V X7R,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603_Board4
+C32,"Battery, current and temperature monitoring",100nF 16V,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603
+C33,"Battery, current and temperature monitoring",100nF 16V,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603_Board5
+C34,"Battery, current and temperature monitoring",100nF 16V,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603_Board5
+C35,"Battery, current and temperature monitoring",2.2uF 16V,yes,TCC0603X7R225K160CT,yes,HF_Compact:Standby_C0603_Board5
+C36,"Battery, current and temperature monitoring",2.2uF 10V,yes,TCC0603X7R225K160CT,yes,HF_Compact:Standby_C0603
+C37,"Battery, current and temperature monitoring",100nF 16V,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603
+C38,"Battery, current and temperature monitoring",100nF 16V,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603_Board6
+C39,"Battery, current and temperature monitoring",100nF 16V,yes,GRM188R71C104KA01D,yes,HF_Compact:Standby_C0603
+C40,Battery input and propulsion protection,220nF 25V X7R,yes,GCM188R71E224KA55D,yes,HF_Compact:Standby_C0603_Board7
+C41,Battery input and propulsion protection,100nF 50V X7R,yes,GRM188R71H104KA93D,yes,HF_Compact:Standby_C0603_Board4
+C42,Battery input and propulsion protection,100nF 50V X7R,yes,GRM188R71H104KA93D,yes,HF_Compact:Standby_C0603
+C43,Battery input and propulsion protection,10nF 50V X7R,yes,GRM188R71H103KA01D,yes,HF_Compact:Standby_C0603
+C44,Battery input and propulsion protection,100nF 50V X7R,yes,GRM188R71H104KA93D,yes,HF_Compact:Standby_C0603
+C45,Battery input and propulsion protection,10nF 50V X7R,yes,GRM188R71H103KA01D,yes,HF_Compact:Standby_C0603
+D1,Deep Sleep and switched peripheral supplies,BZT52C15,yes,BZT52C15-7-F,yes,HF_Compact:Standby_SOD123_KA_Board1
+D2,Integrated airspeed sensor,Red LED,yes,LTST-C190KRKT,yes,HF_Compact:ASPD_LED0603_AK_Board1
+D3,"Battery, current and temperature monitoring",1N5819HW-7-F,yes,1N5819HW-7-F,yes,HF_Compact:Telemetry_Schottky_SOD123_KA
+D4,Battery input and propulsion protection,1N5819HW-7-F,yes,1N5819HW-7-F,yes,HF_Compact:Telemetry_Schottky_SOD123_KA_Board1
+D5,Battery input and propulsion protection,1N5819HW-7-F,yes,1N5819HW-7-F,yes,HF_Compact:Telemetry_Schottky_SOD123_KA_Board1
+D6,Battery input and propulsion protection,SMBJ16CA,yes,SMBJ16CA,yes,HF_Compact:Rev48_SMB_DO214AA_REVIEW_Board1
+D7,Battery input and propulsion protection,SMBJ10CA,yes,SMBJ10CA,yes,HF_Compact:Rev48_SMB_DO214AA_REVIEW
+F1,Regulated power distribution,6.3A fuse candidate,yes,045106.3MRL,yes,HF_Compact:R20_Fuse2410_Board1
+F2,Regulated power distribution,4A fuse candidate,yes,0451004.MRL,yes,HF_Compact:Littelfuse_451_2410_F2
+H1,Chassis and mounting hardware,M3_CASE_PTH,no,,no,HF_Compact:Case_Mount_M3_3.2mm_PTH
+H2,Chassis and mounting hardware,M3_CASE_PTH,no,,no,HF_Compact:Case_Mount_M3_3.2mm_PTH
+H3,Chassis and mounting hardware,M3_CASE_PTH,no,,no,HF_Compact:Case_Mount_M3_3.2mm_PTH
+H4,Chassis and mounting hardware,M3_CASE_PTH,no,,no,HF_Compact:Case_Mount_M3_3.2mm_PTH
+H5,Chassis and mounting hardware,M3_CASE_PTH,no,,no,HF_Compact:Case_Mount_M3_3.2mm_PTH
+H6,Chassis and mounting hardware,M3_CASE_PTH,no,,no,HF_Compact:Case_Mount_M3_3.2mm_PTH
+H7,Chassis and mounting hardware,M3_CASE_PTH,no,,no,HF_Compact:Case_Mount_M3_3.2mm_PTH
+J1,Blower control and tachometer,JST SH fan,no,SM04B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM04B_SRSS_TB_1x04_P1.00mm_Horizontal
+J2,Integrated airspeed sensor,FC branch in,no,SM04B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM04B_SRSS_TB_1x04_P1.00mm_Horizontal
+J4,Orange Pi and flight-controller interfaces,Orange Pi 40-pin SMT socket,no,SSW-120-22-G-D-VS,yes,HF_Compact:OPI_2x20_Socket_SMD_P2.54mm
+J5,Orange Pi and flight-controller interfaces,FC 6-pin harness C1,no,SM06B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal
+J6,LiDAR and LTE interfaces,TMF8829 1 SPI,no,SM07B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal
+J7,LiDAR and LTE interfaces,TMF8829 2 SPI,no,SM07B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal
+J8,LiDAR and LTE interfaces,TMF8829 3 SPI,no,SM07B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal
+J9,LiDAR and LTE interfaces,TMF8829 4 SPI,no,SM07B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal
+J10,Servo and buzzer interfaces,Servo 1,no,SM03B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal
+J11,Servo and buzzer interfaces,Servo 2,no,SM03B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal
+J12,Servo and buzzer interfaces,Servo 3,no,SM03B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal
+J13,Servo and buzzer interfaces,Servo 4,no,SM03B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal
+J16,Servo and buzzer interfaces,Finder 2,no,SM03B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal
+J17,Regulated power distribution,CELL 1 1S INPUT,no,,no,HF_Compact:R22_Battery_Wire_Pads
+J19,External expansion and service connectors,SPI3 expansion,no,SM07B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal
+J22,External expansion and service connectors,I2S expansion,no,SM06B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal_Board1
+J23,External expansion and service connectors,FC SERVICE,no,SM07B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal
+J24,External expansion and service connectors,GIMBAL / FC UART8,no,SM04B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM04B_SRSS_TB_1x04_P1.00mm_Horizontal
+J25,External expansion and service connectors,LTE SERVICE,no,SM06B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal
+J26,Orange Pi and flight-controller interfaces,FC 6-pin harness C2,no,SM06B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal
+J27,Orange Pi and flight-controller interfaces,FC 6-pin harness C3,no,SM06B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal
+J28,Deep Sleep and switched peripheral supplies,CELL 2 1S INPUT,no,,no,HF_Compact:Standby_Cell2_Pads_Board1
+J29,Deep Sleep and switched peripheral supplies,FC SWITCHED OUT - BENCH ONLY,no,,no,HF_Compact:Standby_FC_Pads_Board1
+J30,Deep Sleep and switched peripheral supplies,OPEN = RUN; CLOSE = BENCH SLEEP ENABLE,no,,no,HF_Compact:Standby_Service_Pads_Board1
+J31,External expansion and service connectors,OP EXP A UART0 I2C,no,SM07B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal
+J32,External expansion and service connectors,OP EXP B UART1 I2C GPIO,no,SM07B-SRSS-TB(LF)(SN),yes,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal
+Q1,Blower control and tachometer,AO3400A,no,AO3400A,yes,Package_TO_SOT_SMD:SOT-23
+Q2,Blower control and tachometer,AO3400A,no,AO3400A,yes,Package_TO_SOT_SMD:SOT-23
+Q3,Deep Sleep and switched peripheral supplies,AO3400A,yes,AO3400A,yes,HF_Compact:Standby_SOT23_GSD_Board1
+Q4,Deep Sleep and switched peripheral supplies,AO3400A,yes,AO3400A,yes,HF_Compact:Standby_SOT23_GSD_Board2
+Q5,Deep Sleep and switched peripheral supplies,AO3400A,yes,AO3400A,yes,HF_Compact:Standby_SOT23_GSD_Board3
+Q6,Deep Sleep and switched peripheral supplies,AO3400A,yes,AO3400A,yes,HF_Compact:Standby_SOT23_GSD_Board2
+Q7,Deep Sleep and switched peripheral supplies,AO3400A,yes,AO3400A,yes,HF_Compact:Standby_SOT23_GSD_Board4
+Q11,Battery input and propulsion protection,IQD005N04NM6SC,yes,IQD005N04NM6SCATMA1,yes,HF_Compact:PG_WHSON_8_U02_SourceDown
+Q13,Battery input and propulsion protection,IQD005N04NM6SC,yes,IQD005N04NM6SCATMA1,yes,HF_Compact:PG_WHSON_8_U02_SourceDown
+R1,Blower control and tachometer,100R,no,RC0603FR-07100RL,yes,Resistor_SMD:R_0603_1608Metric
+R2,Blower control and tachometer,100k,no,RC0603FR-07100KL,yes,Resistor_SMD:R_0603_1608Metric
+R3,Blower control and tachometer,10k,yes,RC0603FR-0710KL,yes,Resistor_SMD:R_0603_1608Metric
+R4,Blower control and tachometer,100k,no,RC0603FR-07100KL,yes,Resistor_SMD:R_0603_1608Metric
+R5,Blower control and tachometer,10k,yes,RC0603FR-0710KL,yes,Resistor_SMD:R_0603_1608Metric
+R6,Blower control and tachometer,10k,no,RC0603FR-0710KL,yes,Resistor_SMD:R_0603_1608Metric
+R7,Integrated airspeed sensor,0R,yes,RC0603JR-070RL,yes,Resistor_SMD:R_0603_1608Metric
+R8,Integrated airspeed sensor,0R,yes,RC0603JR-070RL,yes,Resistor_SMD:R_0603_1608Metric
+R9,Integrated airspeed sensor,0R,yes,RC0603JR-070RL,yes,Resistor_SMD:R_0603_1608Metric
+R10,Orange Pi and flight-controller interfaces,0R,yes,RC0603JR-070RL,yes,Resistor_SMD:R_0603_1608Metric
+R11,Orange Pi and flight-controller interfaces,0R,yes,RC0603JR-070RL,yes,Resistor_SMD:R_0603_1608Metric
+R12,LiDAR and LTE interfaces,0R,no,RC0603JR-070RL,yes,Resistor_SMD:R_0603_1608Metric
+R13,LiDAR and LTE interfaces,0R,no,RC0603JR-070RL,yes,Resistor_SMD:R_0603_1608Metric
+R14,LiDAR and LTE interfaces,10k,yes,RC0603FR-0710KL,yes,Resistor_SMD:R_0603_1608Metric
+R15,LiDAR and LTE interfaces,10k,yes,RC0603FR-0710KL,yes,Resistor_SMD:R_0603_1608Metric
+R16,LiDAR and LTE interfaces,10k,yes,RC0603FR-0710KL,yes,Resistor_SMD:R_0603_1608Metric
+R17,LiDAR and LTE interfaces,10k,yes,RC0603FR-0710KL,yes,Resistor_SMD:R_0603_1608Metric
+R18,LiDAR and LTE interfaces,100k,yes,RC0603FR-07100KL,yes,Resistor_SMD:R_0603_1608Metric
+R19,Regulated power distribution,100k,yes,RC0603FR-07100KL,yes,HF_Compact:R20_R0603
+R20,Regulated power distribution,24.9k,yes,RC0603FR-0724K9L,yes,HF_Compact:R20_R0603
+R21,Regulated power distribution,15.8k,yes,RC0603FR-0715K8L,yes,HF_Compact:R20_R0603
+R22,Regulated power distribution,100k,yes,RC0603FR-07100KL,yes,HF_Compact:R20_R0603
+R23,Regulated power distribution,24.9k,yes,RC0603FR-0724K9L,yes,HF_Compact:R20_R0603
+R24,Regulated power distribution,15.8k,yes,RC0603FR-0715K8L,yes,HF_Compact:R20_R0603
+R25,Regulated power distribution,1.33M,yes,RC0603FR-071M33L,yes,HF_Compact:R20_R0603
+R26,Regulated power distribution,200k,yes,RT0603BRD07200KL,yes,HF_Compact:R20_R0603
+R27,Regulated power distribution,1.13M,yes,RC0603FR-071M13L,yes,HF_Compact:R20_R0603
+R28,Regulated power distribution,210k,yes,RT0603BRD07210KL,yes,HF_Compact:R20_R0603
+R29,Regulated power distribution,LiDAR 3V3 select DNP,yes,RC1206JR-070RL,yes,HF_Compact:R20_Link1206
+R30,Regulated power distribution,LiDAR 5V select DNP,yes,RC1206JR-070RL,yes,HF_Compact:R20_Link1206
+R31,Deep Sleep and switched peripheral supplies,100k,yes,RC0603FR-07100KL,yes,HF_Compact:Standby_R0603_Board1
+R32,Deep Sleep and switched peripheral supplies,100k,yes,RC0603FR-07100KL,yes,HF_Compact:Standby_R0603_Board2
+R33,Deep Sleep and switched peripheral supplies,47k,yes,RC0603FR-0747KL,yes,HF_Compact:Standby_R0603_Board3
+R34,Deep Sleep and switched peripheral supplies,47k,yes,RC0603FR-0747KL,yes,HF_Compact:Standby_R0603_Board4
+R35,Deep Sleep and switched peripheral supplies,47k,yes,RC0603FR-0747KL,yes,HF_Compact:Standby_R0603_Board5
+R36,Deep Sleep and switched peripheral supplies,47k,yes,RC0603FR-0747KL,yes,HF_Compact:Standby_R0603_Board5
+R40,Integrated airspeed sensor,4.7k,yes,RC0603FR-074K7L,yes,HF_Compact:Standby_R0603_Board6
+R41,Integrated airspeed sensor,4.7k,yes,RC0603FR-074K7L,yes,HF_Compact:Standby_R0603_Board7
+R42,Integrated airspeed sensor,4.7k,yes,RC0603FR-074K7L,yes,HF_Compact:Standby_R0603_Board7
+R43,Integrated airspeed sensor,4.7k,yes,RC0603FR-074K7L,yes,HF_Compact:Standby_R0603_Board7
+R44,Integrated airspeed sensor,2.2k,yes,RC0603FR-072K2L,yes,HF_Compact:Standby_R0603_Board7
+R45,"Battery, current and temperature monitoring",WSLP2512R0100FEA 10mR 1% 3W,no,WSLP2512R0100FEA,yes,HF_Compact:Telemetry_Shunt_2512_Board1
+R46,"Battery, current and temperature monitoring",WSLP2512R0100FEA 10mR 1% 3W,no,WSLP2512R0100FEA,yes,HF_Compact:Telemetry_Shunt_2512
+R47,"Battery, current and temperature monitoring",100R,yes,RC0603FR-07100RL,yes,HF_Compact:Standby_R0603_Board8
+R48,"Battery, current and temperature monitoring",100R,yes,RC0603FR-07100RL,yes,HF_Compact:Standby_R0603_Board8
+R49,"Battery, current and temperature monitoring",100R,yes,RC0603FR-07100RL,yes,HF_Compact:Standby_R0603
+R50,"Battery, current and temperature monitoring",100R,yes,RC0603FR-07100RL,yes,HF_Compact:Standby_R0603_Board8
+R52,"Battery, current and temperature monitoring",4.7k,yes,RC0603FR-074K7L,yes,HF_Compact:Standby_R0603
+R53,"Battery, current and temperature monitoring",4.7k,yes,RC0603FR-074K7L,yes,HF_Compact:Standby_R0603_Board8
+R54,External expansion and service connectors,0R GIMBAL 5V DNP,yes,RC1206JR-070RL,yes,HF_Compact:R20_Link1206
+R55,Battery input and propulsion protection,270R 0.5W,yes,RC1206FR-7W270RL,yes,HF_Compact:R20_Link1206
+R56,Battery input and propulsion protection,270R 0.5W,yes,RC1206FR-7W270RL,yes,HF_Compact:R20_Link1206
+R57,Battery input and propulsion protection,30.1k 0.1%,yes,RT0603BRD0730K1L,yes,HF_Compact:Standby_R0603_Board9
+R58,Battery input and propulsion protection,10k 0.1%,yes,RT0603BRD0710KL,yes,HF_Compact:Standby_R0603_Board9
+R59,Battery input and propulsion protection,66.5k 0.1%,yes,RT0603BRD0766K5L,yes,HF_Compact:Standby_R0603_Board7
+R60,Battery input and propulsion protection,10k 0.1%,yes,RT0603BRD0710KL,yes,HF_Compact:Standby_R0603_Board7
+R61,Battery input and propulsion protection,10R,yes,RC0603FR-0710RL,yes,HF_Compact:Standby_R0603
+R63,Battery input and propulsion protection,10R,yes,RC0603FR-0710RL,yes,HF_Compact:Standby_R0603_Board9
+R65,Battery input and propulsion protection,820R 0.25W,yes,RC1206FR-07820RL,yes,HF_Compact:R20_Link1206
+R66,Battery input and propulsion protection,820R 0.25W,yes,RC1206FR-07820RL,yes,HF_Compact:R20_Link1206
+R67,Battery input and propulsion protection,360k 1%,yes,RC0603FR-07360KL,yes,HF_Compact:Standby_R0603
+R68,Battery input and propulsion protection,100k 1%,yes,RC0603FR-07100KL,yes,HF_Compact:Standby_R0603_Board10
+R69,Battery input and propulsion protection,698k 1%,yes,ARG03FTC6983,yes,HF_Compact:Standby_R0603
+R70,Battery input and propulsion protection,100k 1%,yes,RC0603FR-07100KL,yes,HF_Compact:Standby_R0603
+R71,Battery input and propulsion protection,750R 1%,yes,RC0603FR-07750RL,yes,HF_Compact:Standby_R0603_Board11
+R72,Battery input and propulsion protection,360k 1%,yes,RC0603FR-07360KL,yes,HF_Compact:Standby_R0603
+R73,Battery input and propulsion protection,100k 1%,yes,RC0603FR-07100KL,yes,HF_Compact:Standby_R0603_Board12
+R74,Battery input and propulsion protection,698k 1%,yes,ARG03FTC6983,yes,HF_Compact:Standby_R0603
+R75,Battery input and propulsion protection,100k 1%,yes,RC0603FR-07100KL,yes,HF_Compact:Standby_R0603
+R76,Battery input and propulsion protection,750R 1%,yes,RC0603FR-07750RL,yes,HF_Compact:Standby_R0603
+R77,Chassis and mounting hardware,0R CHASSIS BOND DNP,yes,RC1206JR-070RL,yes,HF_Compact:R20_Link1206
+TP1,Blower control and tachometer,5 V in,no,,no,HF_Compact:ProbePad_1.0mm
+TP2,Blower control and tachometer,Return,no,,no,HF_Compact:ProbePad_1.0mm
+TP3,Blower control and tachometer,PWM in,no,,no,HF_Compact:ProbePad_1.0mm
+TP4,Blower control and tachometer,Raw tach,no,,no,HF_Compact:ProbePad_1.0mm
+TP5,Blower control and tachometer,Tach out,no,,no,HF_Compact:ProbePad_1.0mm
+TP6,Blower control and tachometer,3.3 V ref,no,,no,HF_Compact:ProbePad_1.0mm
+TP7,XM125 radar and debug,Probe,no,,yes,HF_Compact:ProbePad_1.0mm_Radar
+TP8,XM125 radar and debug,Probe,no,,yes,HF_Compact:ProbePad_1.0mm_Radar
+TP9,XM125 radar and debug,Probe,no,,yes,HF_Compact:ProbePad_1.0mm_Radar
+TP10,XM125 radar and debug,Probe,no,,yes,HF_Compact:ProbePad_1.0mm_Radar
+TP11,XM125 radar and debug,Probe,no,,yes,HF_Compact:ProbePad_1.0mm_Radar
+U1,XM125 radar and debug,XM125,no,,no,HF_Compact:XM125_LGA28_Datasheet
+U2,XM125 radar and debug,TPS7A2018PDBVR,no,TPS7A2018PDBVR,yes,HF_Compact:TPS7A20_DBV_SOT23-5
+U3,Regulated power distribution,TPSM63610RDFR,yes,TPSM63610RDFR,yes,HF_Compact:R21_TPSM63610_RDF0022A_REVIEW
+U4,Regulated power distribution,TPSM63610RDFR,yes,TPSM63610RDFR,yes,HF_Compact:R21_TPSM63610_RDF0022A_REVIEW
+U5,Regulated power distribution,TPSM828303ARDSR,yes,TPSM828303ARDSR,yes,HF_Compact:R21_TPSM828303_RDS0009A_REVIEW
+U6,Regulated power distribution,TPSM828303ARDSR,yes,TPSM828303ARDSR,yes,HF_Compact:R21_TPSM828303_RDS0009A_REVIEW
+U7,LiDAR and LTE interfaces,Waveshare SIM7600E-H 24012 (3x IPEX),no,,yes,HF_Compact:Waveshare_SIM7600E_H_24012_2x13_SMT_SOCKET_REVIEW
+U8,Deep Sleep and switched peripheral supplies,TPS22918DBVR,yes,TPS22918DBVR,yes,HF_Compact:Standby_SOT23_6_Board1
+U9,Deep Sleep and switched peripheral supplies,TPS22918DBVR,yes,TPS22918DBVR,yes,HF_Compact:Standby_SOT23_6_Board2
+U11,Integrated airspeed sensor,4525DO-DS5AI001DP,yes,,no,HF_Compact:TE_MS4525DO_DS_P_DIP8_12p7mm_REVIEW
+U12,Integrated airspeed sensor,TPS7A2033PDBVR,yes,TPS7A2033PDBVR,yes,HF_Compact:TPS7A20_DBV_SOT23-5_Board1
+U13,Integrated airspeed sensor,TCA9406DCUR,yes,TCA9406DCUR,yes,HF_Compact:TI_DCU0008A_Airspeed_Board1
+U14,"Battery, current and temperature monitoring",BQ76905RGRR,yes,BQ76905RGRR,yes,HF_Compact:TI_RGR0020A_BQ76905
+U15,"Battery, current and temperature monitoring",INA226AIDGSR,yes,INA226AIDGSR,yes,HF_Compact:TI_DGS0010A_INA226
+U16,"Battery, current and temperature monitoring",INA226AIDGSR,yes,INA226AIDGSR,yes,HF_Compact:TI_DGS0010A_INA226
+U17,"Battery, current and temperature monitoring",TMP117AIDRVR,yes,TMP117AIDRVR,yes,HF_Compact:TI_DRV0006B_TMP117
+U18,Battery input and propulsion protection,LM74502DDFR,yes,LM74502DDFR,yes,HF_Compact:TI_DDF0008A_Board1
+U19,Battery input and propulsion protection,AQY221R2VY,yes,AQY221R2VY,yes,HF_Compact:Rev48_AQY221R2V_SSOP4_REVIEW
+U20,Battery input and propulsion protection,AQY221R2VY,yes,AQY221R2VY,yes,HF_Compact:Rev48_AQY221R2V_SSOP4_REVIEW_Board1
+U21,Battery input and propulsion protection,AQY221R2VY,yes,AQY221R2VY,yes,HF_Compact:Rev48_AQY221R2V_SSOP4_REVIEW
+U22,Battery input and propulsion protection,AQY221R2VY,yes,AQY221R2VY,yes,HF_Compact:Rev48_AQY221R2V_SSOP4_REVIEW
+U23,Battery input and propulsion protection,TPS259470ARPWR,yes,TPS259470ARPWR,yes,HF_Compact:TI_RPW0010A_TPS259470_REVIEW
+U24,Battery input and propulsion protection,TPS259470ARPWR,yes,TPS259470ARPWR,yes,HF_Compact:TI_RPW0010A_TPS259470_REVIEW

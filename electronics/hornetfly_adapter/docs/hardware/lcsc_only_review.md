@@ -1,4 +1,6 @@
-# LCSC-only sourcing follow-up — review revision
+# Historical LCSC sourcing review for R66
+
+> See the [R67 repair record](../engineering/repair-r67/README.md) for the current population.
 
 This revision supersedes the earlier sourcing recommendations. It changes the actual KiCad schematic and board component properties for 14 references, not only the purchasing list. All changed components retain their original DNP flags and footprints. LCSC is the sole requested procurement channel; no alternative distributor is authorized.
 
@@ -32,7 +34,7 @@ The lower radar nominal provides margin against the XM125 recommended 3.45 V max
 * J4: existing SSW-120-22-G-D-VS (C5761919) snapshot 6, required 5; no spare margin beyond one. Keep original. FH-00148 footprint trial failed; not adopted.
 * Q11/Q13: retained exact C42231658, supplied snapshot 10, requirement 10; no stock margin. Reconfirm before buying.
 
-The RFQ has 67 grouped lines, 985 nominal pieces, 565 crimp terminals separately. 65 lines have positive historical stock evidence; the partial cached price estimate is USD 473.16 excluding the two blocked lines, PCB, stencils, taxes, freight and evaluation samples. Stock and quantities are not reserved; follow-up public listings are cached, not a live 2026-12-12 API snapshot. See the current manufacturing purchasing BOM for the supplier-facing list. All quantities and exact MPNs must be confirmed. No other distributor is approved.
+The retained R66 purchasing CSV contains **64 lines and 975 pieces** for five boards, including four housing rows. It omits the U7 socket pair and the 565 optional crimp contacts. The earlier totals and cached prices cannot be used for purchasing. The [R67 inspection BOM](../engineering/repair-r67/inspection-bom.csv) and [separate sourcing holds](../engineering/repair-r67/loose-and-blocked.csv) supersede that list for engineering review. Reconfirm exact MPNs and stock through LCSC before any approved order.
 
 ## Validation and release limitations
 

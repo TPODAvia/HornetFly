@@ -1,0 +1,9 @@
+Study,Prerequisite study,Additional references to review (all DNP),Release hold
+Two-channel input emulator,Inspection,D4 D5 D6 U19 U20 R55 R56,Independent protection and disconnect review. No cells. Verify polarity chain and residual drain
+Auxiliary regulator,Two-channel input emulator,U23 R67 R68 R69 R70 R71 C42 C43 D7 F1 U3 R19 R20 R21 C5 C6 C7 C8 C9,Input clamp and fuse coordination. Effective capacitance and stability. C10 absent. Dummy loads only
+Host branch,Auxiliary regulator,F2,4 A fuse and connector thermal review first. Check R45 and both J4 feed pins with load emulator
+Servo regulator,Two-channel input emulator,U24 R72 R73 R74 R75 R76 C44 C45 U4 R22 R23 R24 R33 C11 C12 C13 C14 C15,Independent output protection per harness. C16 absent. Verify transients with dummy loads. No servos
+LTE supply,Auxiliary regulator,U5 R25 R26 C17 C18 C19,Check effective capacitance and R46 drop with load emulator. U7 and R12 R13 remain absent
+Radar supply,Auxiliary regulator,U6 R27 R28 R34 C20 C21 C22,Verify voltage under transients. No module. Keep R29 R30 absent
+Current monitors,Host and LTE branches,U15 U16 C37 C38,Isolated logic fixture. Verify bus voltage and pull-ups then calibrate both shunts
+Propulsion design review only,Independent safety review,U18 Q11 Q13 R57 R58 R59 R60 R61 R63 C40 C41 D1,No assembly or operation. Requires independent cell protection and hard disable plus documented thermal and fault envelopes

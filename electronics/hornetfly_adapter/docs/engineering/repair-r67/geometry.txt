@@ -1,0 +1,68 @@
+Planar tracks 2886 vias 607
+FC_USB_DP track length 42.026 via (122.7, 120.99) nearest ground via (2.7735, (125.15, 119.69))
+F.Cu outside In1.Cu GND 0.5867 over VBAT_RAW 0.0 MULTILINESTRING ((122.7 120.99, 123 121.29), (123 121.29, 123 121.45245703732175))
+B.Cu outside In4.Cu GND 0.5505 over VBAT_RAW 0.0 LINESTRING (122.7 120.4395, 122.7 120.99)
+FC_USB_DM track length 42.482 via (123.58, 120.99) nearest ground via (2.0384, (125.15, 119.69))
+F.Cu outside In1.Cu GND 0.5505 over VBAT_RAW 0.0 LINESTRING (123.58 120.99, 123.969262 121.379262)
+B.Cu outside In4.Cu GND 0.5916 over VBAT_RAW 0.0 MULTILINESTRING ((123.58 120.78, 123.58 120.99), (123.31014043293514 120.51014043293513, 123.58 120.78))
+Midpoint region(s) [((144.493, 80.501, 158.28, 122.04), 335.757)]
+Midpoint region(s) [((144.505, 80.501, 159.428, 92.302), 112.645), ((144.2, 92.4, 155.642, 119.09), 210.084), ((144.2, 113.2, 155.325, 120.7), 24.17)]
+CELL_MID via (139.0, 88.35) in2,3 distance 6.292 6.682
+CELL_MID via (144.05, 114.3) in2,3 distance 2.97 0.225
+CELL_MID via (146.2, 107.21) in2,3 distance 0.0 0.0
+CELL_MID via (149.63, 93.86) in2,3 distance 0.0 0.0
+CELL_MID via (150.02, 94.47) in2,3 distance 0.0 0.0
+CELL_MID via (150.15, 121.24) in2,3 distance 0.0 0.54
+CELL_MID via (150.15, 121.85) in2,3 distance 0.0 1.15
+CELL_MID via (150.33, 93.86) in2,3 distance 0.0 0.0
+CELL_MID via (150.485, 118.305) in2,3 distance 0.0 0.0
+CELL_MID via (150.72, 94.47) in2,3 distance 0.0 0.0
+CELL_MID via (150.76, 121.24) in2,3 distance 0.0 0.54
+CELL_MID via (150.76, 121.85) in2,3 distance 0.0 1.15
+CELL_MID via (150.77, 118.8) in2,3 distance 0.0 0.0
+CELL_MID via (150.8, 83.8) in2,3 distance 0.0 0.0
+CELL_MID via (150.8, 84.6) in2,3 distance 0.0 0.0
+CELL_MID via (150.8, 85.4) in2,3 distance 0.0 0.0
+CELL_MID via (151.37, 121.24) in2,3 distance 0.0 0.54
+CELL_MID via (151.37, 121.85) in2,3 distance 0.0 1.15
+CELL_MID via (151.6, 83.8) in2,3 distance 0.0 0.0
+CELL_MID via (151.6, 84.6) in2,3 distance 0.0 0.0
+CELL_MID via (151.6, 85.4) in2,3 distance 0.0 0.0
+CELL_MID via (151.98, 121.24) in2,3 distance 0.0 0.54
+CELL_MID via (151.98, 121.85) in2,3 distance 0.0 1.15
+CELL_MID via (152.19, 101.51) in2,3 distance 0.0 0.0
+CELL_MID via (152.4, 83.8) in2,3 distance 0.0 0.0
+CELL_MID via (152.4, 84.6) in2,3 distance 0.0 0.0
+CELL_MID via (152.4, 85.4) in2,3 distance 0.0 0.0
+CELL_MID via (152.8, 91.05) in2,3 distance 0.0 0.0
+CELL_MID via (153.2, 83.8) in2,3 distance 0.0 0.0
+CELL_MID via (153.2, 84.6) in2,3 distance 0.0 0.0
+CELL_MID via (153.2, 85.4) in2,3 distance 0.0 0.0
+CELL_MID via (153.25, 91.5) in2,3 distance 0.0 0.0
+CELL_MID via (153.55, 90.95) in2,3 distance 0.0 0.0
+CELL_MID via (153.7, 91.95) in2,3 distance 0.0 0.0
+CELL_MID via (154.0, 83.8) in2,3 distance 0.0 0.0
+CELL_MID via (154.0, 84.6) in2,3 distance 0.0 0.0
+CELL_MID via (154.0, 85.4) in2,3 distance 0.0 0.0
+CELL_MID via (154.0, 91.4) in2,3 distance 0.0 0.0
+CELL_MID via (154.1, 90.65) in2,3 distance 0.0 0.0
+CELL_MID via (154.35, 91.95) in2,3 distance 0.0 0.0
+CELL_MID via (154.55, 91.1) in2,3 distance 0.0 0.0
+CELL_MID via (154.8, 119.95) in2,3 distance 0.0 0.0
+CELL_MID via (154.9, 91.65) in2,3 distance 0.0 0.0
+CELL_MID via (156.565, 125.935) in2,3 distance 5.443 5.455
+CELL_MID via (182.75, 109.85) in2,3 distance 25.937 27.246
+Y 93 midpoint span mm In2, In3 7.169 5.043
+Y 94 midpoint span mm In2, In3 6.753 7.257
+Y 96 midpoint span mm In2, In3 10.743 8.119
+Y 98 midpoint span mm In2, In3 7.499 7.308
+Y 100 midpoint span mm In2, In3 6.44 7.885
+Y 102 midpoint span mm In2, In3 6.475 9.02
+Y 104 midpoint span mm In2, In3 5.163 10.772
+Y 106 midpoint span mm In2, In3 9.318 9.765
+Y 108 midpoint span mm In2, In3 9.729 9.988
+Y 110 midpoint span mm In2, In3 9.425 10.655
+Y 112 midpoint span mm In2, In3 8.533 8.753
+Y 114 midpoint span mm In2, In3 4.728 10.011
+Y 116 midpoint span mm In2, In3 4.912 9.226
+Y 118 midpoint span mm In2, In3 6.796 5.625

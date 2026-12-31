@@ -1,0 +1,41 @@
+(footprint "Pi5_Active_Cooler_Blower_R56_REF"
+  (version 20241229)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (descr "Raspberry Pi 5 Active Cooler bare 30mm blower reference; three asymmetric screw bores, two R2 corners opposite outlet, and offset impeller; +X side discharge; verify hole diameters against actual fan.")
+  (fp_line (start -13 -15) (end 15 -15) (stroke (width 0.1) (type default)) (layer "User.2") (uuid "02fc111f-6c00-58d7-b484-da2c1f58a705"))
+		(fp_line (start 15 -15) (end 15 15) (stroke (width 0.1) (type default)) (layer "User.2") (uuid "723ce620-80c9-5b8b-81c8-3535a1756185"))
+		(fp_line (start 15 15) (end -13 15) (stroke (width 0.1) (type default)) (layer "User.2") (uuid "e233b675-54f0-5c16-93df-337838d791fd"))
+		(fp_line (start -15 13) (end -15 -13) (stroke (width 0.1) (type default)) (layer "User.2") (uuid "ea2cfd82-b3c5-5d12-9140-a5736ce549cd"))
+		(fp_arc (start -13 15) (mid -14.414214 14.414214) (end -15 13) (stroke (width 0.1) (type default)) (layer "User.2") (uuid "54dc01df-e6f0-56b6-ad26-5f27d45b3027"))
+		(fp_arc (start -15 -13) (mid -14.414214 -14.414214) (end -13 -15) (stroke (width 0.1) (type default)) (layer "User.2") (uuid "f2cdc681-c3d8-5ab7-9eaa-6eb69e2cc925"))
+  (model "${KIPRJMOD}/3d/Pi5_Active_Cooler_Blower_R56_REF.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+	(model "${KIPRJMOD}/3d/REV47_Power_Solder_Stubs_REF.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+	(model "${KIPRJMOD}/3d/REV56_Blower_Exit_Stubs_REF.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+
+  (fp_circle (center 10.95 -13.3) (end 12.45 -13.3) (stroke (width 0.1) (type default)) (fill no) (layer "User.2") (uuid "547a9ea0-6afd-49c4-ace1-df818cd8c234"))
+  (fp_circle (center -12 -12.5) (end -10.5 -12.5) (stroke (width 0.1) (type default)) (fill no) (layer "User.2") (uuid "efeac581-cb5d-48ab-9723-ee27bc4ebcb5"))
+  (fp_circle (center -12 12.5) (end -10.5 12.5) (stroke (width 0.1) (type default)) (fill no) (layer "User.2") (uuid "0955ce38-36cc-4521-994b-33386f864550"))
+  (fp_circle (center 0.6 -0.6) (end 11.2 -0.6) (stroke (width 0.1) (type default)) (fill no) (layer "User.2") (uuid "048c0c92-b39a-4cab-96ed-4a9334815e6d"))
+  (fp_line (start 15 -8) (end 18 -8) (stroke (width 0.15) (type default)) (layer "User.2") (uuid "fe0e89df-28a8-4206-a0b5-516c116aa8b2"))
+  (fp_line (start 15 10.8) (end 18 10.8) (stroke (width 0.15) (type default)) (layer "User.2") (uuid "e49e044e-9eaf-4cc4-9e6f-0beff7e4a504"))
+)

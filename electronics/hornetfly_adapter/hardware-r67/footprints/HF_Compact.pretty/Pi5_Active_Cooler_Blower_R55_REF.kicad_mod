@@ -1,0 +1,46 @@
+(footprint "Pi5_Active_Cooler_Blower_R55_REF"
+  (version 20241229)
+  (generator "pcbnew")
+  (layer "F.Cu")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (descr "Raspberry Pi 5 Active Cooler bare 30mm blower reference; three asymmetric screw bores and offset impeller; +X side discharge; verify hole diameters against actual fan.")
+  (fp_rect
+    (start -15 -15)
+    (end 15 15)
+    (stroke
+      (width 0.1)
+      (type default)
+    )
+    (fill none)
+    (layer "User.2")
+    (uuid "b00d71a3-aeeb-5c4c-90ea-d72fc72dcbdd")
+  )
+  (model "${KIPRJMOD}/3d/Pi5_Active_Cooler_Blower_R55_REF.step"
+    (offset
+      (xyz 0 0 0)
+    )
+    (scale
+      (xyz 1 1 1)
+    )
+    (rotate
+      (xyz 0 0 0)
+    )
+  )
+	(model "${KIPRJMOD}/3d/REV47_Power_Solder_Stubs_REF.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+	(model "${KIPRJMOD}/3d/REV55_Blower_Exit_Stubs_REF.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+
+  (fp_circle (center 10.95 -13.3) (end 12.45 -13.3) (stroke (width 0.1) (type default)) (fill no) (layer "User.2") (uuid "547a9ea0-6afd-49c4-ace1-df818cd8c234"))
+  (fp_circle (center -12 -12.5) (end -10.5 -12.5) (stroke (width 0.1) (type default)) (fill no) (layer "User.2") (uuid "efeac581-cb5d-48ab-9723-ee27bc4ebcb5"))
+  (fp_circle (center -12 12.5) (end -10.5 12.5) (stroke (width 0.1) (type default)) (fill no) (layer "User.2") (uuid "0955ce38-36cc-4521-994b-33386f864550"))
+  (fp_circle (center 0.6 -0.6) (end 11.2 -0.6) (stroke (width 0.1) (type default)) (fill no) (layer "User.2") (uuid "048c0c92-b39a-4cab-96ed-4a9334815e6d"))
+  (fp_line (start 15 -8) (end 18 -8) (stroke (width 0.15) (type default)) (layer "User.2") (uuid "fe0e89df-28a8-4206-a0b5-516c116aa8b2"))
+  (fp_line (start 15 10.8) (end 18 10.8) (stroke (width 0.15) (type default)) (layer "User.2") (uuid "e49e044e-9eaf-4cc4-9e6f-0beff7e4a504"))
+)

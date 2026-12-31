@@ -1,23 +1,15 @@
-> **LCSC-only follow-up:** [Current revision and unresolved blockers](docs/hardware/lcsc_only_review.md). Earlier sourcing figures, retained resistor values and native validation below describe the preceding revision; they are historical where superseded. No non-LCSC procurement is authorized. Native KiCad validation was rerun on the current board.
-
 # HornetFly Adapter
 
-HornetFly is a six-layer carrier PCB for the Orange Pi companion computer, MicoAir flight controller, LTE module, and peripheral interfaces.
+**R67 is an inspection revision on engineering hold.** Open the [R67 KiCad 10 project](hardware-r67/HornetFly_Adapter.kicad_pro). Its saved and refilled boards pass ERC, DRC and schematic parity checks. The default assembly cannot power the aircraft. Keep cells and motors disconnected.
 
-| Start here | File |
+| R67 | Files |
 |---|---|
-| Edit the design | [KiCad project](hardware/HornetFly_Adapter.kicad_pro) |
-| Review the parts | [LCSC purchasing BOM](manufacturing/BOM/Purchasing_BOM.csv) |
-| Inspect the mechanical assembly | [Seven-group STEP](mechanical/assembly/HornetFly_Sourcing_Grouped.step) |
-| Review the quote scope | [RFQ ZIP](manufacturing.zip) and [procurement guide](docs/manufacturing/procurement.md) |
-| Explore the design | [Documentation](docs/README.md) |
-| Review recent repairs | [Component decisions](docs/hardware/component_substitutions.md) and [socket compatibility](docs/hardware/connector_compatibility.md) |
-| Follow project history | [Changelog](docs/project/CHANGELOG.md) and [engineering history](docs/engineering/history/README.md) |
+| Review corrections and remaining risks | [Repair record](docs/engineering/repair-r67/README.md) · [Annotated layout](docs/engineering/repair-r67/layout.pdf) · [Schematic PDF](docs/engineering/repair-r67/schematic.pdf) |
+| Inspect the design | [PCB](hardware-r67/HornetFly_Adapter.kicad_pcb) · [Schematic](hardware-r67/HornetFly_Adapter.kicad_sch) · [Design inputs](hardware-r67/design-intake.md) |
+| Check population | [All references](docs/engineering/repair-r67/population.csv) · [Inspection BOM](docs/engineering/repair-r67/inspection-bom.csv) · [DFM constraints](docs/engineering/repair-r67/dfm-only/README.md) |
+| Verify the snapshot | Run `python3 docs/engineering/repair-r67/verify.py` from this directory |
+| Review power and fabrication | [Power domains](docs/architecture/power_domains.md) · [Stackup](docs/hardware/pcb_stackup.md) |
 
-## Current status
+The [R66 project](hardware/HornetFly_Adapter.kicad_pro) and [original audit](docs/engineering/review-2026-12-31/README.md) are retained for comparison. The manufacturing directory, grouped mechanical assembly and earlier procurement documentation describe prior work. Do not use them to order, assemble or qualify R67. LCSC remains the only approved sourcing channel. No order has been authorized.
 
-KiCad 9.0.8 reports three courtyard errors involving H6/F1, H6/D7, and H7/U11. The saved design has zero warnings, unconnected pads, ERC findings, or schematic parity issues.
-
-The board remains on engineering hold. The Gerber and assembly exports are for quotation and design-for-manufacturing review.
-
-[Contribution guide](docs/project/CONTRIBUTING.md) · [Licensing](docs/project/LICENSE_STATUS.md)
+[Documentation](docs/README.md) · [Changelog](docs/project/CHANGELOG.md) · [Contribution guide](docs/project/CONTRIBUTING.md) · [Licensing](docs/project/LICENSE_STATUS.md)

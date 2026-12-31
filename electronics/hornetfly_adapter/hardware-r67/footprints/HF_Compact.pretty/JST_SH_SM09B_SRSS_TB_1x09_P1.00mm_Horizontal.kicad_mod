@@ -1,0 +1,177 @@
+(footprint "JST_SH_SM09B_SRSS_TB_1x09_P1.00mm_Horizontal"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "JST SH 1.0 mm, side entry; upstream KiCad land pattern. Verify current and actual cable pinout.")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7f30595f-e8e9-5ffc-ade6-d5bb80b518eb")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "JST_SH_SM09B_SRSS_TB_1x09_P1.00mm_Horizontal"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "40587ad6-93fa-5d1c-8efb-788da952a8c6")
+		(effects
+			(font
+				(size 0.65 0.65)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8e14ac7-5405-442a-9713-263f7e7a09b9")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc7e1572-29b6-47ac-80a5-c9b3acbf93aa")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_rect
+		(start -6.4 -3.28)
+		(end 6.4 3.28)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f482974c-617b-4737-b089-3d3e7d63dbe4")
+	)
+	(fp_rect
+		(start -5.5 -1.675)
+		(end 5.5 2.575)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "e9dd3ee4-45f8-4a97-b2d5-59d07195d7cd")
+	)
+	(fp_circle
+		(center -4 -3.02)
+		(end -3.87 -3.02)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "8048f2f6-a320-598c-badb-c9d14843466b")
+	)
+	(pad "1" smd roundrect
+		(at -4 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "569e1d61-c34a-4c53-bc87-af36623d46d7")
+	)
+	(pad "2" smd roundrect
+		(at -3 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "e71e0ef5-bebf-4ba9-bf43-5032d635dcd0")
+	)
+	(pad "3" smd roundrect
+		(at -2 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "639f7d54-1ec4-4a46-adf3-b5377c091a41")
+	)
+	(pad "4" smd roundrect
+		(at -1 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "14b1c879-9b61-43c4-8445-90b0b90e1f7e")
+	)
+	(pad "5" smd roundrect
+		(at 0 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "16c0bf10-43ff-4f86-92dc-c8cee8ccb511")
+	)
+	(pad "6" smd roundrect
+		(at 1 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "b5781807-4a50-4788-87d5-073d047cb9eb")
+	)
+	(pad "7" smd roundrect
+		(at 2 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9c56572b-4c07-444f-af35-3d2e9bd8eb29")
+	)
+	(pad "8" smd roundrect
+		(at 3 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "174a0fec-1375-4a92-83a9-cd0e82dd9521")
+	)
+	(pad "9" smd roundrect
+		(at 4 -2)
+		(size 0.6 1.55)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "a70e8207-08c7-44e9-8b55-c40078824098")
+	)
+	(pad "MP" smd roundrect
+		(at -5.3 1.875)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "05b1cec2-97dd-4f3e-8c95-4aac929fd99c")
+	)
+	(pad "MP" smd roundrect
+		(at 5.3 1.875)
+		(size 1.2 1.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "1ab20dca-adca-483e-a6e7-b4e59cbfbfd0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/JST_SH_SM09B_SRSS_TB_1x09_P1.00mm_Horizontal_REF.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

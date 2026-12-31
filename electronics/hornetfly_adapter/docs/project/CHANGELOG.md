@@ -1,5 +1,15 @@
 # Changelog
 
+## Rev67 — Unreleased
+
+- Keep the R67 inspection project in [hardware-r67](../../hardware-r67/) alongside the R66 production baseline. See the [repair record](../engineering/repair-r67/README.md) for native checks and outstanding qualification work.
+- Repair mounting, power distribution, sensing and USB routing. Add three copper test points. Keep seven additional parts unpopulated. No new purchased components.
+- Keep propulsion on board and unqualified. The generated plots and inspection population are for engineering review only.
+
+## Rev66 — Production file baseline
+
+The annotated tag `hornetfly-adapter-r66` marks commit `75b2c89`. Its `manufacturing.zip` contains the R66 Gerbers and a BOM with 67 main lines (985 pieces), including ten U7 socket strips, plus a separate optional line for 565 crimp contacts. The standalone CSV at that commit contains 64 lines (975 pieces) and omits the sockets and contacts. Use the original archive when tracing the submitted files. The tag records file history and confers no electrical or flight qualification.
+
 ## Rev66 — Systematic routing reconstruction and DRC resolution
 
 - Reduced reported width findings to 186 and open connections to 83. Reconstructed the LiDAR power net and repaired SPI and UART branches.

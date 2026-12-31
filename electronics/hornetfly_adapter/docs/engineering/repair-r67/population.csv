@@ -1,0 +1,203 @@
+Reference,Disposition,Value,MPN in legacy RFQ,LCSC in legacy RFQ,Footprint,Sheet
+C1,Inspection,100nF,GRM188R71C104KA01D,C45000,Capacitor_SMD:C_0603_1608Metric,Blower control and tachometer
+C2,Inspection,10uF,GRM21BR71A106KE51L,C86038,Capacitor_SMD:C_0805_2012Metric,Blower control and tachometer
+C3,DNP,2.2uF,TCC0603X7R225K160CT,C5360821,HF_Compact:Radar_C_0603,XM125 radar and debug
+C4,DNP,2.2uF,TCC0603X7R225K160CT,C5360821,HF_Compact:Radar_C_0603,XM125 radar and debug
+C5,DNP,10uF 50V,GCM32EC71H106KA03L,C126612,HF_Compact:R20_C1210,Regulated power distribution
+C6,DNP,10uF 50V,GCM32EC71H106KA03L,C126612,HF_Compact:R20_C1210,Regulated power distribution
+C7,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C8,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C9,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C10,DNP,22pF,CL10C220JB8NNNC,C1653,HF_Compact:R20_C0603,Regulated power distribution
+C11,DNP,10uF 50V,GCM32EC71H106KA03L,C126612,HF_Compact:R20_C1210,Regulated power distribution
+C12,DNP,10uF 50V,GCM32EC71H106KA03L,C126612,HF_Compact:R20_C1210,Regulated power distribution
+C13,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C14,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C15,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C16,DNP,22pF,CL10C220JB8NNNC,C1653,HF_Compact:R20_C0603,Regulated power distribution
+C17,DNP,10uF,GRM21BR71A106KE51L,C86038,HF_Compact:R20_C0805,Regulated power distribution
+C18,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C19,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C20,DNP,10uF,GRM21BR71A106KE51L,C86038,HF_Compact:R20_C0805,Regulated power distribution
+C21,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C22,DNP,47uF 10V,GRM32ER71A476ME15K,C3909083,HF_Compact:R20_C1210,Regulated power distribution
+C23,DNP,1uF 10V X7R,CL10B105KP8NNNC,C95843,HF_Compact:Standby_C0603_Board1,Deep Sleep and switched peripheral supplies
+C24,DNP,1uF 10V X7R,CL10B105KP8NNNC,C95843,HF_Compact:Standby_C0603_Board2,Deep Sleep and switched peripheral supplies
+C27,DNP,100nF 16V X7R,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603_Board3,Integrated airspeed sensor
+C28,DNP,2.2uF 16V X7R,TCC0603X7R225K160CT,C5360821,HF_Compact:Standby_C0603_Board4,Integrated airspeed sensor
+C29,DNP,2.2uF 16V X7R,TCC0603X7R225K160CT,C5360821,HF_Compact:Standby_C0603_Board4,Integrated airspeed sensor
+C30,DNP,100nF 16V X7R,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603_Board4,Integrated airspeed sensor
+C31,DNP,100nF 16V X7R,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603_Board4,Integrated airspeed sensor
+C32,DNP,100nF 16V,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603,"Battery, current and temperature monitoring"
+C33,DNP,100nF 16V,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603_Board5,"Battery, current and temperature monitoring"
+C34,DNP,100nF 16V,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603_Board5,"Battery, current and temperature monitoring"
+C35,DNP,2.2uF 16V,TCC0603X7R225K160CT,C5360821,HF_Compact:Standby_C0603_Board5,"Battery, current and temperature monitoring"
+C36,DNP,2.2uF 10V,TCC0603X7R225K160CT,C5360821,HF_Compact:Standby_C0603,"Battery, current and temperature monitoring"
+C37,DNP,100nF 16V,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603,"Battery, current and temperature monitoring"
+C38,DNP,100nF 16V,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603_Board6,"Battery, current and temperature monitoring"
+C39,DNP,100nF 16V,GRM188R71C104KA01D,C45000,HF_Compact:Standby_C0603,"Battery, current and temperature monitoring"
+C40,DNP,220nF 25V X7R,GCM188R71E224KA55D,C161217,HF_Compact:Standby_C0603_Board7,Battery input and propulsion protection
+C41,DNP,100nF 50V X7R,GRM188R71H104KA93D,C77055,HF_Compact:Standby_C0603_Board4,Battery input and propulsion protection
+C42,DNP,100nF 50V X7R,GRM188R71H104KA93D,C77055,HF_Compact:Standby_C0603,Battery input and propulsion protection
+C43,DNP,10nF 50V X7R,GRM188R71H103KA01D,C77053,HF_Compact:Standby_C0603,Battery input and propulsion protection
+C44,DNP,100nF 50V X7R,GRM188R71H104KA93D,C77055,HF_Compact:Standby_C0603,Battery input and propulsion protection
+C45,DNP,10nF 50V X7R,GRM188R71H103KA01D,C77053,HF_Compact:Standby_C0603,Battery input and propulsion protection
+D1,DNP,BZT52C15,BZT52C15-7-F,C177014,HF_Compact:Standby_SOD123_KA_Board1,Deep Sleep and switched peripheral supplies
+D2,DNP,Red LED,LTST-C190KRKT,C94869,HF_Compact:ASPD_LED0603_AK_Board1,Integrated airspeed sensor
+D3,DNP,1N5819HW-7-F,1N5819HW-7-F,C82544,HF_Compact:Telemetry_Schottky_SOD123_KA,"Battery, current and temperature monitoring"
+D4,DNP,1N5819HW-7-F,1N5819HW-7-F,C82544,HF_Compact:Telemetry_Schottky_SOD123_KA_Board1,Battery input and propulsion protection
+D5,DNP,1N5819HW-7-F,1N5819HW-7-F,C82544,HF_Compact:Telemetry_Schottky_SOD123_KA_Board1,Battery input and propulsion protection
+D6,DNP,SMBJ16CA,SMBJ16CA,C151255,HF_Compact:Rev48_SMB_DO214AA_REVIEW_Board1,Battery input and propulsion protection
+D7,DNP,SMBJ10CA,SMBJ10CA,C83278,HF_Compact:Rev48_SMB_DO214AA_REVIEW,Battery input and propulsion protection
+F1,DNP,6.3A fuse candidate,045106.3MRL,C178982,HF_Compact:R20_Fuse2410_Board1,Regulated power distribution
+F2,DNP,4A fuse candidate,0451004.MRL,C27515,HF_Compact:Littelfuse_451_2410_F2,Regulated power distribution
+H1,PCB feature,M3_CASE_PTH,,,HF_Compact:Case_Mount_M3_3.2mm_PTH,Chassis and mounting hardware
+H2,PCB feature,M3_CASE_PTH,,,HF_Compact:Case_Mount_M3_3.2mm_PTH,Chassis and mounting hardware
+H3,PCB feature,M3_CASE_PTH,,,HF_Compact:Case_Mount_M3_3.2mm_PTH,Chassis and mounting hardware
+H4,PCB feature,M3_CASE_PTH,,,HF_Compact:Case_Mount_M3_3.2mm_PTH,Chassis and mounting hardware
+H5,PCB feature,M3_CASE_PTH,,,HF_Compact:Case_Mount_M3_3.2mm_PTH,Chassis and mounting hardware
+H6,PCB feature,M3_CASE_PTH,,,HF_Compact:Case_Mount_M3_3.2mm_PTH,Chassis and mounting hardware
+H7,PCB feature,M3_CASE_PTH,,,HF_Compact:Case_Mount_M3_3.2mm_PTH,Chassis and mounting hardware
+J1,Inspection,JST SH fan,SM04B-SRSS-TB(LF)(SN),C160404,HF_Compact:JST_SH_SM04B_SRSS_TB_1x04_P1.00mm_Horizontal,Blower control and tachometer
+J2,Inspection,FC branch in,SM04B-SRSS-TB(LF)(SN),C160404,HF_Compact:JST_SH_SM04B_SRSS_TB_1x04_P1.00mm_Horizontal,Integrated airspeed sensor
+J4,Inspection,Orange Pi 40-pin SMT socket,SSW-120-22-G-D-VS,C5761919,HF_Compact:OPI_2x20_Socket_SMD_P2.54mm,Orange Pi and flight-controller interfaces
+J5,Inspection,FC 6-pin harness C1,SM06B-SRSS-TB(LF)(SN),C160405,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal,Orange Pi and flight-controller interfaces
+J6,Inspection,TMF8829 1 SPI,SM07B-SRSS-TB(LF)(SN),C160406,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal,LiDAR and LTE interfaces
+J7,Inspection,TMF8829 2 SPI,SM07B-SRSS-TB(LF)(SN),C160406,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal,LiDAR and LTE interfaces
+J8,Inspection,TMF8829 3 SPI,SM07B-SRSS-TB(LF)(SN),C160406,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal,LiDAR and LTE interfaces
+J9,Inspection,TMF8829 4 SPI,SM07B-SRSS-TB(LF)(SN),C160406,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal,LiDAR and LTE interfaces
+J10,Inspection,Servo 1,SM03B-SRSS-TB(LF)(SN),C160403,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal,Servo and buzzer interfaces
+J11,Inspection,Servo 2,SM03B-SRSS-TB(LF)(SN),C160403,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal,Servo and buzzer interfaces
+J12,Inspection,Servo 3,SM03B-SRSS-TB(LF)(SN),C160403,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal,Servo and buzzer interfaces
+J13,Inspection,Servo 4,SM03B-SRSS-TB(LF)(SN),C160403,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal,Servo and buzzer interfaces
+J16,Inspection,Finder 2,SM03B-SRSS-TB(LF)(SN),C160403,HF_Compact:JST_SH_SM03B_SRSS_TB_1x03_P1.00mm_Horizontal,Servo and buzzer interfaces
+J17,PCB feature,CELL 1 1S INPUT,,,HF_Compact:R22_Battery_Wire_Pads,Regulated power distribution
+J19,Inspection,SPI3 expansion,SM07B-SRSS-TB(LF)(SN),C160406,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal,External expansion and service connectors
+J22,Inspection,I2S expansion,SM06B-SRSS-TB(LF)(SN),C160405,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal_Board1,External expansion and service connectors
+J23,Inspection,FC SERVICE,SM07B-SRSS-TB(LF)(SN),C160406,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal,External expansion and service connectors
+J24,Inspection,GIMBAL / FC UART8,SM04B-SRSS-TB(LF)(SN),C160404,HF_Compact:JST_SH_SM04B_SRSS_TB_1x04_P1.00mm_Horizontal,External expansion and service connectors
+J25,Inspection,LTE SERVICE,SM06B-SRSS-TB(LF)(SN),C160405,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal,External expansion and service connectors
+J26,Inspection,FC 6-pin harness C2,SM06B-SRSS-TB(LF)(SN),C160405,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal,Orange Pi and flight-controller interfaces
+J27,Inspection,FC 6-pin harness C3,SM06B-SRSS-TB(LF)(SN),C160405,HF_Compact:JST_SH_SM06B_SRSS_TB_1x06_P1.00mm_Horizontal,Orange Pi and flight-controller interfaces
+J28,PCB feature,CELL 2 1S INPUT,,,HF_Compact:Standby_Cell2_Pads_Board1,Deep Sleep and switched peripheral supplies
+J29,PCB feature,FC SWITCHED OUT - BENCH ONLY,,,HF_Compact:Standby_FC_Pads_Board1,Deep Sleep and switched peripheral supplies
+J30,PCB feature,OPEN = RUN; CLOSE = BENCH SLEEP ENABLE,,,HF_Compact:Standby_Service_Pads_Board1,Deep Sleep and switched peripheral supplies
+J31,Inspection,OP EXP A UART0 I2C,SM07B-SRSS-TB(LF)(SN),C160406,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal,External expansion and service connectors
+J32,Inspection,OP EXP B UART1 I2C GPIO,SM07B-SRSS-TB(LF)(SN),C160406,HF_Compact:JST_SH_SM07B_SRSS_TB_1x07_P1.00mm_Horizontal,External expansion and service connectors
+Q1,Inspection,AO3400A,AO3400A,C20917,Package_TO_SOT_SMD:SOT-23,Blower control and tachometer
+Q2,Inspection,AO3400A,AO3400A,C20917,Package_TO_SOT_SMD:SOT-23,Blower control and tachometer
+Q3,DNP,AO3400A,AO3400A,C20917,HF_Compact:Standby_SOT23_GSD_Board1,Deep Sleep and switched peripheral supplies
+Q4,DNP,AO3400A,AO3400A,C20917,HF_Compact:Standby_SOT23_GSD_Board2,Deep Sleep and switched peripheral supplies
+Q5,DNP,AO3400A,AO3400A,C20917,HF_Compact:Standby_SOT23_GSD_Board3,Deep Sleep and switched peripheral supplies
+Q6,DNP,AO3400A,AO3400A,C20917,HF_Compact:Standby_SOT23_GSD_Board2,Deep Sleep and switched peripheral supplies
+Q7,DNP,AO3400A,AO3400A,C20917,HF_Compact:Standby_SOT23_GSD_Board4,Deep Sleep and switched peripheral supplies
+Q11,DNP,IQD005N04NM6SC,IQD005N04NM6SCATMA1,C42231658,HF_Compact:PG_WHSON_8_U02_SourceDown,Battery input and propulsion protection
+Q13,DNP,IQD005N04NM6SC,IQD005N04NM6SCATMA1,C42231658,HF_Compact:PG_WHSON_8_U02_SourceDown,Battery input and propulsion protection
+R1,Inspection,100R,RC0603FR-07100RL,C105588,Resistor_SMD:R_0603_1608Metric,Blower control and tachometer
+R2,Inspection,100k,RC0603FR-07100KL,C14675,Resistor_SMD:R_0603_1608Metric,Blower control and tachometer
+R3,DNP,10k,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,Blower control and tachometer
+R4,Inspection,100k,RC0603FR-07100KL,C14675,Resistor_SMD:R_0603_1608Metric,Blower control and tachometer
+R5,DNP,10k,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,Blower control and tachometer
+R6,Inspection,10k,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,Blower control and tachometer
+R7,DNP,0R,RC0603JR-070RL,C95177,Resistor_SMD:R_0603_1608Metric,Integrated airspeed sensor
+R8,DNP,0R,RC0603JR-070RL,C95177,Resistor_SMD:R_0603_1608Metric,Integrated airspeed sensor
+R9,DNP,0R,RC0603JR-070RL,C95177,Resistor_SMD:R_0603_1608Metric,Integrated airspeed sensor
+R10,DNP,0R,RC0603JR-070RL,C95177,Resistor_SMD:R_0603_1608Metric,Orange Pi and flight-controller interfaces
+R11,DNP,0R,RC0603JR-070RL,C95177,Resistor_SMD:R_0603_1608Metric,Orange Pi and flight-controller interfaces
+R12,DNP,0R,RC0603JR-070RL,C95177,Resistor_SMD:R_0603_1608Metric,LiDAR and LTE interfaces
+R13,DNP,0R,RC0603JR-070RL,C95177,Resistor_SMD:R_0603_1608Metric,LiDAR and LTE interfaces
+R14,DNP,10k,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,LiDAR and LTE interfaces
+R15,DNP,10k,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,LiDAR and LTE interfaces
+R16,DNP,10k,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,LiDAR and LTE interfaces
+R17,DNP,10k,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,LiDAR and LTE interfaces
+R18,DNP,100k,RC0603FR-07100KL,C14675,Resistor_SMD:R_0603_1608Metric,LiDAR and LTE interfaces
+R19,DNP,100k,RC0603FR-07100KL,C14675,HF_Compact:R20_R0603,Regulated power distribution
+R20,DNP,24.9k,RC0603FR-0724K9L,C137761,HF_Compact:R20_R0603,Regulated power distribution
+R21,DNP,15.8k,RC0603FR-0715K8L,C155689,HF_Compact:R20_R0603,Regulated power distribution
+R22,DNP,100k,RC0603FR-07100KL,C14675,HF_Compact:R20_R0603,Regulated power distribution
+R23,DNP,24.9k,RC0603FR-0724K9L,C137761,HF_Compact:R20_R0603,Regulated power distribution
+R24,DNP,15.8k,RC0603FR-0715K8L,C155689,HF_Compact:R20_R0603,Regulated power distribution
+R25,DNP,1.33M,RC0603FR-071M33L,C482628,HF_Compact:R20_R0603,Regulated power distribution
+R26,DNP,200k,RT0603BRD07200KL,C728585,HF_Compact:R20_R0603,Regulated power distribution
+R27,DNP,1.13M,RC0603FR-071M13L,C482614,HF_Compact:R20_R0603,Regulated power distribution
+R28,DNP,210k,RT0603BRD07210KL,C861223,HF_Compact:R20_R0603,Regulated power distribution
+R29,DNP,LiDAR 3V3 select DNP,RC1206JR-070RL,C108081,HF_Compact:R20_Link1206,Regulated power distribution
+R30,DNP,LiDAR 5V select DNP,RC1206JR-070RL,C108081,HF_Compact:R20_Link1206,Regulated power distribution
+R31,DNP,100k,RC0603FR-07100KL,C14675,HF_Compact:Standby_R0603_Board1,Deep Sleep and switched peripheral supplies
+R32,DNP,100k,RC0603FR-07100KL,C14675,HF_Compact:Standby_R0603_Board2,Deep Sleep and switched peripheral supplies
+R33,DNP,47k,RC0603FR-0747KL,C105579,HF_Compact:Standby_R0603_Board3,Deep Sleep and switched peripheral supplies
+R34,DNP,47k,RC0603FR-0747KL,C105579,HF_Compact:Standby_R0603_Board4,Deep Sleep and switched peripheral supplies
+R35,DNP,47k,RC0603FR-0747KL,C105579,HF_Compact:Standby_R0603_Board5,Deep Sleep and switched peripheral supplies
+R36,DNP,47k,RC0603FR-0747KL,C105579,HF_Compact:Standby_R0603_Board5,Deep Sleep and switched peripheral supplies
+R40,DNP,4.7k,RC0603FR-074K7L,C99782,HF_Compact:Standby_R0603_Board6,Integrated airspeed sensor
+R41,DNP,4.7k,RC0603FR-074K7L,C99782,HF_Compact:Standby_R0603_Board7,Integrated airspeed sensor
+R42,DNP,4.7k,RC0603FR-074K7L,C99782,HF_Compact:Standby_R0603_Board7,Integrated airspeed sensor
+R43,DNP,4.7k,RC0603FR-074K7L,C99782,HF_Compact:Standby_R0603_Board7,Integrated airspeed sensor
+R44,DNP,2.2k,RC0603FR-072K2L,C114662,HF_Compact:Standby_R0603_Board7,Integrated airspeed sensor
+R45,Inspection,WSLP2512R0100FEA 10mR 1% 3W,WSLP2512R0100FEA,C241862,HF_Compact:Telemetry_Shunt_2512_Board1,"Battery, current and temperature monitoring"
+R46,Inspection,WSLP2512R0100FEA 10mR 1% 3W,WSLP2512R0100FEA,C241862,HF_Compact:Telemetry_Shunt_2512,"Battery, current and temperature monitoring"
+R47,DNP,100R,RC0603FR-07100RL,C105588,HF_Compact:Standby_R0603_Board8,"Battery, current and temperature monitoring"
+R48,DNP,100R,RC0603FR-07100RL,C105588,HF_Compact:Standby_R0603_Board8,"Battery, current and temperature monitoring"
+R49,DNP,100R,RC0603FR-07100RL,C105588,HF_Compact:Standby_R0603,"Battery, current and temperature monitoring"
+R50,DNP,100R,RC0603FR-07100RL,C105588,HF_Compact:Standby_R0603_Board8,"Battery, current and temperature monitoring"
+R52,DNP,4.7k,RC0603FR-074K7L,C99782,HF_Compact:Standby_R0603,"Battery, current and temperature monitoring"
+R53,DNP,4.7k,RC0603FR-074K7L,C99782,HF_Compact:Standby_R0603_Board8,"Battery, current and temperature monitoring"
+R54,DNP,0R GIMBAL 5V DNP,RC1206JR-070RL,C108081,HF_Compact:R20_Link1206,External expansion and service connectors
+R55,DNP,270R 0.5W,RC1206FR-7W270RL,C859158,HF_Compact:R20_Link1206,Battery input and propulsion protection
+R56,DNP,270R 0.5W,RC1206FR-7W270RL,C859158,HF_Compact:R20_Link1206,Battery input and propulsion protection
+R57,DNP,30.1k 0.1%,RT0603BRD0730K1L,C705764,HF_Compact:Standby_R0603_Board9,Battery input and propulsion protection
+R58,DNP,10k 0.1%,RT0603BRD0710KL,C95204,HF_Compact:Standby_R0603_Board9,Battery input and propulsion protection
+R59,DNP,66.5k 0.1%,RT0603BRD0766K5L,C861515,HF_Compact:Standby_R0603_Board7,Battery input and propulsion protection
+R60,DNP,10k 0.1%,RT0603BRD0710KL,C95204,HF_Compact:Standby_R0603_Board7,Battery input and propulsion protection
+R61,DNP,10R,RC0603FR-0710RL,C109318,HF_Compact:Standby_R0603,Battery input and propulsion protection
+R63,DNP,10R,RC0603FR-0710RL,C109318,HF_Compact:Standby_R0603_Board9,Battery input and propulsion protection
+R65,DNP,820R 0.25W,RC1206FR-07820RL,C137231,HF_Compact:R20_Link1206,Battery input and propulsion protection
+R66,DNP,820R 0.25W,RC1206FR-07820RL,C137231,HF_Compact:R20_Link1206,Battery input and propulsion protection
+R67,DNP,360k 1%,RC0603FR-07360KL,C137740,HF_Compact:Standby_R0603,Battery input and propulsion protection
+R68,DNP,100k 1%,RC0603FR-07100KL,C14675,HF_Compact:Standby_R0603_Board10,Battery input and propulsion protection
+R69,DNP,698k 1%,ARG03FTC6983,C218123,HF_Compact:Standby_R0603,Battery input and propulsion protection
+R70,DNP,100k 1%,RC0603FR-07100KL,C14675,HF_Compact:Standby_R0603,Battery input and propulsion protection
+R71,DNP,750R 1%,RC0603FR-07750RL,C114635,HF_Compact:Standby_R0603_Board11,Battery input and propulsion protection
+R72,DNP,360k 1%,RC0603FR-07360KL,C137740,HF_Compact:Standby_R0603,Battery input and propulsion protection
+R73,DNP,100k 1%,RC0603FR-07100KL,C14675,HF_Compact:Standby_R0603_Board12,Battery input and propulsion protection
+R74,DNP,698k 1%,ARG03FTC6983,C218123,HF_Compact:Standby_R0603,Battery input and propulsion protection
+R75,DNP,100k 1%,RC0603FR-07100KL,C14675,HF_Compact:Standby_R0603,Battery input and propulsion protection
+R76,DNP,750R 1%,RC0603FR-07750RL,C114635,HF_Compact:Standby_R0603,Battery input and propulsion protection
+R77,DNP,0R CHASSIS BOND DNP,RC1206JR-070RL,C108081,HF_Compact:R20_Link1206,Chassis and mounting hardware
+TP1,PCB feature,5 V in,,,HF_Compact:ProbePad_1.0mm,Blower control and tachometer
+TP2,PCB feature,Return,,,HF_Compact:ProbePad_1.0mm,Blower control and tachometer
+TP3,PCB feature,PWM in,,,HF_Compact:ProbePad_1.0mm,Blower control and tachometer
+TP4,PCB feature,Raw tach,,,HF_Compact:ProbePad_1.0mm,Blower control and tachometer
+TP5,PCB feature,Tach out,,,HF_Compact:ProbePad_1.0mm,Blower control and tachometer
+TP6,PCB feature,3.3 V ref,,,HF_Compact:ProbePad_1.0mm,Blower control and tachometer
+TP7,PCB feature,Probe,,,HF_Compact:ProbePad_1.0mm_Radar,XM125 radar and debug
+TP8,PCB feature,Probe,,,HF_Compact:ProbePad_1.0mm_Radar,XM125 radar and debug
+TP9,PCB feature,Probe,,,HF_Compact:ProbePad_1.0mm_Radar,XM125 radar and debug
+TP10,PCB feature,Probe,,,HF_Compact:ProbePad_1.0mm_Radar,XM125 radar and debug
+TP11,PCB feature,Probe,,,HF_Compact:ProbePad_1.0mm_Radar,XM125 radar and debug
+TP12,PCB feature,Wake fixture,,,HF_Compact:ProbePad_1.0mm,"Battery, current and temperature monitoring"
+TP13,PCB feature,WAKE_UP,,,HF_Compact:ProbePad_1.0mm,XM125 radar and debug
+TP14,PCB feature,MCU_INT,,,HF_Compact:ProbePad_1.0mm,XM125 radar and debug
+U1,DNP,XM125,,,HF_Compact:XM125_LGA28_Datasheet,XM125 radar and debug
+U2,DNP,TPS7A2018PDBVR,TPS7A2018PDBVR,C963430,HF_Compact:TPS7A20_DBV_SOT23-5,XM125 radar and debug
+U3,DNP,TPSM63610RDFR,TPSM63610RDFR,C7125816,HF_Compact:R21_TPSM63610_RDF0022A_REVIEW,Regulated power distribution
+U4,DNP,TPSM63610RDFR,TPSM63610RDFR,C7125816,HF_Compact:R21_TPSM63610_RDF0022A_REVIEW,Regulated power distribution
+U5,DNP,TPSM828303ARDSR,TPSM828303ARDSR,C22445538,HF_Compact:R21_TPSM828303_RDS0009A_REVIEW,Regulated power distribution
+U6,DNP,TPSM828303ARDSR,TPSM828303ARDSR,C22445538,HF_Compact:R21_TPSM828303_RDS0009A_REVIEW,Regulated power distribution
+U7,DNP,Waveshare SIM7600E-H 24012 (3x IPEX),,,HF_Compact:Waveshare_SIM7600E_H_24012_2x13_SMT_SOCKET_REVIEW,LiDAR and LTE interfaces
+U8,DNP,TPS22918DBVR,TPS22918DBVR,C131941,HF_Compact:Standby_SOT23_6_Board1,Deep Sleep and switched peripheral supplies
+U9,DNP,TPS22918DBVR,TPS22918DBVR,C131941,HF_Compact:Standby_SOT23_6_Board2,Deep Sleep and switched peripheral supplies
+U11,DNP,4525DO-DS5AI001DP,,,HF_Compact:TE_MS4525DO_DS_P_DIP8_12p7mm_REVIEW,Integrated airspeed sensor
+U12,DNP,TPS7A2033PDBVR,TPS7A2033PDBVR,C2862740,HF_Compact:TPS7A20_DBV_SOT23-5_Board1,Integrated airspeed sensor
+U13,DNP,TCA9406DCUR,TCA9406DCUR,C840107,HF_Compact:TI_DCU0008A_Airspeed_Board1,Integrated airspeed sensor
+U14,DNP,BQ76905RGRR,BQ76905RGRR,C22394458,HF_Compact:TI_RGR0020A_BQ76905,"Battery, current and temperature monitoring"
+U15,DNP,INA226AIDGSR,INA226AIDGSR,C49851,HF_Compact:TI_DGS0010A_INA226,"Battery, current and temperature monitoring"
+U16,DNP,INA226AIDGSR,INA226AIDGSR,C49851,HF_Compact:TI_DGS0010A_INA226,"Battery, current and temperature monitoring"
+U17,DNP,TMP117AIDRVR,TMP117AIDRVR,C699536,HF_Compact:TI_DRV0006B_TMP117,"Battery, current and temperature monitoring"
+U18,DNP,LM74502DDFR,LM74502DDFR,C3236215,HF_Compact:TI_DDF0008A_Board1,Battery input and propulsion protection
+U19,DNP,AQY221R2VY,AQY221R2VY,C2936861,HF_Compact:Rev48_AQY221R2V_SSOP4_REVIEW,Battery input and propulsion protection
+U20,DNP,AQY221R2VY,AQY221R2VY,C2936861,HF_Compact:Rev48_AQY221R2V_SSOP4_REVIEW_Board1,Battery input and propulsion protection
+U21,DNP,AQY221R2VY,AQY221R2VY,C2936861,HF_Compact:Rev48_AQY221R2V_SSOP4_REVIEW,Battery input and propulsion protection
+U22,DNP,AQY221R2VY,AQY221R2VY,C2936861,HF_Compact:Rev48_AQY221R2V_SSOP4_REVIEW,Battery input and propulsion protection
+U23,DNP,TPS259470ARPWR,TPS259470ARPWR,C3662799,HF_Compact:TI_RPW0010A_TPS259470_REVIEW,Battery input and propulsion protection
+U24,DNP,TPS259470ARPWR,TPS259470ARPWR,C3662799,HF_Compact:TI_RPW0010A_TPS259470_REVIEW,Battery input and propulsion protection

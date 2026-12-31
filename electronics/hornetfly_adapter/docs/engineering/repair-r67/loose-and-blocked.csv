@@ -1,0 +1,10 @@
+Candidate MPN,Historical LCSC code,Five-board quantity,Use,Disposition
+SHR-03V-S-B,C268100,25,"Mating housings for J10,J11,J12,J13,J16",Loose housing only
+SHR-04V-S-B,C394367,15,"Mating housings for J1,J2,J24",Loose housing only
+SHR-06V-S,C265411,25,"Mating housings for J5,J22,J25,J26,J27",Loose housing only
+SHR-07V-S-B,C469218,40,"Mating housings for J6,J7,J8,J9,J19,J23,J31,J32",Loose housing only
+SSH-003T-P0.2-H,,565,Fully wired SH housings,Optional. Verify wire and crimp tooling. LCSC exact code unverified
+SSW-113-22-G-S-VS,,10,U7 socket pair,HOLD. Separate availability check only. No verified LCSC code
+XM125,,5,U1,HOLD. Confirm module and sourcing
+4525DO-DS5AI001DP,,5,U11,HOLD. Confirm sensor and sourcing
+SIM7600E-H 24012,,5,U7 module,HOLD. Verify board variant separately from sockets
