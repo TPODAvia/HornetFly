@@ -1,23 +1,17 @@
-# HornetFly mechanical purchasing list
+# HornetFly BOM
 
-[Open the workbook](HornetFly-NX.xlsx) for one aircraft. Use the blue columns for **verified total demand** and stock on hand, including supplied hardware. Enter zero for no stock. The order column stays blank until both numbers are entered. Resolve items marked Hold and change their decision before ordering. The CSV files are the initial planning snapshot. Keep your filled workbook separately.
+[Open the workbook](HornetFly-NX.xlsx). **Purchase** shows each part with its picture and Russian and Chinese suppliers side by side. **Print** shows the parts to make.
 
-| List | What it covers |
-|---|---|
-| [Purchase](parts.csv) | Hardware, assemblies and items to confirm. Empty quantities are unknown. Check servo kits before buying horns or screws. |
-| [Print](prints.csv) | Candidate printed parts and local solids. Export printable bodies to mechanical/3d_print after checking the active arrangement. |
-| [Harness](harness.csv) | J1, J5–J13, J16, J26 and J27 in the NX electrical routing. Thirteen board ends with up to 65 SH contacts. This is a subset of the adapter accessory list. Avoid ordering twice. |
-| [NX references](nx-references.csv) | Saved part references and counts of matching seat labels in each parent file. These can include inactive parts and omit repeated occurrences. |
-| [Component documentation](../../electronics/datasheets/README.md) | Device data, module documentation and supplier cross-reference. |
+- Check the model and pack size. Search links open a marketplace query. Comparison links show a possible fit only. Check availability and delivery before ordering.
+- Enter the confirmed total and stock in the blue columns, including supplied hardware. Enter zero for no stock. **To buy** calculates the difference once both numbers are present. Resolve any **Hold** before changing its status.
+- The four JST SH rows replace the single cable set in the [planning list](parts.csv). They cover 13 board ends. Count included cables once. Photos show example leads. Housing links exclude contacts and wire.
+- Hover over a model for checks. Expand the grouped columns for image credits and NX references. The hidden NX evidence sheet retains the seat counts.
 
-## Shopping by market
+## References
 
-Open **Russia** or **China** and click the supplier name. Both sheets show the initial planning quantities for one aircraft. Use **Purchase** for current decisions and order quantities. The [link register](market-links.csv) includes the URLs and image sources.
+[Supplier and photo sources](market-links.csv) · [Connector counts](harness.csv) · [Print list](prints.csv) · [NX references](nx-references.csv) · [Component documentation](../../electronics/datasheets/README.md)
 
-- **Product** opens a listing. **Check variant** means you need to verify the exact option. **Search** opens Ozon or Taobao with a prepared query. **Comparison** is a fit reference only.
-- China includes manufacturer stores and export suppliers. Check availability, minimum order, pack size and shipping before buying. The custom carrier and undefined pack protection have no shopping link.
-- Click an image credit for the original page. **Reference** identifies a photo from another listing. CAD views show the reference eyelet, sensor carrier, custom board and wiring. The **Harness** links cover housings only.
-- **Print** uses saved NX previews. The tail root has a blank preview, so its row shows the frame assembly. The last two views use the corresponding STEP models under electronics/hornetfly_adapter/mechanical/parts. Check the current NX solids before printing.
+**Print** uses saved NX previews. The tail root has a blank preview, so its row shows the frame assembly. The last two views use the corresponding STEP models under electronics/hornetfly_adapter/mechanical/parts. Check the current NX solids before printing.
 
 ## Baseline and quantity checks
 
