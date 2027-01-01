@@ -10,6 +10,15 @@
 | [NX references](nx-references.csv) | Saved part references and counts of matching seat labels in each parent file. These can include inactive parts and omit repeated occurrences. |
 | [Component documentation](../../electronics/datasheets/README.md) | Device data, module documentation and supplier cross-reference. |
 
+## Shopping by market
+
+Open **Russia** or **China** and click the supplier name. Both sheets show the initial planning quantities for one aircraft. Use **Purchase** for current decisions and order quantities. The [link register](market-links.csv) includes the URLs and image sources.
+
+- **Product** opens a listing. **Check variant** means you need to verify the exact option. **Search** opens Ozon or Taobao with a prepared query. **Comparison** is a fit reference only.
+- China includes manufacturer stores and export suppliers. Check availability, minimum order, pack size and shipping before buying. The custom carrier and undefined pack protection have no shopping link.
+- Click an image credit for the original page. **Reference** identifies a photo from another listing. CAD views show the reference eyelet, sensor carrier, custom board and wiring. The **Harness** links cover housings only.
+- **Print** uses saved NX previews. The tail root has a blank preview, so its row shows the frame assembly. The last two views use the corresponding STEP models under electronics/hornetfly_adapter/mechanical/parts. Check the current NX solids before printing.
+
 ## Baseline and quantity checks
 
 Both branches reference the mechanical CAD at **a438963** on main. The R67 electronics branch retains an older CAD tree. Use the main snapshot for the assembly review. The grouped motherboard models predate R67 and do not establish updated clearances.
