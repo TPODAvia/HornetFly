@@ -1,0 +1,10 @@
+Part,Target qty,Source under mechanical/cad,Check before slicing
+Fuselage shell,1,frame/fuselage_shell.prt,Confirm current shell and mounting bosses
+Side legs,2,frame/side_leg.prt,Two seat labels. Check handedness
+Tail,1,frame/tail.prt,Check fit with root
+Tail root,1,frame/tail_root.prt,Check dovetail fit
+Rotor bracket,4,Rotor_assembly.prt,Export only local bracket solids. Check handed variants
+Head cradle,1,Head_assembly.prt,Export only local head solids
+Depth camera mount,2,Depth_camera_assembly.prt,Check repeat count and orientation with camera A and B
+Flight controller holder,1,motherboard/06_Flight_Controller_Holder.prt,Confirm stack height and fasteners
+Ventilation duct,1,motherboard/07_Orange_Pi_Ventilation_Duct.prt,Check blower fit

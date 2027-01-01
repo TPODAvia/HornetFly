@@ -14,11 +14,13 @@ The project covers the complete aircraft stack: **mechanical design, electronics
 - **Stable body attitude** — minimize unnecessary fuselage pitch/roll during translation and support commanded body-angle flight.
 - **Sensor-ready** — rigid mounting for RGB, thermal, depth, LiDAR, GNSS, IMU, airspeed, and other payloads.
 
+[Mechanical purchasing and 3D-print lists](mechanical/bom/README.md) · [Electronics datasheets](electronics/datasheets/README.md)
+
 ## Repository layout
 
 ```text
 HornetFly/
-├── mechanical/       CAD, airframe, mechanisms, drawings, printable parts
+├── mechanical/       NX CAD, purchasing BOM and printable parts
 ├── electronics/      Schematics, PCB, BOM, power system, avionics interfaces
 ├── firmware/         MCU, actuator, sensor, and low-level embedded firmware
 ├── software/         Flight control, autonomy, ROS 2, perception, drivers, tools
@@ -27,7 +29,6 @@ HornetFly/
 ├── docs/             Architecture, design decisions, subsystem documentation
 ├── tests/            Bench, SIL, HIL, ground, transition, and flight tests
 ├── data/             Calibration, datasets, telemetry, and flight logs
-├── manufacturing/    Gerbers, CNC, 3D-print, assembly, release outputs
 ├── scripts/          Build, flashing, deployment, logging, analysis utilities
 └── .github/          GitHub workflows and issue templates
 ```
@@ -67,7 +68,7 @@ The controller should treat **vehicle translation** and **body attitude** as sep
 4. **Simulation** — vehicle dynamics, actuator limits, transitions, controller development.
 5. **Autopilot integration** — stabilization, navigation, mission modes, failsafes, RTH.
 6. **Prototype testing** — actuator bench tests, restrained hover, transition testing, endurance tests.
-7. **Production outputs** — drawings, BOM, Gerbers, manufacturing files, assembly documentation.
+7. **Production outputs** — 3D-print lists, purchasing BOM, PCB Gerbers and assembly documentation.
 
 ## Recommended flight modes
 

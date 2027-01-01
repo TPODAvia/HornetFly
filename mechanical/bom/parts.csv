@@ -1,0 +1,33 @@
+Group,Item,Specification,Qty per aircraft,Decision,NX reference,Quantity basis and purchasing checks
+Power,Cell,EVE INR18650/30PL,2,Owner selected,EVE_30PL_18650,Owner confirmed two cells. Pack protection and interconnect remain open
+Rotor,Motor,DJI Mini 3 Pro replacement motor,4,Owner selected,DJI_rotor,Four motors confirmed. Verify winding direction and mounting pattern
+Rotor,Tilt servo,EMAX Silver Swallow ES9052MD 5.5 g,4,Check kit,EMAX_ES9052MD,Four servo ports J10–J13. Owner model supersedes SP043
+Rotor,Plastic horn,EMAX ES9052MD matching spline,4,Check kit,EMAX_ES9052MD_Plastic_Horn,One per servo. Check supplied accessories before ordering
+Rotor,Bearing,F693ZZ flanged 3 × 8 × 4 mm,4,Check count,F693ZZ_3x8x4,Provisional one per tilt station. Confirm flange OD
+Rotor,Eyelet,Brass eyelet,,Hold,Brass_eyelet,Check servo kit and dimensions. MG996R model is only a reference
+Rotor,Propellers,Matched CW and CCW sets,,Hold,Blade_CW / Blade_CCW,Loose models only. Confirm hub and rotation before buying
+Hardware,Horn mounting screw,M1.2 × 2.5 mm,8,Check kit,Horn_M1_2x2_5,Frame has eight seat labels. Verify thread and head
+Hardware,Spline retaining screw,M1.4 × 4 mm,4,Check kit,Spline_M1_4x4,Frame has four seat labels. Check servo kit
+Hardware,Socket head screw,ISO 4762 M2 × 5 mm,,Hold,ISO4762_M2x5,17 seat labels before rotor and repeated head instances. Verify full count
+Hardware,Socket head screw,ISO 4762 M2 × 8 mm,,Hold,ISO4762_M2x8,Frame and head
+Hardware,Socket head screw,ISO 4762 M2 × 10 mm,,Hold,ISO4762_M2x10,Head
+Hardware,Pitot fastener,M2 × 6 mm,,Hold,Pitot_M2x6,Check head style and thread
+Hardware,Socket head screw,ISO 4762 M3 × 5 mm,5,Check count,ISO4762_M3x5,Four frame seats and one motherboard seat
+Hardware,Socket head screw,ISO 4762 M3 × 8 mm,2,Check count,ISO4762_M3x8,Two motherboard seats
+Hardware,Brass insert,RX M2 × 4 mm,,Hold,RX_M2x4_Brass,Frame and depth camera and rotor. Check OD and pilot
+Hardware,Brass insert,Short M2 × 3 mm,,Hold,Short_M2x3_Brass,Frame and head and depth camera and motherboard
+Hardware,Brass insert,RX M3S × 4 mm,7,Check count,RX_M3Sx4_Brass,Four frame seats and three motherboard seats. Check OD and pilot
+Avionics,Flight controller and ESC,MicoAir743v2-AIO-35A,1,Verify fit,02_MicoAir_Flight_Controller_and_ESC,One grouped assembly. Check FC revision and stack hardware
+Avionics,Companion computer,Orange Pi Zero 3W A733,1,Verify fit,03_Orange_Pi_Zero_3W,Grouped model and Rev05 agree. Ignore loose Zero 2W model
+Avionics,Modem,Waveshare SIM7600E-H 24012,1,Hold,04_LTE_Module_and_Sockets,Verify socket height and antenna variant. Exclude loose TEL0177
+Avionics,Blower,Pi 5 style four-wire PWM,1,Verify fit,05_Centrifugal_Blower,One installed. Rev05 optional spare excluded. Confirm model and connector
+Avionics,Carrier,HornetFly adapter,1,Hold,01_Carrier_PCB_and_Components,Grouped envelope predates R67. Avoid duplicate PCB component orders
+Sensors,Camera,Waveshare IMX462-127,2,Verify fit,IMX462-127,Camera A and B cable reserves plus Rev05. Confirm ribbon and interface
+Sensors,Time of flight board,TMF8829 carrier,4,Hold,TMF8829,Four harness positions J6–J9. Verify carrier VIO and supply first
+Sensors,Visual odometry,MicoAir MicoVIO,1,Verify fit,MicoVIO,One head assembly. Confirm mating cable
+Sensors,Lost model buzzer,VIFLY Finder 2,1,Verify fit,VIFLY_Finder,Confirm model and plug polarity
+Sensors,Pitot plumbing,Matek style probe and paired hoses,1,Verify fit,pitot_tube,One set. Measure tubing ID and length. Avoid duplicating U11
+Radio,GNSS and compass,MG-A01 or M10G-5883L,1,Hold,gps,MG-A01 STEP and Rev05 M10G disagree. Resolve connector and footprint
+Radio,Receiver,RL24F mini or MicoAir TRS RX,1,Hold,RL24F_mini,Rev05 calls for TRS RX. Verify radio pair and antenna before purchase
+Harness,Low voltage signal harnesses,JST SH board ends,1,Check kit,Electrical_assembly,One harness set. See Harness tab and check supplied cables
+Harness,Cell protection and power leads,Independent protection and disconnect,,Hold,Electrical_assembly,Define current limits and fault protection separately. No power wire gauge inferred

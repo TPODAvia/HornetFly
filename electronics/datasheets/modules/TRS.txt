@@ -1,0 +1,78 @@
+MicoAir TRS RC and Telemetry 2IN1 System User Manual | MicoAir Tech
+https://micoair.com/en/docs/telemetry/trs/trs
+Text snapshot • 2027-01-01 • Consult the linked original for diagrams and revisions.
+
+
+Product Overview
+TRS is an integrated 2.4 GHz long-range RC and telemetry communication system developed and manufactured by MicoAir. It consists of a transmitter module and a receiver. The transmitter uses a NANO interface and supports common compact open-source radios running OpenTX/EdgeTX, such as the RadioMaster Pocket and Jumper T-Pro. With an adapter, it can also be used with open-source radios that have a conventional JR module bay. The receiver outputs the SBUS RC protocol and includes a telemetry interface compatible with common open-source flight controllers.
+The TRS system uses 2.4 GHz LoRa spread-spectrum modulation and encrypted FHSS frequency hopping. The transmitter output power reaches 27 dBm (500 mW). In an open, interference-free environment, the effective communication range is 10–15 km; a high-gain directional antenna on the transmitter can extend the range further. In an unobstructed environment with light interference, a range of 3–5 km can still be achieved.
+TRS integrates a bidirectional transparent data link with a maximum throughput of 8 kB/s, or 8000 bytes per second, which meets the requirements of most flight-controller and UAV ground-station applications.
+
+Purchase
+MicoAir Tech Store
+
+Video Tutorial
+
+TRS Transmitter Features
+2.4 GHz open frequency band
+Up to 27 dBm (500 mW) transmit power
+LoRa spread-spectrum and FHSS frequency-hopping technology for strong interference resistance
+Up to 8 KB/s telemetry throughput, sufficient for most UAV applications
+Receiver control-link update rate up to 150 Hz
+Compatible with the Android QGroundControl ground-station app
+Built-in Bluetooth for wireless phone connectivity
+
+TRS Receiver Features
+Up to 27 dBm (500 mW) transmit power, with adaptive operating power
+Indicator behavior: solid indicates connected; slow flashing indicates disconnected; fast flashing indicates bind mode
+
+Binding the Receiver
+Hold the button on the receiver while powering it on. The receiver enters bind mode and its LED flashes rapidly. Power on the radio transmitter module, or power-cycle it, to complete binding automatically.
+
+Operating Modes
+Mode | long-range | standard | high-speed
+Telemetry rate | 2.4 kB/s | 4 kB/s | 8 kB/s
+RC update rate | 50 Hz | 100 Hz | 150 Hz
+Baud rate | 57600 | 57600 | 115200
+Communication range | ★★★ | ★★ | ★
+Notes:
+The transmitter baud rate is tied to its operating mode and does not need to be configured separately.
+The receiver telemetry baud rate automatically matches the transmitter. For example, after the transmitter is set to high-speed mode and the devices are rebound, the receiver telemetry baud rate also changes to 115200.
+
+Transmitter OLED Display
+
+Transmitter Driver Download and Installation
+Use MicoAssistant to configure the transmitter. Select 57600 baud in long-range or standard mode, or 115200 baud in high-speed mode: MicoAssistant Download and User Guide
+USB-to-TTL driver
+CP2102 Driver Download and Installation Guide
+Windows requires the CP2102 driver; Android does not require a driver.
+
+Connecting the Transmitter via Bluetooth
+Supports Bluetooth connections from the Android QGroundControl app
+Open the QGC app, go to Application Settings, select Comm Links, and tap “Add” to add a connection.
+Select Bluetooth as the connection type.
+Scroll down and tap “Scan” to find Bluetooth devices. Bring the phone near the radio transmitter module. “MicoAir-TRS-xxxxx” identifies the MicoAir TRS transmitter. Select this device, then tap OK.
+After adding the Bluetooth device, select it in the Comm Links screen and tap Connect at the bottom. Wait a few seconds. When the Bluetooth connection succeeds, the Bluetooth indicator on the transmitter remains solid.
+Return to the app's main screen. If everything is working correctly, the app automatically connects to the flight controller and loads its parameter list. This requires the transmitter and receiver to be bound, the receiver to be connected correctly to the flight controller telemetry port, and the flight-controller parameters to be configured correctly.
+
+Flight Controller RSSI Configuration
+The TRS receiver sends RSSI through SBUS channel 12. The flight controller can read this channel and report signal strength to the ground station without an additional RSSI wire.
+
+ArduPilot
+Connect the flight controller to MicoConfigurator.
+Open Settings → Radio .
+Set RSSI_TYPE to RCChannelPwmValue and select CH12 as the RSSI channel.
+Verify that RSSI appears in the ground station. Restart the flight controller if necessary.
+
+PX4
+Connect the flight controller to MicoConfigurator and open Parameters .
+Find RC_RSSI_PWM_CHAN and select Channel 12 .
+Restart the flight controller and verify the RSSI reading.
+
+Connector Diagram
+
+Product Dimensions
+TRS transmitter Dimensions: 76.8 × 40 × 18.7 mm
+Weight: 32 g
+TRS receiver Dimensions: 24 × 18.2 × 5.8 mm
+Weight: 2.5 g

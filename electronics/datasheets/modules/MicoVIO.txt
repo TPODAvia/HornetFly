@@ -1,0 +1,169 @@
+MicoVIO Visual-Inertial Odometry User Manual | MicoAir Tech
+https://micoair.com/en/docs/sensors/visual-inertial-odometry-sensor/micovio
+Text snapshot • 2027-01-01 • Consult the linked original for diagrams and revisions.
+
+
+Product Overview
+MicoVIO is a visual-inertial odometry (VIO) and depth sensing module from MicoAir Tech. It combines a camera, an IMU and a ToF sensor to estimate relative position, velocity and attitude in real time, even with weak or no GPS reception. It also maps the surroundings and plans routes around obstacles for drones and robots.
+A large-aperture wide-angle lens and a global shutter sensor with high dynamic range help MicoVIO track ground features in low light. The visual-inertial algorithms maintain tracking across abrupt lighting changes, on reflective or low-texture surfaces, and during rapid spins and banked orbits.
+MicoVIO has two operating modes. Facing down, it outputs pose estimates at 80 Hz and uses local loop closure. Facing forward, it outputs pose estimates at 40 Hz and uses global loop closure, with a typical trajectory error of 0.3%. Forward-facing mode also supports 160 × 256 depth maps on request over USB, plus optional onboard 3D mapping and obstacle avoidance planning.
+The module weighs about 16 g and measures 29.5 × 29.5 × 15 mm. Its CNC-machined aluminum alloy housing fits a wide range of airframes. A single serial connection carries MAVLink positioning, obstacle and route data to a flight controller running ArduPilot or PX4. No companion computer is required. In downward-facing mode, MicoVIO supports stable flight and precise position hold without GPS at heights up to 30 m.
+
+Where to Buy
+MicoAir Tech Store
+
+Specifications
+
+Positioning and Tracking
+Positioning : The estimator fuses camera and IMU data. The ToF sensor measures height above the ground.
+Outputs : Relative position, three-axis velocity, attitude, ground clearance and positioning quality. Forward-facing mode can also output obstacle distances, 3D obstacle points, detour waypoints and, on request over USB, dense depth maps.
+Typical VIO trajectory error : 1% facing down; 0.3% facing forward.¹
+VIO update rate : 80 Hz facing down; 40 Hz facing forward.
+VIO tracking speed : Typically 15 m/s at 2 m above ground in downward-facing mode. Tracking speed varies with height, lighting, surface texture and motion.
+Maximum VIO operating height : 30 m facing down, depending on surface texture, lighting and reflectivity. Forward-facing mode is recommended only near ground level or indoors.
+Minimum ground clearance for initialization : 1 cm in downward-facing mode.²
+Maximum operating tilt angle : 60°
+Maximum angular rate for tracking : 300°/s facing down; 150°/s facing forward.
+Local loop closure : Downward-facing mode only, enabled by default. Matching the current view to earlier images improves position hold without affecting tracking in dynamic flight.
+Global loop closure : Forward-facing mode only, enabled by default. When the module recognizes a previously visited area, it corrects accumulated drift to improve accuracy on long indoor routes.
+Startup time : Approximately 12 seconds from power-on to the first output.
+
+Vision and Ranging
+Lens field of view : 120° diagonal
+Minimum illumination : > 1 lux
+ToF range : 0.02–12 m. Up to 12 m indoors or under overcast skies and approximately 8 m in bright sunlight.³
+ToF update rate : 43 Hz
+Dense depth map resolution : 160 × 256
+Depth output frame rate : 12.5 Hz
+Effective depth range : 0.15–10 m
+Relative depth error : ≤ 15% in typical scenes
+
+Interfaces and Protocols
+Output protocol : MAVLink 2
+Odometry : ODOMETRY (message ID 331)
+Range measurements : DISTANCE_SENSOR (message ID 132)
+Obstacle data (optional, forward-facing mode): OBSTACLE_DISTANCE (ID 330, horizontal distances) and OBSTACLE_DISTANCE_3D (ID 11037, 3D obstacle points)
+Local detour waypoints (optional, forward-facing mode): TRAJECTORY_REPRESENTATION_WAYPOINTS (ID 332)
+Interfaces : 3.3 V LVTTL serial port for MAVLink output; USB Type-C for configuration and dense depth map requests
+Serial settings : 921600 baud, 8 data bits, no parity, 1 stop bit (8N1)
+Connector : GH1.25-4P
+
+USB Data Output Protocol and SDK
+MicoVIO connects directly to a companion computer or PC over USB Type-C (USB CDC virtual serial port) for custom development in 3D mapping, autonomous obstacle avoidance and visual perception applications:
+Body pose and ranging : Position, linear velocity, attitude angles, positioning quality and single-point range measurements (40 Hz facing forward / 80 Hz facing down)
+Dense depth map and camera pose (by subscription in forward-facing mode): 256 × 160 depth map (0.15–10 m effective range, nominal 12.5 Hz), optional per-pixel confidence map and camera pose synchronized with exposure time
+Protocol documentation and SDK : Complete USB communication protocol documentation, test packets, a Python receiver and a ROS 2 node example, available at https://github.com/micoair/MicoVIO-SDK
+
+Power and Dimensions
+Supply voltage : 5 V
+Average operating current : Approximately 200 mA
+Typical power consumption : Approximately 1 W
+Dimensions : 29.5 × 29.5 × 15 mm
+Weight : 16 g
+Mounting orientations : Downward, forward, left, right or rear. Set the actual mounting orientation in MicoAssistant.
+Notes on Specifications
+¹ Typical trajectory error is the root mean square of the 3D absolute trajectory error (ATE RMSE) divided by the length of the reference path. Results vary with the environment and motion.
+² The minimum clearance for initialization does not guarantee accurate ToF readings or positioning at that distance.
+³ Actual range depends on ambient light, target reflectivity, angle of incidence and mounting conditions.
+
+Features
+
+Visual Positioning Without a Companion Computer
+High-end camera drones often use VIO to hold position without GPS. Many open-source systems require a powerful companion computer and several sensors, adding weight, cost and integration work.
+MicoVIO runs the positioning algorithms on the module itself. At 29.5 × 29.5 × 15 mm and about 16 g, it fits small airframes and supports hovering, position hold and autonomous navigation without GPS.
+
+Low Light and Reflective Surfaces
+The large-format global shutter sensor captures detail in dim light. Its wide dynamic range helps maintain tracking as lighting changes. MicoVIO can also track over reflective floors and surfaces with few visual features. In completely dark areas, such as tunnels or mines, provide supplemental lighting.
+
+Tracking During Spins and Orbits
+Sudden changes in lighting, hard impacts and rapid changes in attitude can cause a VIO estimate to diverge. MicoVIO compensates for rapid rotation to keep the estimate stable during yaw spins and banked orbits.
+
+Local and Global Loop Closure
+When MicoVIO recognizes a previously visited area, it matches the current image to earlier frames. These matches constrain the position estimate and reduce accumulated drift. Local loop closure improves position hold in a hover. Global loop closure corrects drift over longer routes.
+
+Trajectory Accuracy
+MicoVIO outputs relative position, three-axis velocity and attitude in real time for hovering, path tracking and autonomous navigation. Typical trajectory error is 1% facing down and 0.3% facing forward. Return-to-home without GPS requires support in the flight controller firmware.
+
+Onboard Dense Depth Sensing, 3D Mapping and Obstacle Avoidance
+In forward-facing mode, MicoVIO computes dense depth from 0.15 to 10 m. You can request 160 × 256 depth maps over USB at 12.5 Hz. The module combines depth and pose estimates to build a local 3D map and plan routes around obstacles in real time. With avoidance enabled, it sends obstacle data and detour waypoints to ArduPilot or PX4 over a serial link using MAVLink. All processing runs on the module, so no companion computer is needed.
+
+Testing and Configuration
+Connect MicoVIO to your computer via USB to test the module and configure its parameters in MicoAssistant.
+Open MicoAssistant
+Select the USB serial port assigned to MicoVIO. For this USB connection, any baud rate works. Most systems need no additional driver.
+
+Connector Pinout
+
+Flight Controller Wiring
+
+Installation
+Mount the module with the camera facing the intended direction. In MicoAssistant, select the orientation that matches the installation.
+
+Flight Controller Setup
+For a graphical setup, use MicoConfigurator .
+
+ArduPilot
+ArduPilot 4.5.2 or later is required.
+Default firmware builds for F405-based flight controllers with less than 2 MB of flash generally omit external vision support.
+Serial port settings
+SERIALn_BAUD = 921
+SERIALn_PROTOCOL = 2
+Before ArduPilot 4.7 : SERIALn_OPTIONS = 1024
+ArduPilot 4.7 and later : MAVx_OPTIONS = 2
+n is the serial port number. Check the flight controller manual or Port Settings in MicoConfigurator for the connector mapping. x is the MAVLink instance number, starting at 1 in the order of serial ports configured for MAVLink. It may differ from n .
+External vision settings
+VISO_TYPE = 3
+VISO_DELAY_MS = 30
+VISO_YAW_M_NSE = 0.1
+Leave all other parameters at their defaults. Restart the flight controller to apply the changes.
+Set VISO_DELAY_MS = 30 (30 ms) as specified above. The screenshot below shows the previous value of 10 ms.
+Rangefinder settings
+This example uses rangefinder 1, not serial port 1. Set RNGFND1_TYPE = 10 (MAVLink), then restart the flight controller or refresh the parameter list. For a downward-facing sensor, set RNGFND1_ORIENT = 25 .
+Use the row for your firmware. The two rows specify the same distances in different units.
+Firmware | Maximum distance | Minimum distance
+Before 4.7.0 (cm) | RNGFND1_MAX_CM = 1200 | RNGFND1_MIN_CM = 1
+4.7.0 and later (m) | RNGFND1_MAX = 12 | RNGFND1_MIN = 0.01
+EKF settings
+EK3_SRC1_POSXY = 6: ExternalNav
+EK3_SRC1_POSZ = 6: ExternalNav
+EK3_SRC1_VELXY = 6: ExternalNav
+EK3_SRC1_VELZ = 6: ExternalNav
+EK3_SRC1_YAW = 6: ExternalNav
+Alternatively, set EK3_SRC1_YAW = 1: Compass . In this case, keep VISO_TYPE = 3 .
+Set the vertical position source to EK3_SRC1_POSZ = 6: ExternalNav as specified above. The screenshot below shows the previous setting, 2: RangeFinder .
+
+PX4
+Serial port settings
+MAV_1_CONFIG = TELEM n
+Restart the flight controller.
+MAV_1_MODE = Normal
+MAV_1_FORWARD = Disabled
+SER_TELn_BAUD = 921600 # 8N1
+n is the number of the TELEM port connected to MicoVIO. Check the port mapping in the flight controller manual or in MicoConfigurator.
+EKF settings
+EKF2_EV_CTRL = 15
+EKF2_HGT_REF = 3: Vision
+
+Mounting Offsets
+If MicoVIO is mounted off-center, enter its X, Y and Z offsets in the flight controller. Incorrect offsets can affect tracking during maneuvers and cause the aircraft to drift sideways as it yaws in place.
+
+Flight Controller Obstacle Avoidance Setup
+For the first test, select single-frame obstacle avoidance in MicoAssistant. The settings below make the aircraft slow down and stop at an obstacle rather than plan a detour.
+Recommended ArduPilot settings for indoor tests:
+PRX1_TYPE = 2 # Use MAVLink proximity data
+PRX1_ORIENT = 0 # Default orientation
+PRX1_YAW_CORR = 0 # No additional yaw correction
+
+AVOID_ENABLE = 2 # Enable proximity-based obstacle avoidance
+AVOID_BEHAVE = 1 # Stop at obstacles
+AVOID_MARGIN = 1 # Maintain a 1 m clearance
+AVOID_BACKUP_SPD = 0 # Disable active horizontal retreat
+AVOID_BACKZ_SPD = 0 # Disable active vertical retreat
+AVOID_ACCEL_MAX = 3 # Maximum acceleration for avoidance maneuvers
+AVOID_BACKUP_DZ = 0.1 # Dead zone between stopping and backing away
+AVOID_ALT_MIN = 0 # No minimum altitude for obstacle avoidance
+
+OA_TYPE = 0 # Disable automatic path planning around obstacles
+
+RC8_OPTION = 40 # Enable avoidance with a switch on an unused RC channel (channel 8 here)
+Start with AVOID_MARGIN set to 1 m indoors. The default 2 m clearance can restrict movement in tight spaces. In Loiter mode, AVOID_MARGIN still sets the clearance when flying on VIO without GPS. On the first approach, keep the speed at or below 0.5 m/s and leave enough room to brake manually.
