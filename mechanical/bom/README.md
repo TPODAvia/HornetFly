@@ -7,6 +7,12 @@
 - The four JST SH rows replace the single cable set in the [planning list](parts.csv). They cover 13 board ends. Count included cables once. Photos show example leads. Housing links exclude contacts and wire.
 - Hover over a model for checks. Expand the grouped columns for image credits and NX references. The hidden NX evidence sheet retains the seat counts.
 
+## Prices
+
+The green unit price links to a supplier quote. The gray column converts that quote using the editable RUB per USD rate in L1. The initial [Bank of Russia rate](https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=31.12.2026) is 83.0028 for 31 December 2026. A dash means no confirmed price. Prices are a planning snapshot and exclude shipping and import charges.
+
+Hover over a price for the model or quantity basis. Propellers are priced per set. Insert and connector prices are per piece at the stated pack size or minimum. The order quantity does not round up to supplier minimums.
+
 ## References
 
 [Supplier and photo sources](market-links.csv) · [Connector counts](harness.csv) · [Print list](prints.csv) · [NX references](nx-references.csv) · [Component documentation](../../electronics/datasheets/README.md)
