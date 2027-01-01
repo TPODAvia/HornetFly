@@ -33,7 +33,7 @@ Adapting 3-ch antenna connector, IPEX antenna connector version and SMA connecto
 
 Parameters
 Model | SIM7600G-H 4G Module | SIM7600E-H 4G Module
- |  | 
+ |  |
 Applicable regions | Global | Europe/Southeast Asia/West Asia/Africa/China/Korea
 Frequency band
 LTE Cat-4 | LTE-FDD: B1/B2/B3/B4/B5/B7/B8/B12/B13/B18 /B19/B20/B25/B26/B28/B66 LTE-TDD: B34/B38/B39/B40/B41 | LTE-TDD: B38/B40/B41 LTE-FDD: B1/B3/B5/B7/B8/B20
@@ -112,7 +112,7 @@ AT+CSQ | Network signal quality query, return signal value | +CSQ: 17,99 OK
 AT+CPIN? | Query the status of the SIM card and return READY, indicating that the SIM card can be recognized normally | +CPIN: READY
 AT+COPS? | Query the current operator, and the information of the operator will be returned after the normal connection | +COPS: OK
 AT+CREG? | Query network registration status | +CREG: OK
-AT+CPSI? | Query UE system information | 
+AT+CPSI? | Query UE system information |
 AT+CNMP? | Network mode selection command: 2: Automatic 13: GSM only 38: LTE only 48: Any modes but LTE . .. .... | OK
 
 AT Command Sending And Receiving Test

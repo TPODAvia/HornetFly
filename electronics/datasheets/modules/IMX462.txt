@@ -323,7 +323,7 @@ Configure: (Non-Raspberry Pi boards can skip this step)
 cd raspberrypi/i2c_cmd/bin/
 ./enable_i2c_vc.sh
 ./camera_i2c_config
-./camera_i2c_config 0 #CAM0  
+./camera_i2c_config 0 #CAM0
 ./camera_i2c_config 1 #CAM1
 
 Configure the Camera

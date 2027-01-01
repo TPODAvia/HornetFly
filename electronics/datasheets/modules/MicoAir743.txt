@@ -80,7 +80,7 @@ Interface | Voltage | Typical Use | Notes
 VBAT | 2–6S | Main power for the flight controller and four-in-one ESC | Never reverse the polarity; verify the battery specification before soldering
 5V | 5 V | Receiver, GPS, optical-flow sensor, rangefinder, and similar peripherals | Total load must not exceed 2 A
 12V | 12 V | DJI O3/O4/O4 Pro, cameras, and similar devices | Do not connect devices rated for 5 V only
-GND | 0 V | Power and signal ground reference | 
+GND | 0 V | Power and signal ground reference |
 Pin 1 of the SH1.0-6P HD video-transmitter connector supplies 12 V . Before connecting a video transmitter, verify the connector orientation and wire order. Incorrect wiring may damage both the video transmitter and the flight controller.
 UART wiring normally follows “flight-controller TX → peripheral RX” and “flight-controller RX → peripheral TX,” with GND also connected. For one-way protocols, connect only the signal lines required by the protocol.
 
