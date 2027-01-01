@@ -11,7 +11,12 @@
 
 The green unit price links to a supplier quote. The gray column converts that quote using the editable RUB per USD rate in L1. The initial [Bank of Russia rate](https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=31.12.2026) is 83.0028 for 31 December 2026. A dash means no confirmed price. Prices are a planning snapshot and exclude shipping and import charges.
 
-Hover over a price for the model or quantity basis. Propellers are priced per set. Insert and connector prices are per piece at the stated pack size or minimum. The order quantity does not round up to supplier minimums.
+Hover over a price for the model or quantity basis. Propellers are priced per set. Insert and connector prices are per piece at the stated pack size or minimum. To buy rounds the 20-piece insert pack up to whole packs and applies the four connector minimums after subtracting stock.
+
+The last two rows of Purchase show totals in USD and RUB for the full list, including any rows hidden by filters.
+
+- **One aircraft** adds the rounded line costs using the planned quantity. It includes priced items on hold and excludes rows with a missing price or quantity. The count shows how many lines are included.
+- **To buy** uses confirmed demand less stock. It excludes held rows, missing prices and incomplete quantities. The order total stays blank until at least one priced row has a calculated order quantity.
 
 ## References
 
